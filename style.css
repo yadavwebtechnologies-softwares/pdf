@@ -198,7 +198,7 @@ math { max-width: 100%; font-size: 1.04em; }
 /* Jyotirupa Assamese Font */
 @font-face {
     font-family: 'Jyotirupa';
-    src: url('./jyotirupa.ttf') format('truetype');
+    src: url('./Jyotirupa.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;

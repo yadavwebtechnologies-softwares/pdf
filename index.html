@@ -400,6 +400,29 @@ h1{
   margin:5px auto;
 }
 
+.tex-formula{
+  width:100%;
+  max-width:100%;
+  margin:6px auto;
+  text-align:center;
+  font-size:1.05em;
+  overflow-x:auto;
+  overflow-y:hidden;
+}
+
+.tex-formula mjx-container,
+.math-panel mjx-container{
+  max-width:100%;
+}
+
+.math-panel mjx-container[display="true"]{
+  display:block;
+  max-width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:2px 0;
+}
+
 .math-lead{
   margin:0 0 4px;
   font-size:12px;
@@ -419,8 +442,8 @@ h1{
 
 .diagram-svg{
   display:block;
-  width:100%;
-  max-width:600px;
+  width:70%;
+  max-width:294px;
   height:auto;
   margin:0 auto;
 }
@@ -446,9 +469,10 @@ h1{
 
 .diagram-option svg{
   display:block;
-  width:100%;
+  width:70%;
   height:auto;
-  max-height:155px;
+  max-height:76px;
+  margin:0 auto;
 }
 
 .diagram-letter{
@@ -475,7 +499,7 @@ h1{
 
 .diagram-pair .diagram-grid{margin:0}
 
-.diagram-pair .diagram-option svg{max-height:130px}
+.diagram-pair .diagram-option svg{max-height:91px}
 
 /* SEQUENCES AND FOOTER */
 
@@ -612,7 +636,7 @@ h1{
 
   .diagram-pair>.diagram-option{max-width:280px}
 
-  .diagram-option svg{max-height:130px}
+  .diagram-option svg{max-height:91px}
 
   .footer{
     align-items:flex-start;
@@ -725,9 +749,9 @@ h1{
 
   .diagram-option{padding:5px}
 
-  .diagram-option svg{max-height:105px}
+  .diagram-option svg{max-height:74px}
 
-  .diagram-pair .diagram-option svg{max-height:95px}
+  .diagram-pair .diagram-option svg{max-height:67px}
 
   .footer{margin-top:12px}
 
@@ -3816,6 +3840,41 @@ QUESTION CONTENT STARTS HERE.
 <a href="#top" class="top-link">Back to top ↑</a>
 
 </main>
+
+<!-- MathJax configuration -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  },
+  startup: {
+    pageReady: () => {
+      document.querySelectorAll('.math-panel math').forEach(node => {
+        if (node.children.length === 0) {
+          const tex = node.textContent.trim().replace(/\\\\/g, '\\');
+          if (!tex) return;
+
+          const replacement = document.createElement('div');
+          replacement.className = 'tex-formula';
+
+          replacement.innerHTML =
+            node.getAttribute('display') === 'block'
+              ? '\\[' + tex + '\\]'
+              : '\\(' + tex + '\\)';
+
+          node.replaceWith(replacement);
+        }
+      });
+
+      return MathJax.startup.defaultPageReady();
+    }
+  }
+};
+</script>
+
+<!-- MathJax library -->
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 </body>
 </html>

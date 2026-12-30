@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>International Organisations — HQ &amp; Estd — PrepareKora</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+  /* Jyotirupa Assamese Font */
+  @font-face {
+      font-family: 'Jyotirupa';
+      src: url('./Jyotirupa.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+  }
+
+  /* Apply font throughout the page */
+  body,
+  body * {
+      font-family: 'Jyotirupa', 'Noto Sans', Arial, sans-serif !important;
+  }
+
+  :root{
+    --outer-bg:#1a2742;
+    --page-bg:#f4f1e9;
+    --surface:#ffffff;
+    --theme:#1e3f6f;
+    --theme-dark:#0f1f3a;
+    --theme-mid:#2f5891;
+    --border:#c9a227;
+    --accent:#9c6b1f;
+    --text:#1a2742;
+    --soft-row:#e8e3d5;
+    --cover-light:#fdf6e3;
+    --cover-gold:#e8c878;
+    --gridline:#c9c0a8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--outer-bg);font-family:"Jyotirupa",sans-serif;font-weight:normal;padding:16px}
+  .toolbar{max-width:1080px;margin:0 auto 16px}
+  button{background:var(--theme);color:#fff;border:0;border-radius:12px;padding:12px 22px;
+         font:normal 20px "Times New Roman",Times,serif;cursor:pointer}
+  button:active{opacity:.8}
+  .holder{margin:0 auto 12px}
+  .btn-row{margin:0 auto 30px;text-align:center}
+
+  .stage{width:1080px;height:1080px;transform-origin:top left}
+  .page{width:1080px;height:1080px;padding:30px;background:var(--page-bg);position:relative;overflow:hidden}
+  .wm{position:absolute;left:50%;top:50%;
+      transform:translate(-50%,-50%) rotate(var(--wm-angle,-45deg));
+      font-family:"Jyotirupa",sans-serif;font-weight:700;font-size:120px;letter-spacing:4px;
+      white-space:nowrap;pointer-events:none;user-select:none;z-index:5;
+      color:#1a2742;opacity:.10}
+  .cover .wm{color:#fff;opacity:.22}
+  .frame{width:100%;height:100%;border:12px solid var(--border);border-radius:12px;
+         display:flex;flex-direction:column;padding:26px;gap:18px;background:var(--surface)}
+  .content .frame{overflow:hidden}
+  .content .head-title,.content .table,.content .row,.content .row>div{min-width:0;max-width:100%}
+
+  .cover .frame{
+    width:94%;margin-left:auto;margin-right:auto;position:relative;
+    padding:0;border:0;overflow:visible;
+    background:linear-gradient(145deg,#3a5578 0%,#1a2f4a 55%,#0a1526 100%)}
+  .cover .frame::before{
+    content:"";position:absolute;inset:3% 10%;
+    border:5px solid var(--border);border-radius:12px;
+    pointer-events:none;z-index:2}
+  .cover .cover-content{
+    position:absolute;inset:3% 10%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;
+    box-sizing:border-box;padding:24px 18px;gap:18px;z-index:3;
+    min-width:0;min-height:0}
+  .cover .cover-content>*{position:relative;z-index:3;margin:0;max-width:100%;text-align:center}
+  .cover h1{font-weight:700;color:var(--cover-light);font-size:140px;line-height:1.12;
+            -webkit-text-stroke:2px var(--cover-light);white-space:nowrap;width:max-content;max-width:none}
+  .cover h2{font-weight:700;color:var(--cover-gold);font-size:120px;line-height:1.12;
+            -webkit-text-stroke:1.6px var(--cover-gold);white-space:nowrap;width:max-content;max-width:none}
+  .cover .line{width:113px;height:3px;flex:0 0 3px;border-radius:6px;background:var(--cover-gold)}
+  .cover p{font-weight:700;color:#f5ecd5;font-size:32px;line-height:1.3;-webkit-text-stroke:.5px #f5ecd5;
+           white-space:nowrap;width:max-content;max-width:none}
+
+  .head-title{font-weight:700;flex:none;display:flex;justify-content:space-between;align-items:center;
+              color:var(--theme-dark);font-size:64px;line-height:1.3;-webkit-text-stroke:1.2px var(--theme-dark);
+              white-space:nowrap;gap:16px;min-width:0}
+  .head-title .page-title-text{display:inline-block;width:max-content;white-space:nowrap}
+  .head-title small{flex:none;font-size:32px;color:#fff;background:var(--accent);border-radius:12px;
+                    padding:6px 18px;-webkit-text-stroke:0;line-height:1.3;white-space:nowrap}
+  .table{flex:1;min-height:0;display:flex;flex-direction:column;border-radius:12px;
+         overflow:hidden;border:2px solid var(--border);font-size:22px;color:var(--text);background:#fff}
+  .row{flex:1;min-height:0;display:grid;grid-template-columns:48% 34% 18%}
+  .row>div{display:flex;align-items:center;justify-content:flex-start;padding:4px 5px;min-width:0;overflow:hidden;
+           line-height:1.14;white-space:normal;word-break:normal;text-align:left;
+           border-bottom:1px solid var(--gridline)}
+  .row>div:not(:last-child){border-right:1px solid var(--gridline)}
+  .row>div .cell-text{display:block;flex:0 1 auto;width:100%;max-width:100%;white-space:normal;
+                      text-align:left;text-align-last:left;word-break:normal;overflow-wrap:normal}
+  .row>div:nth-child(2) .cell-text{width:100%;white-space:normal;text-align:justify;text-align-last:left;
+                                  overflow-wrap:normal;word-break:normal;hyphens:none}
+  .row:last-child>div{border-bottom:0}
+  .row:nth-child(even){background:var(--soft-row)}
+  .row>div{font-weight:700;-webkit-text-stroke:.35px var(--text)}
+  .row>div:first-child{color:var(--accent);-webkit-text-stroke:.45px var(--accent)}
+  .row:not(.head)>div:first-child{justify-content:center;text-align:center}
+  .row.head>div:first-child{justify-content:center;text-align:center}
+  .row.head{font-weight:700;flex:none;background:linear-gradient(90deg,var(--theme-dark),var(--theme-mid));font-size:40px;white-space:nowrap}
+  .row.head>div{color:#fff;padding:6px 5px;border:0;-webkit-text-stroke:.35px #fff;white-space:nowrap;
+                justify-content:flex-start;text-align:left}
+  .row.head>div:not(:last-child){border-right:1px solid rgba(255,255,255,.28)}
+  .table{font-size:36px}
+  .row.head>div{font-weight:700}
+  .content .head-title{font-weight:700}
+</style>
+</head>
+<body>
+<div class="toolbar"><button id="allBtn">Download All PNGs</button></div>
+<div id="pages"></div>
+
+<script>
+/* ---------- DATA (edit here) ---------- */
+const MAX_ROWS = 10;
+const TITLE = "International Organisations — HQ & Estd";
+const COVER1 = "Very Important";
+const COVER2 = "International Organisations";
+const SUB = "Headquarters & Year of Establishment";
+const HEADS = ["Organisation", "Headquarter", "Estd"];
+const DATA = [
+  ["International Committee of the Red Cross (ICRC)", "Geneva, Switzerland", "1863"],
+  ["International Telecommunication Union (ITU)", "Geneva, Switzerland", "1865"],
+  ["Universal Postal Union (UPU)", "Bern, Switzerland", "1874"],
+  ["International Olympic Committee (IOC)", "Lausanne, Switzerland", "1894"],
+  ["Permanent Court of Arbitration (PCA)", "The Hague, Netherlands", "1899"],
+  ["FIFA (Football)", "Zurich, Switzerland", "1904"],
+  ["International Cricket Council (ICC)", "Dubai, UAE", "1909"],
+  ["International Labour Organization (ILO)", "Geneva, Switzerland", "1919"],
+  ["International Chamber of Commerce (ICC)", "Paris, France", "1919"],
+  ["International Criminal Police Organization (INTERPOL)", "Lyon, France", "1923"],
+  ["International Hockey Federation (FIH)", "Lausanne, Switzerland", "1924"],
+  ["International Chess Federation (FIDE)", "Lausanne, Switzerland", "1924"],
+  ["Bank for International Settlements (BIS)", "Basel, Switzerland", "1930"],
+  ["Commonwealth of Nations", "London, UK", "1931"],
+  ["Badminton World Federation (BWF)", "Kuala Lumpur, Malaysia", "1934"],
+  ["International Civil Aviation Organization (ICAO)", "Montreal, Canada", "1944"],
+  ["United Nations (UN)", "New York, USA", "1945"],
+  ["Food and Agriculture Organization (FAO)", "Rome, Italy", "1945"],
+  ["International Court of Justice (ICJ)", "The Hague, Netherlands", "1945"],
+  ["International Monetary Fund (IMF)", "Washington, D.C., USA", "1945"],
+  ["World Bank Group", "Washington, D.C., USA", "1945"],
+  ["UNESCO", "Paris, France", "1945"],
+  ["Arab League", "Cairo, Egypt", "1945"],
+  ["UNICEF", "New York, USA", "1946"],
+  ["International Organization for Standardization (ISO)", "Geneva, Switzerland", "1947"],
+  ["World Health Organization (WHO)", "Geneva, Switzerland", "1948"],
+  ["International Maritime Organization (IMO)", "London, UK", "1948"],
+  ["International Union for Conservation of Nature (IUCN)", "Gland, Switzerland", "1948"],
+  ["NATO", "Brussels, Belgium", "1949"],
+  ["World Meteorological Organization (WMO)", "Geneva, Switzerland", "1950"],
+  ["United Nations High Commissioner for Refugees (UNHCR)", "Geneva, Switzerland", "1950"],
+  ["Colombo Plan", "Colombo, Sri Lanka", "1950"],
+  ["World Customs Organization (WCO)", "Brussels, Belgium", "1952"],
+  ["CERN (European Organization for Nuclear Research)", "Geneva, Switzerland", "1954"],
+  ["International Atomic Energy Agency (IAEA)", "Vienna, Austria", "1957"],
+  ["NASA (Space Agency)", "Washington, D.C., USA", "1958"],
+  ["OPEC", "Vienna, Austria", "1960"],
+  ["Amnesty International", "London, UK", "1961"],
+  ["World Wide Fund for Nature (WWF)", "Gland, Switzerland", "1961"],
+  ["OECD", "Paris, France", "1961"],
+  ["World Food Programme (WFP)", "Rome, Italy", "1961"],
+  ["Non-Aligned Movement (NAM)", "Central Jakarta, Indonesia", "1961"],
+  ["UNCTAD", "Geneva, Switzerland", "1964"],
+  ["UNDP", "New York, USA", "1965"],
+  ["Asian Development Bank (ADB)", "Manila, Philippines", "1966"],
+  ["United Nations Industrial Development Organization (UNIDO)", "Vienna, Austria", "1966"],
+  ["ASEAN", "Jakarta, Indonesia", "1967"],
+  ["World Intellectual Property Organization (WIPO)", "Geneva, Switzerland", "1967"],
+  ["Organisation of Islamic Cooperation (OIC)", "Jeddah, Saudi Arabia", "1969"],
+  ["World Economic Forum (WEF)", "Cologny, Switzerland", "1971"],
+  ["Médecins Sans Frontières (Doctors Without Borders)", "Geneva, Switzerland", "1971"],
+  ["United Nations Environment Programme (UNEP)", "Nairobi, Kenya", "1972"],
+  ["European Space Agency (ESA)", "Paris, France", "1975"],
+  ["International Fund for Agricultural Development (IFAD)", "Rome, Italy", "1977"],
+  ["Gulf Cooperation Council (GCC)", "Riyadh, Saudi Arabia", "1981"],
+  ["SAARC", "Kathmandu, Nepal", "1985"],
+  ["Financial Action Task Force (FATF)", "Paris, France", "1989"],
+  ["Asia-Pacific Economic Cooperation (APEC)", "Queenstown, Singapore", "1989"],
+  ["European Union (EU)", "Brussels, Belgium", "1993"],
+  ["Transparency International", "Berlin, Germany", "1993"],
+  ["World Trade Organization (WTO)", "Geneva, Switzerland", "1995"],
+  ["BIMSTEC", "Dhaka, Bangladesh", "1997"],
+  ["Organisation for the Prohibition of Chemical Weapons (OPCW)", "The Hague, Netherlands", "1997"],
+  ["ICANN (Internet Governance)", "Los Angeles, USA", "1998"],
+  ["Shanghai Cooperation Organisation (SCO)", "Beijing, China", "2001"],
+  ["International Criminal Court (ICC)", "The Hague, Netherlands", "2002"],
+  ["African Union (AU)", "Addis Ababa, Ethiopia", "2002"],
+  ["International Renewable Energy Agency (IRENA)", "Abu Dhabi, UAE", "2009"],
+  ["UN Women", "New York, USA", "2010"],
+  ["New Development Bank (NDB / BRICS Bank)", "Shanghai, China", "2014"],
+  ["International Solar Alliance (ISA)", "Gurugram, India", "2015"],
+  ["Asian Infrastructure Investment Bank (AIIB)", "Beijing, China", "2016"],
+  ["Coalition for Disaster Resilient Infrastructure (CDRI)", "New Delhi, India", "2019"]
+];
+
+/* ---------- BUILD ---------- */
+const mount = document.getElementById("pages"), items = [];
+const n = Math.ceil(DATA.length / MAX_ROWS), per = Math.ceil(DATA.length / n);
+const e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function add(html, cls, isTable){
+  const h = document.createElement("div"); h.className = "holder";
+  h.innerHTML = `<div class="stage"><div class="page ${cls}">${html}<div class="wm">Preparekora.in</div></div></div>`;
+  const b = document.createElement("div"); b.className = "btn-row";
+  const idx = items.length;
+  b.innerHTML = `<button>Export PNG ${idx+1}</button>`;
+  mount.append(h,b);
+  items.push({holder:h,stage:h.querySelector(".stage"),page:h.querySelector(".page"),
+              table:isTable?h.querySelector(".table"):null});
+  b.querySelector("button").onclick = () => exportPng(idx);
+}
+
+add(`<div class="frame">
+      <div class="cover-content" id="coverContent">
+        <h1 id="coverH1">${e(COVER1)}</h1>
+        <h2 id="coverH2">${e(COVER2)}</h2>
+        <div class="line" aria-hidden="true"></div>
+        <p id="coverSubtitle">${e(SUB)}</p>
+      </div>
+    </div>`,"cover",false);
+
+for(let p=0;p<n;p++){
+  const rows=DATA.slice(p*per,(p+1)*per);
+  add(`<div class="frame">
+    <div class="head-title"><span class="page-title-text">${e(TITLE)}</span><small>${p+1} / ${n}</small></div>
+    <div class="table">
+      <div class="row head">${HEADS.map(h=>`<div><span class="cell-text">${e(h)}</span></div>`).join("")}</div>
+      ${rows.map(r=>`<div class="row"><div><span class="cell-text">${e(r[0])}</span></div><div><span class="cell-text">${e(r[1])}</span></div><div><span class="cell-text">${e(r[2])}</span></div></div>`).join("")}
+    </div></div>`,"content",true);
+}
+
+/* ---------- DYNAMIC COVER FIT + PAGE-WISE SINGLE-LINE FIT ---------- */
+const coverContent = document.getElementById("coverContent");
+const coverH1 = document.getElementById("coverH1");
+const coverH2 = document.getElementById("coverH2");
+const coverSubtitle = document.getElementById("coverSubtitle");
+
+const measureCanvas = document.createElement('canvas');
+const measureContext = measureCanvas.getContext('2d');
+
+function measureTextWidth(element, fontSize){
+  const style = getComputedStyle(element);
+  const family = style.fontFamily || '"Times New Roman", Times, serif';
+  const weight = style.fontWeight || 'normal';
+  const fontStyle = style.fontStyle || 'normal';
+  measureContext.font = `${fontStyle} ${weight} ${fontSize}px ${family}`;
+  // Include a small allowance for text stroke and browser rasterization.
+  return measureContext.measureText(element.textContent || '').width + 6;
+}
+
+function fitTextToWidth(element, preferredSize, minimumSize, safeWidth){
+  if(!element)return preferredSize;
+  const measuredWidth = measureTextWidth(element, preferredSize);
+  const fitted = measuredWidth > safeWidth && measuredWidth > 0
+    ? Math.max(minimumSize, preferredSize * (safeWidth / measuredWidth) * 0.97)
+    : preferredSize;
+  element.style.fontSize = `${fitted}px`;
+  return fitted;
+}
+
+function justifyCoverContent(){
+  if(!coverContent)return;
+  const style = getComputedStyle(coverContent);
+  const horizontalPadding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+  const verticalPadding = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+  const safeWidth = Math.max(120, coverContent.clientWidth - horizontalPadding - 14);
+  const safeHeight = Math.max(120, coverContent.clientHeight - verticalPadding - 8);
+
+  // Preserve the approved cover sizes as the starting point, shrinking only when text needs it.
+  fitTextToWidth(coverH1, 140, 48, safeWidth);
+  fitTextToWidth(coverH2, 120, 44, safeWidth);
+  fitTextToWidth(coverSubtitle, 32, 16, safeWidth);
+
+  const children = [coverH1, coverH2, coverContent.querySelector('.line'), coverSubtitle];
+  const contentHeight = children.reduce((sum, item) => sum + item.getBoundingClientRect().height, 0);
+  const gap = Math.max(10, Math.min(30, (safeHeight - contentHeight) / (children.length * 2.4)));
+  coverContent.style.gap = `${gap}px`;
+  coverContent.style.justifyContent = 'center';
+  coverContent.style.alignItems = 'center';
+}
+
+function layoutContentPages(){
+  const BODY_SIZE = 28;
+  const HEADER_SIZE = 34;
+
+  items.forEach(it=>{
+    if(!it.table)return;
+    it.table.querySelectorAll('.row').forEach(row=>{
+      row.style.gridTemplateColumns = '48% 34% 18%';
+    });
+    it.table.style.fontSize = `${BODY_SIZE}px`;
+    const heading = it.table.querySelector('.row.head');
+    if(heading) heading.style.fontSize = `${HEADER_SIZE}px`;
+
+    // Keep the page title fitted beside the page number; table text remains at fixed size.
+    const title = it.page.querySelector('.page-title-text');
+    const header = it.page.querySelector('.head-title');
+    const pageNumber = it.page.querySelector('.head-title small');
+    if(title && header && pageNumber){
+      const safeWidth = Math.max(100, header.clientWidth - pageNumber.getBoundingClientRect().width - 36);
+      fitTextToWidth(title, 64, 18, safeWidth);
+    }
+  });
+}
+
+function fitAllText(){
+  justifyCoverContent();
+  layoutContentPages();
+}
+
+function scale(){
+  const s=Math.min(1,(innerWidth-32)/1080);
+  items.forEach(it=>{
+    it.stage.style.transform=`scale(${s})`;
+    it.holder.style.width=1080*s+"px"; it.holder.style.height=1080*s+"px";
+  });
+}
+
+/* ---------- EXPORT (1:1, 2160 x 2160) ---------- */
+async function exportPng(i){
+  const it=items[i], prev=it.stage.style.transform;
+  it.stage.style.transform="none";
+  try{
+    const c=await html2canvas(it.page,{scale:2,width:1080,height:1080,
+      backgroundColor:getComputedStyle(it.page).backgroundColor,scrollX:0,scrollY:-scrollY});
+    await new Promise(resolve=>c.toBlob(blob=>{
+      if(!blob){resolve();return;}
+      const a=document.createElement("a");
+      const url=URL.createObjectURL(blob);
+      a.href=url; a.download=`international-organisations-${i+1}.png`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      resolve();
+    },"image/png"));
+  }finally{it.stage.style.transform=prev;}
+}
+
+document.getElementById("allBtn").onclick=async()=>{
+  for(let i=0;i<items.length;i++){
+    await exportPng(i);
+    await new Promise(resolve=>setTimeout(resolve,400));
+  }
+};
+
+(async()=>{
+  try{await document.fonts.load('20px "Jyotirupa"');}catch(_){}
+  await document.fonts.ready;
+  fitAllText(); scale();
+})();
+addEventListener("resize",()=>{fitAllText();scale();});
+</script>
+</body>
+</html>

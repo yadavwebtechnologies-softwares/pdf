@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="as">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>International Organisations — HQ &amp; Estd — PrepareKora</title>
+<title>আন্তৰ্জাতিক সংস্থাসমূহ — মুখ্য কাৰ্যালয় আৰু স্থাপন — PrepareKora</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <style>
   /* Jyotirupa Assamese Font */
@@ -113,96 +113,97 @@
 </style>
 </head>
 <body>
-<div class="toolbar"><button id="allBtn">Download All PNGs</button></div>
+<div class="toolbar"><button id="allBtn">সকলো PNG ডাউনলোড কৰক</button></div>
 <div id="pages"></div>
 
 <script>
 /* ---------- DATA (edit here) ---------- */
 const MAX_ROWS = 10;
-const TITLE = "International Organisations — HQ & Estd";
-const COVER1 = "Very Important";
-const COVER2 = "International Organisations";
-const SUB = "Headquarters & Year of Establishment";
-const HEADS = ["Organisation", "Headquarter", "Estd"];
+const TITLE = "আন্তৰ্জাতিক সংস্থাসমূহ — মুখ্য কাৰ্যালয় আৰু স্থাপন";
+const COVER1 = "অতি গৰুত্বপূৰ্ণ";
+const COVER2 = "আন্তৰ্জাতিক সংস্থা";
+const SUB = "মুখ্য কাৰ্যালয় আৰু স্থাপনৰ বছৰ";
+const HEADS = ["সংস্থা", "মুখ্য কাৰ্যালয়", "স্থাপন"];
 const DATA = [
-  ["International Committee of the Red Cross (ICRC)", "Geneva, Switzerland", "1863"],
-  ["International Telecommunication Union (ITU)", "Geneva, Switzerland", "1865"],
-  ["Universal Postal Union (UPU)", "Bern, Switzerland", "1874"],
-  ["International Olympic Committee (IOC)", "Lausanne, Switzerland", "1894"],
-  ["Permanent Court of Arbitration (PCA)", "The Hague, Netherlands", "1899"],
-  ["FIFA (Football)", "Zurich, Switzerland", "1904"],
-  ["International Cricket Council (ICC)", "Dubai, UAE", "1909"],
-  ["International Labour Organization (ILO)", "Geneva, Switzerland", "1919"],
-  ["International Chamber of Commerce (ICC)", "Paris, France", "1919"],
-  ["International Criminal Police Organization (INTERPOL)", "Lyon, France", "1923"],
-  ["International Hockey Federation (FIH)", "Lausanne, Switzerland", "1924"],
-  ["International Chess Federation (FIDE)", "Lausanne, Switzerland", "1924"],
-  ["Bank for International Settlements (BIS)", "Basel, Switzerland", "1930"],
-  ["Commonwealth of Nations", "London, UK", "1931"],
-  ["Badminton World Federation (BWF)", "Kuala Lumpur, Malaysia", "1934"],
-  ["International Civil Aviation Organization (ICAO)", "Montreal, Canada", "1944"],
-  ["United Nations (UN)", "New York, USA", "1945"],
-  ["Food and Agriculture Organization (FAO)", "Rome, Italy", "1945"],
-  ["International Court of Justice (ICJ)", "The Hague, Netherlands", "1945"],
-  ["International Monetary Fund (IMF)", "Washington, D.C., USA", "1945"],
-  ["World Bank Group", "Washington, D.C., USA", "1945"],
-  ["UNESCO", "Paris, France", "1945"],
-  ["Arab League", "Cairo, Egypt", "1945"],
-  ["UNICEF", "New York, USA", "1946"],
-  ["International Organization for Standardization (ISO)", "Geneva, Switzerland", "1947"],
-  ["World Health Organization (WHO)", "Geneva, Switzerland", "1948"],
-  ["International Maritime Organization (IMO)", "London, UK", "1948"],
-  ["International Union for Conservation of Nature (IUCN)", "Gland, Switzerland", "1948"],
-  ["NATO", "Brussels, Belgium", "1949"],
-  ["World Meteorological Organization (WMO)", "Geneva, Switzerland", "1950"],
-  ["United Nations High Commissioner for Refugees (UNHCR)", "Geneva, Switzerland", "1950"],
-  ["Colombo Plan", "Colombo, Sri Lanka", "1950"],
-  ["World Customs Organization (WCO)", "Brussels, Belgium", "1952"],
-  ["CERN (European Organization for Nuclear Research)", "Geneva, Switzerland", "1954"],
-  ["International Atomic Energy Agency (IAEA)", "Vienna, Austria", "1957"],
-  ["NASA (Space Agency)", "Washington, D.C., USA", "1958"],
-  ["OPEC", "Vienna, Austria", "1960"],
-  ["Amnesty International", "London, UK", "1961"],
-  ["World Wide Fund for Nature (WWF)", "Gland, Switzerland", "1961"],
-  ["OECD", "Paris, France", "1961"],
-  ["World Food Programme (WFP)", "Rome, Italy", "1961"],
-  ["Non-Aligned Movement (NAM)", "Central Jakarta, Indonesia", "1961"],
-  ["UNCTAD", "Geneva, Switzerland", "1964"],
-  ["UNDP", "New York, USA", "1965"],
-  ["Asian Development Bank (ADB)", "Manila, Philippines", "1966"],
-  ["United Nations Industrial Development Organization (UNIDO)", "Vienna, Austria", "1966"],
-  ["ASEAN", "Jakarta, Indonesia", "1967"],
-  ["World Intellectual Property Organization (WIPO)", "Geneva, Switzerland", "1967"],
-  ["Organisation of Islamic Cooperation (OIC)", "Jeddah, Saudi Arabia", "1969"],
-  ["World Economic Forum (WEF)", "Cologny, Switzerland", "1971"],
-  ["Médecins Sans Frontières (Doctors Without Borders)", "Geneva, Switzerland", "1971"],
-  ["United Nations Environment Programme (UNEP)", "Nairobi, Kenya", "1972"],
-  ["European Space Agency (ESA)", "Paris, France", "1975"],
-  ["International Fund for Agricultural Development (IFAD)", "Rome, Italy", "1977"],
-  ["Gulf Cooperation Council (GCC)", "Riyadh, Saudi Arabia", "1981"],
-  ["SAARC", "Kathmandu, Nepal", "1985"],
-  ["Financial Action Task Force (FATF)", "Paris, France", "1989"],
-  ["Asia-Pacific Economic Cooperation (APEC)", "Queenstown, Singapore", "1989"],
-  ["European Union (EU)", "Brussels, Belgium", "1993"],
-  ["Transparency International", "Berlin, Germany", "1993"],
-  ["World Trade Organization (WTO)", "Geneva, Switzerland", "1995"],
-  ["BIMSTEC", "Dhaka, Bangladesh", "1997"],
-  ["Organisation for the Prohibition of Chemical Weapons (OPCW)", "The Hague, Netherlands", "1997"],
-  ["ICANN (Internet Governance)", "Los Angeles, USA", "1998"],
-  ["Shanghai Cooperation Organisation (SCO)", "Beijing, China", "2001"],
-  ["International Criminal Court (ICC)", "The Hague, Netherlands", "2002"],
-  ["African Union (AU)", "Addis Ababa, Ethiopia", "2002"],
-  ["International Renewable Energy Agency (IRENA)", "Abu Dhabi, UAE", "2009"],
-  ["UN Women", "New York, USA", "2010"],
-  ["New Development Bank (NDB / BRICS Bank)", "Shanghai, China", "2014"],
-  ["International Solar Alliance (ISA)", "Gurugram, India", "2015"],
-  ["Asian Infrastructure Investment Bank (AIIB)", "Beijing, China", "2016"],
-  ["Coalition for Disaster Resilient Infrastructure (CDRI)", "New Delhi, India", "2019"]
+  ["ৰেড ক্ৰছৰ আন্তৰ্জাতিক সমিতি (ICRC)", "জেনেভা, ছুইজাৰলেণ্ড", "1863"],
+  ["আন্তৰ্জাতিক দূৰসংযোগ সংস্থা (ITU)", "জেনেভা, ছুইজাৰলেণ্ড", "1865"],
+  ["বিশ্ব ডাক সংস্থা (UPU)", "বেৰ্ন, ছুইজাৰলেণ্ড", "1874"],
+  ["আন্তৰ্জাতিক অলিম্পিক সমিতি (IOC)", "লوزান, ছুইজাৰলেণ্ড", "1894"],
+  ["স্থায়ী সালিচ সমিতি (PCA)", "হেগ, নেডাৰলেণ্ড", "1899"],
+  ["আন্তৰ্জাতিক ফুটবল ফেডাৰেচন (FIFA)", "জুৰিখ, ছুইজাৰলেণ্ড", "1904"],
+  ["আন্তৰ্জাতিক ক্ৰিকেট পৰিষদ (ICC)", "দুবাই, সংযুক্ত আৰৱ আমিৰাত", "1909"],
+  ["আন্তৰ্জাতিক শ্ৰম সংস্থা (ILO)", "জেনেভা, ছুইজাৰলেণ্ড", "1919"],
+  ["আন্তৰ্জাতিক বাণিজ্য পৰিষদ (ICC)", "পেৰিছ, ফ্ৰান্স", "1919"],
+  ["আন্তৰ্জাতিক অপৰাধ আৰক্ষী সংস্থা (INTERPOL)", "লিয়ন, ফ্ৰান্স", "1923"],
+  ["আন্তৰ্জাতিক হকী ফেডাৰেচন (FIH)", "লوزান, ছুইজাৰলেণ্ড", "1924"],
+  ["আন্তৰ্জাতিক দবা ফেডাৰেচন (FIDE)", "লوزান, ছুইজাৰলেণ্ড", "1924"],
+  ["আন্তৰ্জাতিক নিষ্পত্তি বেংক (BIS)", "বাছেল, ছুইজাৰলেণ্ড", "1930"],
+  ["ৰাষ্ট্ৰমণ্ডল (Commonwealth of Nations)", "লণ্ডন, যুক্তৰাজ্য", "1931"],
+  ["বিশ্ব বেডমিণ্টন ফেডাৰেচন (BWF)", "কুৱালালামপুৰ, মালয়েছিয়া", "1934"],
+  ["আন্তৰ্জাতিক অসামৰিক বিমান চলাচল সংস্থা (ICAO)", "মণ্ট্ৰিয়েল, কানাডা", "1944"],
+  ["ৰাষ্ট্ৰসংঘ (UN)", "নিউয়ৰ্ক, আমেৰিকা যুক্তৰাষ্ট্ৰ", "1945"],
+  ["খাদ্য আৰু কৃষি সংস্থা (FAO)", "ৰোম, ইটালী", "1945"],
+  ["আন্তৰ্জাতিক ন্যায়ালয় (ICJ)", "হেগ, নেডাৰলেণ্ড", "1945"],
+  ["আন্তৰ্জাতিক মুদ্ৰা পুঁজি (IMF)", "ৱাশ্বিংটন ডি.চি., আমেৰিকা যুক্তৰাষ্ট্ৰ", "1945"],
+  ["বিশ্ব বেংক গোট (World Bank Group)", "ৱাশ্বিংটন ডি.চি., আমেৰিকা যুক্তৰাষ্ট্ৰ", "1945"],
+  ["ইউনেস্কো (UNESCO)", "পেৰিছ, ফ্ৰান্স", "1945"],
+  ["আৰৱ লীগ (Arab League)", "কাইৰো, ইজিপ্ত", "1945"],
+  ["ইউনিচেফ (UNICEF)", "নিউয়ৰ্ক, আমেৰিকা যুক্তৰাষ্ট্ৰ", "1946"],
+  ["আন্তৰ্জাতিক মান সংস্থা (ISO)", "জেনেভা, ছুইজাৰলেণ্ড", "1947"],
+  ["বিশ্ব স্বাস্থ্য সংস্থা (WHO)", "জেনেভা, ছুইজাৰলেণ্ড", "1948"],
+  ["আন্তৰ্জাতিক সামুদ্ৰিক সংস্থা (IMO)", "লণ্ডন, যুক্তৰাজ্য", "1948"],
+  ["প্ৰকৃতি সংৰক্ষণৰ আন্তৰ্জাতিক সংস্থা (IUCN)", "গ্লেণ্ড, ছুইজাৰলেণ্ড", "1948"],
+  ["নেটো (NATO)", "ব্ৰাছেলছ, বেলজিয়াম", "1949"],
+  ["বিশ্ব বতৰ বিজ্ঞান সংস্থা (WMO)", "জেনেভা, ছুইজাৰলেণ্ড", "1950"],
+  ["শৰণাৰ্থী বিষয়ক ৰাষ্ট্ৰসংঘৰ উচ্চায়ুক্ত (UNHCR)", "জেনেভা, ছুইজাৰলেণ্ড", "1950"],
+  ["কলম্বো পৰিকল্পনা (Colombo Plan)", "কলম্বো, শ্ৰীলংকা", "1950"],
+  ["বিশ্ব সীমা শুল্ক সংস্থা (WCO)", "ব্ৰাছেলছ, বেলজিয়াম", "1952"],
+  ["চাৰ্ন (CERN)", "জেনেভা, ছুইজাৰলেণ্ড", "1954"],
+  ["আন্তৰ্জাতিক পৰমাণু শক্তি সংস্থা (IAEA)", "ভিয়েনা, অষ্ট্ৰিয়া", "1957"],
+  ["নাছা (NASA)", "ৱাশ্বিংটন ডি.চি., আমেৰিকা যুক্তৰাষ্ট্ৰ", "1958"],
+  ["অ'পেক (OPEC)", "ভিয়েনা, অষ্ট্ৰিয়া", "1960"],
+  ["এম্নেষ্টি ইণ্টাৰনেশ্যনেল", "লণ্ডন, যুক্তৰাজ্য", "1961"],
+  ["বিশ্ব বন্যজীৱ পুঁজি (WWF)", "গ্লেণ্ড, ছুইজাৰলেণ্ড", "1961"],
+  ["অৰ্থনৈতিক সহযোগিতা আৰু উন্নয়ন সংস্থা (OECD)", "পেৰিছ, ফ্ৰান্স", "1961"],
+  ["বিশ্ব খাদ্য কাৰ্যসূচী (WFP)", "ৰোম, ইটালী", "1961"],
+  ["নিৰপেক্ষ আন্দোলন (NAM)", "কেন্দ্ৰীয় জাকাৰ্টা, ইণ্ডোনেছিয়া", "1961"],
+  ["ৰাষ্ট্ৰসংঘৰ বাণিজ্য আৰু উন্নয়ন সন্মিলন (UNCTAD)", "জেনেভা, ছুইজাৰলেণ্ড", "1964"],
+  ["ৰাষ্ট্ৰসংঘৰ উন্নয়ন কাৰ্যসূচী (UNDP)", "নিউয়ৰ্ক, আমেৰিকা যুক্তৰাষ্ট্ৰ", "1965"],
+  ["এছীয় উন্নয়ন বেংক (ADB)", "মেনিলা, ফিলিপাইন", "1966"],
+  ["ৰাষ্ট্ৰসংঘৰ ঔদ্যোগিক উন্নয়ন সংস্থা (UNIDO)", "ভিয়েনা, অষ্ট্ৰিয়া", "1966"],
+  ["আছিয়ান (ASEAN)", "জাকাৰ্টা, ইণ্ডোনেছিয়া", "1967"],
+  ["বিশ্ব বৌদ্ধিক সম্পত্তি সংস্থা (WIPO)", "জেনেভা, ছুইজাৰলেণ্ড", "1967"],
+  ["ইছলামিক সহযোগিতা সংস্থা (OIC)", "জেদ্দা, চৌদি আৰৱ", "1969"],
+  ["বিশ্ব অৰ্থনৈতিক মঞ্চ (WEF)", "ক'লগ্নি, ছুইজাৰলেণ্ড", "1971"],
+  ["সীমান্তবিহীন চিকিৎসক (MSF)", "জেনেভা, ছুইজাৰলেণ্ড", "1971"],
+  ["ৰাষ্ট্ৰসংঘৰ পৰিৱেশ কাৰ্যসূচী (UNEP)", "নাইৰোবি, কেনিয়া", "1972"],
+  ["ইউৰোপীয় মহাকাশ সংস্থা (ESA)", "পেৰিছ, ফ্ৰান্স", "1975"],
+  ["কৃষি উন্নয়নৰ আন্তৰ্জাতিক পুঁজি (IFAD)", "ৰোম, ইটালী", "1977"],
+  ["উপসাগৰীয় সহযোগিতা পৰিষদ (GCC)", "ৰিয়াদ, চৌদি আৰৱ", "1981"],
+  ["ছাৰ্ক (SAARC)", "কাঠমাণ্ডু, নেপাল", "1985"],
+  ["আৰ্থিক কাৰ্য্যবাহী বাহিনী (FATF)", "পেৰিছ, ফ্ৰান্স", "1989"],
+  ["এছিয়া-পেচিফিক অৰ্থনৈতিক সহযোগিতা (APEC)", "কুইনষ্টাউন, ছিংগাপুৰ", "1989"],
+  ["ইউৰোপীয় সংঘ (EU)", "ব্ৰাছেলছ, বেলজিয়াম", "1993"],
+  ["ট্ৰেন্সপাৰেন্সি ইণ্টাৰনেশ্যনেল", "বাৰ্লিন, জাৰ্মানী", "1993"],
+  ["বিশ্ব বাণিজ্য সংস্থা (WTO)", "জেনেভা, ছুইজাৰলেণ্ড", "1995"],
+  ["বীম্ষ্টেক (BIMSTEC)", "ঢাকা, বাংলাদেশ", "1997"],
+  ["ৰাসায়নিক অস্ত্ৰ নিষিদ্ধকৰণ সংস্থা (OPCW)", "হেগ, নেডাৰলেণ্ড", "1997"],
+  ["আইকেন (ICANN)", "লছ এঞ্জেলছ, আমেৰিকা যুক্তৰাষ্ট্ৰ", "1998"],
+  ["ছাংহাই সহযোগিতা সংস্থা (SCO)", "বেইজিং, চীন", "2001"],
+  ["আন্তৰ্জাতিক অপৰাধ ন্যায়ালয় (ICC)", "হেগ, নেডাৰলেণ্ড", "2002"],
+  ["আফ্ৰিকান সংঘ (AU)", "আডিছ আবাবা, ইথিঅ'পিয়া", "2002"],
+  ["আন্তৰ্জাতিক নবীকৰণযোগ্য শক্তি সংস্থা (IRENA)", "আবু ধাবি, সংযুক্ত আৰৱ আমিৰাত", "2009"],
+  ["ৰাষ্ট্ৰসংঘৰ মহিলা সংস্থা (UN Women)", "নিউয়ৰ্ক, আমেৰিকা যুক্তৰাষ্ট্ৰ", "2010"],
+  ["নতুন উন্নয়ন বেংক (NDB / BRICS Bank)", "ছাংহাই, চীন", "2014"],
+  ["আন্তৰ্জাতিক সৌৰ গোট (ISA)", "গুৰুগ্ৰাম, ভাৰত", "2015"],
+  ["এছীয় আন্তঃগাঁথনি বিনিয়োগ বেংক (AIIB)", "বেইজিং, চীন", "2016"],
+  ["দুৰ্যোগ সহনশীল আন্তঃগাঁথনিৰ মিত্ৰজোঁট (CDRI)", "নতুন দিল্লী, ভাৰত", "2019"]
 ];
 
 /* ---------- BUILD ---------- */
 const mount = document.getElementById("pages"), items = [];
 const n = Math.ceil(DATA.length / MAX_ROWS), per = Math.ceil(DATA.length / n);
+const as = x => String(x).replace(/[0-9]/g, d => "০১২৩৪৫৬৭৮৯"[Number(d)]);
 const e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 function add(html, cls, isTable){
@@ -210,7 +211,7 @@ function add(html, cls, isTable){
   h.innerHTML = `<div class="stage"><div class="page ${cls}">${html}<div class="wm">Preparekora.in</div></div></div>`;
   const b = document.createElement("div"); b.className = "btn-row";
   const idx = items.length;
-  b.innerHTML = `<button>Export PNG ${idx+1}</button>`;
+  b.innerHTML = `<button>PNG ৰপ্তানি ${as(idx+1)}</button>`;
   mount.append(h,b);
   items.push({holder:h,stage:h.querySelector(".stage"),page:h.querySelector(".page"),
               table:isTable?h.querySelector(".table"):null});
@@ -229,10 +230,10 @@ add(`<div class="frame">
 for(let p=0;p<n;p++){
   const rows=DATA.slice(p*per,(p+1)*per);
   add(`<div class="frame">
-    <div class="head-title"><span class="page-title-text">${e(TITLE)}</span><small>${p+1} / ${n}</small></div>
+    <div class="head-title"><span class="page-title-text">${e(TITLE)}</span><small>${as(p+1)} / ${as(n)}</small></div>
     <div class="table">
       <div class="row head">${HEADS.map(h=>`<div><span class="cell-text">${e(h)}</span></div>`).join("")}</div>
-      ${rows.map(r=>`<div class="row"><div><span class="cell-text">${e(r[0])}</span></div><div><span class="cell-text">${e(r[1])}</span></div><div><span class="cell-text">${e(r[2])}</span></div></div>`).join("")}
+      ${rows.map(r=>`<div class="row"><div><span class="cell-text">${e(r[0])}</span></div><div><span class="cell-text">${e(r[1])}</span></div><div><span class="cell-text">${as(r[2])}</span></div></div>`).join("")}
     </div></div>`,"content",true);
 }
 
@@ -334,7 +335,7 @@ async function exportPng(i){
       if(!blob){resolve();return;}
       const a=document.createElement("a");
       const url=URL.createObjectURL(blob);
-      a.href=url; a.download=`international-organisations-${i+1}.png`;
+      a.href=url; a.download=`international-organisations-as-${i+1}.png`;
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(()=>URL.revokeObjectURL(url),1000);
       resolve();

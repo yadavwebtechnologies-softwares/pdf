@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ANFR222023 General Knowledge solved question paper with answers and explanations.">
+  <title>ANFR222023 — General Knowledge Solved Paper</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    :root {
+  --ink: #20252b;
+  --muted: #66717d;
+  --line: #d9dee4;
+  --line-soft: #e9edf1;
+  --surface: #ffffff;
+  --surface-soft: #f7f8fa;
+  --accent: #303943;
+  --accent-soft: #eef1f4;
+  --good: #1f2933;
+  --page-width: 210mm;
+  --question-size: 21px;
+  --body-size: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  background: #eef0f2;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #eef0f2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.48;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.toolbar {
+  width: min(100% - 32px, var(--page-width));
+  margin: 18px auto 12px;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.toolbar-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.toolbar-kicker,
+.section-eyebrow {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+
+.toolbar-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.control-button {
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.control-button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button {
+  color: #fff;
+  background: #303943;
+  border-color: #303943;
+}
+
+.primary-button:hover {
+  background: #1f2730;
+}
+
+.secondary-button {
+  color: var(--ink);
+  background: #fff;
+}
+
+.secondary-button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: #aeb8c2;
+}
+
+.document {
+  width: min(100%, var(--page-width));
+  min-height: 297mm;
+  margin: 0 auto 28px;
+  padding: 14mm;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 8px 28px rgba(27, 39, 51, .08);
+}
+
+.paper-header {
+  padding-bottom: 17px;
+  border-bottom: 1px solid #aeb7c0;
+}
+
+.paper-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #58636e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.paper-subject {
+  text-align: right;
+}
+
+.paper-header h1 {
+  margin: 18px 0 3px;
+  font-size: 34px;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  font-weight: 750;
+}
+
+.paper-subtitle {
+  margin: 0;
+  color: #525d68;
+  font-size: 18px;
+}
+
+.paper-meta {
+  display: flex;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.paper-meta span + span::before {
+  content: "•";
+  margin-right: 18px;
+  color: #a2abb4;
+}
+
+.intro-panel {
+  margin: 18px 0 25px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft);
+}
+
+.intro-panel h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.intro-panel p {
+  margin: 0;
+  color: #4f5b66;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.answer-key-section {
+  margin: 0 0 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0 0 13px;
+}
+
+.section-heading h2 {
+  margin: 3px 0 0;
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.section-count {
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: #5d6873;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+
+.answer-key-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.key-cell {
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 2px;
+  border: 1px solid var(--line-soft);
+  border-radius: 5px;
+  background: #fff;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.key-number {
+  color: #7b8590;
+  font-size: 10px;
+}
+
+.key-answer {
+  font-weight: 800;
+}
+
+.key-flag {
+  color: #5d6873;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.key-legend {
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.questions-heading {
+  margin-bottom: 15px;
+}
+
+.question-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.question-card {
+  min-width: 0;
+  padding: 14px 15px 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.question-top {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.question-number {
+  width: 36px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cfd6dd;
+  border-radius: 5px;
+  background: #f6f7f8;
+  color: #303943;
+  font-size: 13px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.question-text {
+  margin: 0;
+  font-size: var(--question-size);
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -.012em;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 18px;
+  margin: 12px 0 13px 52px;
+}
+
+.option {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  gap: 6px;
+  align-items: start;
+  min-width: 0;
+  font-size: var(--body-size);
+  line-height: 1.38;
+}
+
+.option-label {
+  color: #4f5a65;
+  font-weight: 700;
+}
+
+.option-text {
+  overflow-wrap: anywhere;
+}
+
+.answer-panel {
+  margin: 0 0 0 52px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.answer-line {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.answer-line .answer-tag {
+  color: #59646e;
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+
+.answer-line .answer-value {
+  color: #20252b;
+}
+
+.explanation {
+  margin: 5px 0 0;
+  color: #48545f;
+  font-size: var(--body-size);
+  line-height: 1.48;
+}
+
+.editorial-note {
+  margin: 9px 0 0;
+  padding: 8px 10px;
+  border-left: 3px solid #87929d;
+  border-radius: 0 5px 5px 0;
+  background: #f4f6f8;
+  color: #414c56;
+  font-size: 13px;
+  line-height: 1.48;
+}
+
+.editorial-note strong {
+  color: #252d35;
+}
+
+.references-section {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid #aeb7c0;
+}
+
+.references-intro {
+  margin: -3px 0 10px;
+  color: #59646e;
+  font-size: 12px;
+}
+
+.reference-list {
+  margin: 0;
+  padding-left: 18px;
+  columns: 2;
+  column-gap: 28px;
+  color: #4f5b66;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.reference-list li {
+  break-inside: avoid;
+  margin: 0 0 5px;
+}
+
+.reference-list a {
+  color: #34414d;
+  text-decoration: underline;
+  text-decoration-color: #aab3bc;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+.paper-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line);
+  color: #76818c;
+  font-size: 10px;
+}
+
+body.print-mode {
+  background: #fff;
+}
+
+body.print-mode .document {
+  border-color: #cfd5db;
+  box-shadow: none;
+}
+
+body.print-mode .toolbar {
+  border-style: dashed;
+}
+
+@media (max-width: 700px) {
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toolbar-actions {
+    width: 100%;
+  }
+
+  .control-button {
+    flex: 1 1 auto;
+  }
+
+  .document {
+    padding: 22px 16px;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+  }
+
+  .paper-header h1 {
+    font-size: 29px;
+  }
+
+  .paper-meta {
+    gap: 6px 10px;
+  }
+
+  .paper-meta span + span::before {
+    margin-right: 10px;
+  }
+
+  .answer-key-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .question-top {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .question-number {
+    width: 32px;
+  }
+
+  .options-grid,
+  .answer-panel {
+    margin-left: 42px;
+  }
+
+  .options-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .reference-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .paper-topline {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .paper-subject {
+    text-align: left;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .question-card {
+    padding: 12px 11px;
+  }
+
+  .question-text {
+    font-size: 19px;
+  }
+
+  .option,
+  .explanation {
+    font-size: 16px;
+  }
+
+  .answer-line {
+    font-size: 19px;
+  }
+
+  .options-grid,
+  .answer-panel {
+    margin-left: 0;
+  }
+
+  .paper-footer {
+    flex-direction: column;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  html,
+  body {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+    color: #161a1e;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .document {
+    width: auto;
+    min-height: 0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .paper-header,
+  .intro-panel,
+  .answer-key-section,
+  .question-card,
+  .references-section,
+  .paper-footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .paper-header {
+    padding-bottom: 12px;
+  }
+
+  .paper-header h1 {
+    font-size: 29px;
+  }
+
+  .intro-panel {
+    margin: 13px 0 18px;
+    padding: 9px 11px;
+  }
+
+  .answer-key-section {
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+  }
+
+  .answer-key-grid {
+    gap: 3px;
+  }
+
+  .key-cell {
+    min-height: 25px;
+    border-radius: 3px;
+    font-size: 10px;
+  }
+
+  .key-number,
+  .key-flag {
+    font-size: 8px;
+  }
+
+  .question-list {
+    gap: 7px;
+  }
+
+  .question-card {
+    margin: 0;
+    padding: 10px 11px;
+    border: .7px solid #cfd5db;
+    border-radius: 6px;
+    box-shadow: none;
+  }
+
+  .question-text {
+    font-size: 21px;
+    line-height: 1.28;
+  }
+
+  .option {
+    font-size: 17px;
+    line-height: 1.32;
+  }
+
+  .options-grid {
+    margin-top: 8px;
+    margin-bottom: 9px;
+    gap: 5px 13px;
+  }
+
+  .answer-panel {
+    padding-top: 7px;
+  }
+
+  .answer-line {
+    font-size: 21px;
+  }
+
+  .explanation {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .editorial-note {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .references-section {
+    margin-top: 20px;
+    padding-top: 13px;
+  }
+
+  .reference-list {
+    font-size: 9px;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .paper-footer {
+    margin-top: 14px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="toolbar" role="toolbar" aria-label="Document controls">
+    <div class="toolbar-copy">
+      <span class="toolbar-kicker">PrepareKora Study Edition</span>
+      <span class="toolbar-title">ANFR222023 · General Knowledge</span>
+    </div>
+    <div class="toolbar-actions">
+      <button class="control-button secondary-button" id="togglePrintMode" type="button" aria-pressed="false">Print layout: Off</button>
+      <button class="control-button primary-button" id="printButton" type="button">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="document" id="document">
+    <header class="paper-header">
+      <div class="paper-topline">
+        <span class="paper-series">ANFR222023 · SET A</span>
+        <span class="paper-subject">GENERAL KNOWLEDGE</span>
+      </div>
+      <h1>General Knowledge</h1>
+      <p class="paper-subtitle">Solved Question Paper with Answers &amp; Explanations</p>
+      <div class="paper-meta">
+        <span>100 Multiple-Choice Questions</span>
+        <span>English Edition</span>
+        <span>A4 Print-Ready Layout</span>
+      </div>
+    </header>
+
+    <section class="intro-panel" aria-label="Paper information">
+      <h2>How to use this paper</h2>
+      <p>Each question includes its original options, the answer, and a short explanation. The answer key is provided first for quick revision. Notes marked with an asterisk identify wording that is ambiguous, outdated, or technically inaccurate in the source paper.</p>
+    </section>
+
+    <section class="answer-key-section" aria-labelledby="answerKeyTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">Quick revision</span>
+          <h2 id="answerKeyTitle">Answer Key</h2>
+        </div>
+        <span class="section-count">01–100</span>
+      </div>
+      <div id="answerKey" class="answer-key-grid" aria-label="Quick answer key"></div>
+      <p class="key-legend"><strong>†</strong> See the editorial note in that question. These notes preserve the likely exam-intended option while clarifying factual or wording issues.</p>
+    </section>
+
+    <section class="questions-section" aria-labelledby="questionsTitle">
+      <div class="section-heading questions-heading">
+        <div>
+          <span class="section-eyebrow">Solved set</span>
+          <h2 id="questionsTitle">Questions with Explanations</h2>
+        </div>
+        <span class="section-count">100 QUESTIONS</span>
+      </div>
+      <div id="questionList" class="question-list"></div>
+    </section>
+
+    <section class="references-section" aria-labelledby="referencesTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">Fact-checking</span>
+          <h2 id="referencesTitle">Selected References</h2>
+        </div>
+      </div>
+      <p class="references-intro">Selected official and specialist references used to verify current-affairs answers and editorial notes. Standard textbook facts are explained directly within the relevant solutions.</p>
+      <ul class="reference-list">
+        <li><a href="https://forest.and.nic.in/forest1/QP/GK-GSQP.pdf" target="_blank" rel="noopener noreferrer">Original ANFR222023 question paper</a></li>
+        <li><a href="https://www.unesco.org/en/memory-world/rigveda" target="_blank" rel="noopener noreferrer">UNESCO — Rigveda, Memory of the World Register</a></li>
+        <li><a href="https://www.icc-cricket.com/news/icc-mens-player-of-the-month-for-april-2023-revealed" target="_blank" rel="noopener noreferrer">ICC — Men's Player of the Month, April 2023</a></li>
+        <li><a href="https://presidentofindia.nic.in/press_releases/press-communique-1" target="_blank" rel="noopener noreferrer">President of India — Praveen Kumar Srivastava takes oath as CVC</a></li>
+        <li><a href="https://www.worldbank.org/en/news/press-release/2023/05/03/ajay-banga-selected-14th-president-of-the-world-bank" target="_blank" rel="noopener noreferrer">World Bank — Ajay Banga selected as President</a></li>
+        <li><a href="https://fsib.org.in/whatsnew/constitution-of-financial-services-institutions-bureau-wef-july-01-2022/" target="_blank" rel="noopener noreferrer">FSIB — Constitution and transfer of Banks Board Bureau functions</a></li>
+        <li><a href="https://www.nhb.org.in/about-us/" target="_blank" rel="noopener noreferrer">National Housing Bank — About and ownership history</a></li>
+        <li><a href="https://powo.science.kew.org/taxon/796556-1/general-information" target="_blank" rel="noopener noreferrer">Royal Botanic Gardens, Kew — Cardamom production history</a></li>
+        <li><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc2023517199601.pdf" target="_blank" rel="noopener noreferrer">Press Information Bureau — Sikkim, India's first fully organic state</a></li>
+        <li><a href="https://sansad.in/getFile/lsscommittee/Railways/18_Railways_1.pdf?source=loksabhadocs" target="_blank" rel="noopener noreferrer">Lok Sabha Committee on Railways — Indian Railways network position</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8727565/" target="_blank" rel="noopener noreferrer">Review — Management of amblyopia in paediatric patients</a></li>
+      </ul>
+    </section>
+
+    <footer class="paper-footer">
+      <span>ANFR222023 · General Knowledge · English Edition</span>
+      <span>Prepared for study and revision</span>
+    </footer>
+  </main>
+</body>
+</html>

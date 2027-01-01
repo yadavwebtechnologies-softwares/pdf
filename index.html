@@ -1,21 +1,15 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="as">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SLRC 2022 Paper 4 | Solved Question Paper with Explanations | PrepareKora.in</title>
-<meta name="description" content="SLRC 2022 Paper 4 solved English question paper with 100 answers and explanations, formatted for A4 printing by PrepareKora.in.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>উত্তৰ-পূৰ্বাঞ্চল ভাৰতৰ প্ৰধান উৎসৱসমূহ — PrepareKora</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <style>
-:root{
-  --ink:#17243b;--ink-soft:#34435d;--muted:#65738a;--line:#dce5f0;--line-strong:#bdcddd;
-  --paper:#fff;--canvas:#eef3f9;--blue:#3159b7;--blue-deep:#243f88;--teal:#1b9993;
-  --mint:#eaf8f5;--sky:#edf5ff;--lilac:#f2efff;--coral:#ff8b72;--gold:#f0c96d;
-  --green:#187b68;--radius:12px;
-}
-    /* Jyotirupa Assamese Font */
+/* Jyotirupa Assamese Font */
 @font-face {
     font-family: 'Jyotirupa';
-    src: url('./Jyotirupa.ttf') format('truetype');
+    src: url('./jyotirupa.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -26,1135 +20,567 @@ body,
 body * {
     font-family: 'Jyotirupa', 'Noto Sans', Arial, sans-serif !important;
 }
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--canvas);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-size:16px;line-height:1.55;text-align:justify}
-.toolbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 5px 20px rgba(28,48,83,.07);backdrop-filter:blur(10px)}
-.toolbar-brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;text-align:left}
-.brand-mark{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(140deg,var(--blue),var(--teal));font-size:14px;box-shadow:0 4px 12px rgba(49,89,183,.18)}
-.toolbar-note{font-size:12px;color:var(--muted);font-weight:600;text-align:left}
-.toolbar-actions{display:flex;gap:8px;align-items:center}
-.ui-button{border:0;border-radius:12px;padding:10px 15px;font-weight:800;font-size:13px;cursor:pointer;background:var(--blue);color:#fff;box-shadow:0 4px 12px rgba(49,89,183,.18)}
-.ui-button.secondary{background:#eef3fb;color:var(--blue-deep);border:1px solid var(--line);box-shadow:none}
-.pages{display:flex;flex-direction:column;align-items:center;gap:22px;padding:22px 12px 50px}
-.page{position:relative;flex:0 0 auto;width:210mm;height:297mm;background:var(--paper);overflow:hidden;box-shadow:0 12px 38px rgba(26,45,78,.13);break-after:page;page-break-after:always}
-.page:last-child{break-after:auto;page-break-after:auto}
-.page-frame{position:absolute;inset:7mm;border:1px solid #d7e1ed;border-radius:12px;pointer-events:none;z-index:4}
-.running-head{position:absolute;left:16mm;right:16mm;top:10mm;height:10mm;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:3mm;z-index:2}
-.running-brand{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:900;letter-spacing:.12em;color:var(--blue-deep);text-align:left}
-.running-dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
-.running-meta{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#8491a5;font-weight:800;text-align:right}
-.running-foot{position:absolute;left:16mm;right:16mm;bottom:10mm;border-top:1px solid var(--line);padding-top:2.5mm;display:flex;justify-content:space-between;align-items:center;color:#77859b;font-size:9px;letter-spacing:.08em;font-weight:700;text-transform:uppercase;z-index:2;text-align:left}
-.page-body{position:absolute;left:16mm;right:16mm;top:27mm;bottom:22mm;overflow:hidden;display:flex;flex-direction:column;gap:3.2mm;z-index:1}
-/* Cover */
-.cover-page{background:radial-gradient(circle at 92% 10%,#d7f6f1 0,transparent 28%),radial-gradient(circle at 8% 88%,#e6eaff 0,transparent 30%),#fff}
-.cover-topline{display:flex;justify-content:space-between;align-items:center;color:var(--blue-deep);font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
-.cover-edition{padding:6px 11px;border:1px solid #cddcf1;background:#f3f7ff;border-radius:12px;color:var(--blue);letter-spacing:.1em}
-.cover-kicker{margin-top:20mm;color:var(--teal);font-size:12px;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
-.cover-title{margin:7px 0 0;font-size:45px;line-height:1.02;letter-spacing:-.045em;color:#1b2f60;font-weight:900;text-align:left}
-.cover-title span{display:block;color:var(--teal)}
-.cover-subtitle{font-size:18px;color:#53627b;margin-top:12px;font-weight:600;text-align:left}
-.cover-description{max-width:145mm;margin-top:12px;font-size:15px;line-height:1.7;color:#526179;text-align:justify}
-.cover-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:13mm}
-.stat-card{border:1px solid #dbe5f1;border-radius:12px;background:rgba(255,255,255,.84);padding:13px 15px;min-height:26mm;text-align:left}
-.stat-card strong{display:block;font-size:23px;color:var(--blue-deep);line-height:1.1}
-.stat-card span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#77859b}
-.cover-art-wrap{position:relative;margin-top:13mm;height:70mm;overflow:hidden;border-radius:12px;border:1px solid #d8e4ef;background:linear-gradient(120deg,#eaf5ff 0%,#f4f2ff 52%,#e6f7f2 100%)}
-.cover-art-wrap:before,.cover-art-wrap:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(49,89,183,.17)}
-.cover-art-wrap:before{width:95mm;height:95mm;right:-8mm;top:-42mm}
-.cover-art-wrap:after{width:75mm;height:75mm;right:18mm;bottom:-45mm;border-color:rgba(27,153,147,.23)}
-.cover-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
-.cover-art-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:11mm 13mm;gap:10mm}
-.cover-art-copy{max-width:95mm;text-align:left;position:relative;z-index:1}
-.cover-art-copy strong{display:block;font-size:19px;color:#203d76;letter-spacing:-.02em}
-.cover-art-copy span{display:block;margin-top:5px;color:#67758b;font-size:12px;line-height:1.5}
-.cover-art-symbol{width:37mm;height:37mm;border-radius:12px;background:rgba(255,255,255,.75);border:1px solid #d5e3ef;display:grid;place-items:center;position:relative;z-index:1}
-.cover-art-symbol svg{width:27mm;height:27mm}
-.cover-upload{position:absolute;right:10px;bottom:10px;z-index:3}
-.cover-bottom{position:absolute;left:16mm;right:16mm;bottom:18mm;display:flex;justify-content:space-between;align-items:flex-end;gap:15px;border-top:1px solid #dbe4ef;padding-top:5mm}
-.cover-bottom .copyright{max-width:135mm;color:#7b8799;font-size:10px;line-height:1.5;text-align:justify}
-.cover-bottom .site{font-size:12px;font-weight:900;color:var(--blue-deep);white-space:nowrap}
-/* Section and questions */
-.section-start{border-radius:12px;background:linear-gradient(105deg,#edf5ff,#f2fbf9);border:1px solid #d8e7f0;padding:3.5mm 4mm;display:flex;flex-direction:column;gap:2.5mm}
-.section-title-row{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;border-bottom:1px solid #d7e4ed;padding-bottom:2.4mm}
-.section-title{margin:0;color:#263f81;font-size:19px;line-height:1.2;letter-spacing:-.02em;font-weight:900;text-align:left}
-.section-subtitle{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#688096;font-weight:800;text-align:right}
-.section-intro{color:#45536b;font-size:14px;line-height:1.55;text-align:justify}
-.question-card{border:1px solid #dce5ef;border-radius:12px;background:#fff;padding:3.1mm 3.7mm;display:flex;flex-direction:column;gap:2.3mm;box-shadow:0 2px 7px rgba(34,58,94,.035)}
-.q-top{display:grid;grid-template-columns:9mm 1fr;gap:2.5mm;align-items:start}
-.q-number{width:8mm;height:8mm;border-radius:12px;display:grid;place-items:center;background:#e9f0ff;color:#294b9b;font-size:12px;font-weight:900;line-height:1}
-.q-text{font-size:16.5px;line-height:1.48;font-weight:700;color:#1a2943;text-align:justify}
-.options{display:grid;grid-template-columns:1fr 1fr;column-gap:7mm;row-gap:1.3mm;margin-left:11.5mm}
-.option{display:grid;grid-template-columns:7mm 1fr;gap:1.6mm;font-size:15.2px;line-height:1.45;color:#34435b;text-align:justify;align-items:start}
-.option-label{font-weight:900;color:#2b5799;text-align:left}
-.math-line{display:block;text-align:center;margin:2px 0;font-size:17px;color:#1b2f60}
-.quoted-sentence{display:block;margin-top:3px;padding:2.2mm 3mm;border-left:3px solid var(--teal);background:#f2faf8;border-radius:12px;font-weight:600;color:#29445b}
-.reading-passage{border:1px solid #d8e3ef;border-radius:12px;background:#fbfcff;padding:3.8mm 4.2mm;color:#34435b;font-size:14.2px;line-height:1.55;text-align:justify;white-space:normal}
-.reading-passage p{margin:0 0 2.6mm;text-align:justify}
-.reading-passage p:last-child{margin-bottom:0}
-.diagram-box{border:1px solid #d7e1ed;border-radius:12px;background:#fff;padding:2.5mm;display:flex;justify-content:center;align-items:center;overflow:hidden}
-.diagram-box svg{display:block;max-width:100%;height:auto}
-.diagram-caption{font-size:10px;color:#708096;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-align:center;margin-top:1px}
-.diagram-small{max-width:74mm;margin:0 auto}
-.diagram-medium{max-width:125mm;margin:0 auto}
-.diagram-ladder svg{width:74mm;max-height:34mm}
-.diagram-pie svg{width:125mm;max-height:64mm}
-.diagram-grid svg{width:43mm;max-height:43mm}
-.diagram-venn{max-width:88mm}.diagram-venn svg{width:78mm;max-height:52mm}
-.diagram-series{width:100%;display:flex;flex-direction:column;gap:2mm}
-.series-sequence{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm}
-.sequence-cell{min-height:15mm;border:1px solid #202020;border-radius:12px;display:grid;place-items:center;background:#fff;color:#222;font-size:14px;font-weight:800}
-.sequence-upload{min-height:16mm;border:1px dashed #9cacbf;border-radius:12px;background:#f8fbff;display:flex;align-items:center;justify-content:center;gap:7px;padding:2mm 3mm;color:#69788e;font-size:11px;text-align:center}
-.sequence-upload img{max-width:100%;max-height:38mm;object-fit:contain;display:none}
-.sequence-upload.has-image{border-style:solid;background:#fff}
-.series-options{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
-.series-option{border:1px solid #d8e1eb;border-radius:12px;padding:1.5mm 2mm;display:flex;align-items:center;gap:2mm}
-.series-option strong{font-size:12px;color:#304c8f}
-.series-option svg{width:100%;height:22mm}
-.diagram-note{font-size:10px;color:#8a5b2d;text-align:center;line-height:1.3}
-/* Promo page */
-.promo-page{background:radial-gradient(circle at 90% 5%,rgba(255,255,255,.22),transparent 26%),linear-gradient(145deg,#24418d 0%,#315ab6 48%,#168b8d 100%);color:#fff}
-.promo-page .page-frame{border:1px solid rgba(255,255,255,.38)}
-.promo-glow{position:absolute;width:125mm;height:125mm;right:-38mm;top:-36mm;border:1px solid rgba(255,255,255,.18);border-radius:50%}
-.promo-glow:after{content:"";position:absolute;inset:15mm;border:1px solid rgba(255,255,255,.17);border-radius:50%}
-.promo-content{position:absolute;inset:22mm 18mm 20mm;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2}
-.promo-eyebrow{font-size:11px;letter-spacing:.24em;font-weight:900;color:#bdeee8;text-transform:uppercase}
-.promo-title{margin:8mm 0 0;font-size:37px;line-height:1.03;letter-spacing:-.04em;font-weight:900;max-width:160mm;text-align:center}
-.promo-title span{color:#ffda8a}
-.promo-copy{margin:6mm auto 0;max-width:145mm;color:#e8f2ff;font-size:17px;line-height:1.6;text-align:center}
-.promo-features{display:grid;grid-template-columns:1fr 1fr;gap:3mm;width:100%;margin-top:10mm}
-.promo-feature{border:1px solid rgba(255,255,255,.32);border-radius:12px;background:rgba(255,255,255,.1);padding:4mm 4mm;min-height:25mm;text-align:left}
-.promo-feature strong{display:block;font-size:14px;color:#fff}
-.promo-feature span{display:block;margin-top:3px;font-size:11px;line-height:1.4;color:#d9e9ff}
-.promo-lower{display:flex;align-items:center;justify-content:center;gap:12mm;margin-top:10mm;width:100%}
-.promo-cta{max-width:85mm;text-align:left}
-.promo-cta strong{display:block;font-size:22px;line-height:1.15;color:#fff}
-.promo-cta span{display:block;margin-top:7px;font-size:14px;line-height:1.5;color:#e1f2ff}
-.qr-card{width:48mm;padding:4mm;border-radius:12px;background:#fff;box-shadow:0 10px 25px rgba(9,26,68,.2);color:#243f88;text-align:center}
-.qr-card img{display:block;width:38mm;height:38mm;margin:0 auto;image-rendering:pixelated}
-.qr-card strong{display:block;margin-top:2mm;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
-.qr-url{margin-top:3mm;font-size:9px;color:#e1efff;word-break:break-all;text-align:center}
-.promo-footer{position:absolute;left:18mm;right:18mm;bottom:11mm;display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.3);padding-top:3mm;color:#dceaff;font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;z-index:2}
-/* Controls for optional imports */
-.file-control{display:inline-flex;align-items:center;gap:6px;border:1px solid #cbd9ea;border-radius:12px;background:#fff;padding:7px 10px;color:#35518a;font-size:10px;font-weight:800;cursor:pointer;box-shadow:0 3px 9px rgba(32,55,94,.08)}
-.file-control input{display:none}
-.sequence-import{align-self:center}
-/* Pagination measurement */
-.measure-root{position:fixed;left:-20000px;top:0;width:210mm;visibility:hidden;pointer-events:none;z-index:-1}
-.measure-root .page{box-shadow:none}
-.status-line{font-size:11px;color:#718098;margin:0 8px;text-align:center}
-@media(max-width:880px){
- .toolbar{position:relative;align-items:flex-start;flex-wrap:wrap;padding:10px 12px}.toolbar-note{max-width:70vw}.toolbar-actions{margin-left:auto}
- .pages{align-items:flex-start;overflow-x:auto;padding:14px 10px 30px}
-}
-@media print{
- @page{size:A4 portrait;margin:0}
- html,body{width:210mm!important;margin:0!important;background:#fff!important}
- .toolbar,.status-line,.cover-upload,.sequence-import{display:none!important}
- .pages{display:block!important;padding:0!important;margin:0!important;gap:0!important}
- .page{width:210mm!important;height:297mm!important;margin:0!important;box-shadow:none!important;overflow:hidden!important;break-after:page!important;page-break-after:always!important}
- .page:last-child{break-after:auto!important;page-break-after:auto!important}
- .page-frame{display:block!important}
- .page-body{overflow:hidden!important}
- .question-card,.section-start,.reading-passage,.diagram-box,.promo-feature,.qr-card{break-inside:avoid!important;page-break-inside:avoid!important}
- .sequence-upload{border:1px dashed #777!important}
-}
 
-/* ===== SOLVED EDITION DESIGN OVERRIDES ===== */
-:root{--ink:#101a2b;--ink-soft:#263750;--muted:#586a82;--blue:#3559c7;--blue-deep:#203b8d;--teal:#079b91;--coral:#ef7e67;--gold:#f3c45f;--green:#14795f;--radius:12px}
-body{font-size:17px;line-height:1.62;text-align:justify;color:#101820}
-.cover-kicker{font-size:14px;letter-spacing:.2em}
-.cover-title{font-size:49px}
-.cover-subtitle{font-size:20px;color:#35445e}
-.cover-description{font-size:17px;color:#26364c;line-height:1.72}
-.cover-bottom .copyright{font-size:11.5px;color:#48576b}
-.section-start{flex:0 0 auto;position:relative;overflow:hidden;padding-left:6mm}
-.section-start > *{flex:0 0 auto}
-.section-start:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--blue),var(--teal),var(--coral));border-radius:12px}
-.section-title{font-size:21px}
-.section-subtitle{font-size:10px}
-.section-intro{font-size:15.5px;line-height:1.62}
-.question-card{flex:0 0 auto;position:relative;overflow:hidden;padding:3.5mm 4mm 3.5mm 5.8mm;gap:2.5mm;border-radius:12px;break-inside:avoid;page-break-inside:avoid;box-shadow:0 3px 11px rgba(34,58,94,.045)}
-.question-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4.5px;background:linear-gradient(180deg,#3559c7 0%,#079b91 55%,#ef7e67 100%);border-radius:12px 0 0 12px}
-.q-number{width:8.5mm;height:8.5mm;font-size:13px;background:#e8efff;color:#1f3e99}
-.q-text{font-size:17.5px;line-height:1.55;font-weight:750;color:#101820;text-align:justify}
-.options{column-gap:5mm;row-gap:1.4mm;margin-left:11.5mm}
-.option{position:relative;grid-template-columns:8mm 1fr auto;gap:1.2mm;font-size:16.2px;line-height:1.52;color:#202c3e;text-align:justify;padding:1.2mm 1.5mm;border-radius:12px}
-.option.correct-option{background:#eaf7f1;border-left:3px solid #15936f;color:#102c24;padding-left:2mm;font-weight:700}
-.option-label{color:#284b9b;font-weight:900}
-.correct-tick{color:#13835f;font-weight:900;padding-left:1mm}
-.solution-box{margin-left:11.5mm;border:1px solid #c9e5d8;border-radius:12px;background:linear-gradient(110deg,#f1faf5,#fbfefd);padding:2.8mm 3.4mm;display:flex;flex-direction:column;gap:1.5mm;break-inside:avoid;page-break-inside:avoid}
-.solution-heading{display:flex;align-items:center;flex-wrap:wrap;gap:2.5mm;font-size:15px;color:#124d3c}
-.solution-heading strong{font-size:16px;color:#10523e}
-.answer-tag{display:inline-block;background:#d9f1e6;color:#126044;padding:1mm 2.2mm;border-radius:12px;font-size:9px;letter-spacing:.1em;font-weight:900}
-.solution-explanation{font-size:15.5px;line-height:1.58;color:#202b37;text-align:justify}
-.solution-explanation b{color:#162941}
-.reading-passage{font-size:15.3px;line-height:1.6;color:#202b37}
-.reading-passage p{font-size:15.3px;line-height:1.6}
-.math-line{font-size:18px;color:#142b59}
-.quoted-sentence{font-size:16.5px}
-.diagram-box,.series-option,.sequence-cell,.stat-card,.promo-feature,.qr-card,.section-start,.question-card,.solution-box{border-radius:12px}
-.sequence-cell{min-height:20mm;padding:1mm}
-.sequence-cell svg{width:100%;height:17mm;display:block}
-.sequence-question{font-size:30px;color:#263f81}
-.diagram-note{font-size:11.5px;color:#72502b;line-height:1.45}
-.series-option{padding:2mm 2.4mm}
-.series-option strong{font-size:14px}
-.series-option svg{height:24mm}
+  :root{
+    --outer-bg:#1e1524;
+    --page-bg:#f6f5ee;
+    --surface:#ffffff;
+    --theme:#5a2a6b;
+    --theme-dark:#2b1136;
+    --theme-mid:#7d3d93;
+    --border:#7fae3d;
+    --accent:#5f8a22;
+    --text:#241a2b;
+    --soft-row:#eceee0;
+    --cover-light:#fbf9ee;
+    --cover-gold:#a8d05a;
+    --gridline:#cbc9b6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--outer-bg);font-family:"Jyotirupa",sans-serif;font-weight:normal;padding:16px}
+  .toolbar{max-width:1080px;margin:0 auto 16px}
+  button{background:var(--theme);color:#fff;border:0;border-radius:12px;padding:12px 22px;
+         font:normal 20px "Times New Roman",Times,serif;cursor:pointer}
+  button:active{opacity:.8}
+  .holder{margin:0 auto 12px}
+  .btn-row{margin:0 auto 30px;text-align:center}
 
-/* Large, high-contrast full-page advertisement */
-.promo-page{background:radial-gradient(circle at 85% 8%,rgba(255,255,255,.23),transparent 27%),linear-gradient(145deg,#1e347e 0%,#3159bd 47%,#058e86 100%);color:#fff}
-.promo-left-strip{position:absolute;left:0;top:0;bottom:0;width:7mm;background:linear-gradient(180deg,#ffcf70 0%,#ff8d76 48%,#77e3d0 100%);z-index:3}
-.promo-content{inset:19mm 17mm 18mm 22mm;align-items:stretch;text-align:left;gap:0}
-.promo-eyebrow{font-size:13px;letter-spacing:.18em;color:#d0fff3;text-align:left}
-.promo-title{margin:6mm 0 0;font-size:52px;line-height:.99;max-width:160mm;text-align:left;letter-spacing:-.045em}
-.promo-title span{color:#ffdb7d}
-.promo-copy{margin:5mm 0 0;max-width:158mm;font-size:22px;line-height:1.52;color:#fff;text-align:left;font-weight:600}
-.promo-exam-line{margin-top:5mm;font-size:14px;line-height:1.5;font-weight:900;letter-spacing:.08em;color:#ffedbf;display:flex;flex-wrap:wrap;align-items:center;gap:2mm}
-.promo-exam-line i{display:inline-block;width:5px;height:5px;background:#ffdb7d;border-radius:50%}
-.promo-features{gap:4mm;margin-top:8mm}
-.promo-feature{padding:5mm 5mm;min-height:35mm;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);text-align:left}
-.promo-feature strong{font-size:18px;line-height:1.25;color:#fff;letter-spacing:.015em}
-.promo-feature span{font-size:15.5px;line-height:1.55;color:#f0f6ff;margin-top:2.5mm}
-.promo-lower{justify-content:space-between;align-items:center;gap:10mm;margin-top:9mm}
-.promo-cta{max-width:102mm;text-align:left}
-.promo-cta strong{font-size:29px;line-height:1.12;color:#fff;letter-spacing:-.02em}
-.promo-cta span{font-size:17px;line-height:1.55;color:#f0f7ff;margin-top:3mm}
-.promo-url-short{margin-top:4mm;color:#ffdf91;font-size:18px;font-weight:900;letter-spacing:.08em}
-.qr-card{width:61mm;padding:4.5mm;border:3px solid #fff;background:#fff;color:#203b8d;box-shadow:0 12px 30px rgba(7,19,58,.25);flex:0 0 auto}
-.qr-card img{width:49mm;height:49mm;display:block;margin:0 auto;image-rendering:pixelated}
-.qr-card strong{font-size:13px;letter-spacing:.1em;margin-top:3mm;color:#203b8d}
-.promo-footer{left:22mm;right:17mm;bottom:10mm;padding-top:3mm;font-size:10px;letter-spacing:.1em;color:#f0f5ff}
+  .stage{width:1080px;height:1080px;transform-origin:top left;border-radius:8px;overflow:hidden}
+  /* Every page is rounded by 8px on all four edges so exported PNG corners are rounded. */
+  .page{width:1080px;height:1080px;padding:30px;background:var(--page-bg);
+        position:relative;overflow:hidden;border-radius:8px}
+  .wm{position:absolute;left:50%;top:50%;
+      transform:translate(-50%,-50%) rotate(var(--wm-angle,-45deg));
+      font-family:"Jyotirupa",sans-serif;font-weight:700;font-size:120px;letter-spacing:4px;
+      white-space:nowrap;pointer-events:none;user-select:none;z-index:5;
+      color:#2b1136;opacity:.09}
+  .cover .wm{color:#fff;opacity:.20}
+  .follow .wm{color:#2b1136;opacity:.07}
+  .frame{width:100%;height:100%;border:12px solid var(--border);border-radius:12px;
+         display:flex;flex-direction:column;padding:26px;gap:18px;background:var(--surface)}
+  .content .frame{overflow:hidden}
+  .content .head-title,.content .table,.content .row,.content .row>div{min-width:0;max-width:100%}
 
-@media(max-width:880px){
- .q-text{font-size:17.5px}.option{font-size:16.2px}.solution-explanation{font-size:15.5px}
- .promo-content{inset:19mm 17mm 18mm 22mm}
- .promo-title{font-size:46px}.promo-copy{font-size:20px}.promo-feature strong{font-size:17px}.promo-feature span{font-size:14.5px}
-}
-@media print{
- body{font-size:17px!important;color:#101820!important}
- .question-card{break-inside:avoid!important;page-break-inside:avoid!important}
- .q-text{font-size:17.5px!important;line-height:1.5!important}
- .option{font-size:16.2px!important;line-height:1.45!important}
- .solution-explanation{font-size:15.5px!important;line-height:1.48!important}
- .reading-passage,.reading-passage p{font-size:15.3px!important}
- .promo-title{font-size:52px!important}.promo-copy{font-size:22px!important}
- .promo-feature strong{font-size:18px!important}.promo-feature span{font-size:15.5px!important}
- .promo-cta strong{font-size:29px!important}.promo-cta span{font-size:17px!important}
-}
+  /* ---------- COVER ---------- */
+  .cover .frame{
+    width:94%;margin-left:auto;margin-right:auto;position:relative;
+    padding:0;border:0;overflow:visible;
+    background:linear-gradient(145deg,#7d3d93 0%,#4a1e5c 55%,#1e0c26 100%)}
+  .cover .frame::before{
+    content:"";position:absolute;inset:3% 10%;
+    border:5px solid var(--cover-gold);border-radius:12px;
+    pointer-events:none;z-index:2}
 
+  /* Happy New Year badge (top-right, inside the protected frame) */
+  .cover .cover-badge{
+    position:absolute;top:calc(3% + 24px);right:calc(10% + 24px);
+    z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:4px;padding:14px 34px;border-radius:60px;white-space:nowrap;
+    background:linear-gradient(180deg,#a8d05a,#7fae3d);
+    box-shadow:0 0 0 4px rgba(168,208,90,.26)}
+  .cover .cover-badge .cb-main{
+    font-weight:700;font-size:46px;line-height:1.15;letter-spacing:1px;
+    color:#2b1136;-webkit-text-stroke:.7px #2b1136;white-space:nowrap}
+  .cover .cover-badge .cb-sub{
+    font-weight:700;font-size:19px;line-height:1.1;letter-spacing:4px;
+    color:#2b1136;-webkit-text-stroke:.25px #2b1136;white-space:nowrap;opacity:.82}
+
+  .cover .cover-content{
+    position:absolute;inset:3% 10%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;
+    box-sizing:border-box;padding:24px 18px;gap:18px;z-index:3;
+    min-width:0;min-height:0}
+  .cover .cover-content>*{position:relative;z-index:3;margin:0;max-width:100%;text-align:center}
+  .cover h1{font-weight:700;color:var(--cover-light);font-size:140px;line-height:1.12;
+            -webkit-text-stroke:2px var(--cover-light);white-space:nowrap;width:max-content;max-width:none}
+  .cover h2{font-weight:700;color:var(--cover-gold);font-size:120px;line-height:1.12;
+            -webkit-text-stroke:1.6px var(--cover-gold);white-space:nowrap;width:max-content;max-width:none}
+  .cover .line{width:113px;height:3px;flex:0 0 3px;border-radius:6px;background:var(--cover-gold)}
+  .cover p{font-weight:700;color:#f2ecdc;font-size:32px;line-height:1.3;-webkit-text-stroke:.5px #f2ecdc;
+           white-space:nowrap;width:max-content;max-width:none}
+
+  /* ---------- CONTENT PAGES ---------- */
+  .head-title{font-weight:700;flex:none;display:flex;justify-content:space-between;align-items:center;
+              color:var(--theme-dark);font-size:64px;line-height:1.3;-webkit-text-stroke:1.2px var(--theme-dark);
+              white-space:nowrap;gap:16px;min-width:0}
+  .head-title .page-title-text{display:inline-block;width:max-content;white-space:nowrap}
+  .head-title small{flex:none;font-size:32px;color:#fff;background:var(--accent);border-radius:12px;
+                    padding:6px 18px;-webkit-text-stroke:0;line-height:1.3;white-space:nowrap}
+  .table{flex:1;min-height:0;display:flex;flex-direction:column;border-radius:12px;
+         overflow:hidden;border:2px solid var(--border);font-size:22px;color:var(--text);background:#fff}
+  .row{flex:1;min-height:0;display:grid;grid-template-columns:40% 32% 28%}
+  .row>div{display:flex;align-items:center;justify-content:flex-start;padding:4px 5px;min-width:0;overflow:hidden;
+           line-height:1.14;white-space:normal;word-break:normal;text-align:left;
+           border-bottom:1px solid var(--gridline)}
+  .row>div:not(:last-child){border-right:1px solid var(--gridline)}
+  .row>div .cell-text{display:block;flex:0 1 auto;width:100%;max-width:100%;white-space:normal;
+                      text-align:left;text-align-last:left;word-break:normal;overflow-wrap:normal}
+  .row>div:nth-child(2) .cell-text{width:100%;white-space:normal;text-align:justify;text-align-last:left;
+                                  overflow-wrap:normal;word-break:normal;hyphens:none}
+  .row:last-child>div{border-bottom:0}
+  .row:nth-child(even){background:var(--soft-row)}
+  .row>div{font-weight:700;-webkit-text-stroke:.35px var(--text)}
+  .row>div:first-child{color:var(--accent);-webkit-text-stroke:.45px var(--accent)}
+  .row:not(.head)>div:first-child{justify-content:center;text-align:center}
+  .row.head>div:first-child{justify-content:center;text-align:center}
+  .row.head{font-weight:700;flex:none;background:linear-gradient(90deg,var(--theme-dark),var(--theme-mid));font-size:40px;white-space:nowrap}
+  .row.head>div{color:#fff;padding:6px 5px;border:0;-webkit-text-stroke:.35px #fff;white-space:nowrap;
+                justify-content:flex-start;text-align:left}
+  .row.head>div:not(:last-child){border-right:1px solid rgba(255,255,255,.28)}
+  .table{font-size:36px}
+  .row.head>div{font-weight:700}
+  .content .head-title{font-weight:700}
+
+  /* ---------- FOLLOW PAGE (borderless, fresh composition) ---------- */
+  .page.follow{
+    background:
+      radial-gradient(circle at 78% 18%, rgba(168,208,90,.34), transparent 56%),
+      radial-gradient(circle at 16% 84%, rgba(125,61,147,.22), transparent 58%),
+      linear-gradient(150deg,#fdfbf4 0%,#f4f3e8 55%,#e9ecda 100%)}
+  .follow .ring{
+    position:absolute;left:50%;top:50%;width:760px;height:760px;
+    transform:translate(-50%,-50%);
+    border:3px solid rgba(43,17,54,.10);border-radius:50%;
+    pointer-events:none}
+  .follow .ring::before{
+    content:"";position:absolute;inset:56px;border-radius:50%;
+    border:2px dashed rgba(95,138,34,.30)}
+  .follow .diamond{
+    position:absolute;left:50%;top:50%;width:520px;height:520px;
+    transform:translate(-50%,-50%) rotate(45deg);
+    background:linear-gradient(135deg,rgba(168,208,90,.26),rgba(125,61,147,.10));
+    border-radius:34px;pointer-events:none}
+  .follow .frame{
+    width:94%;margin-left:auto;margin-right:auto;position:relative;
+    padding:0;border:0;border-radius:0;overflow:visible;background:transparent;
+    display:block;height:100%}
+  .follow .follow-content{
+    position:absolute;inset:5% 6%;z-index:3;box-sizing:border-box;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:26px;padding:20px;text-align:center;min-width:0;min-height:0}
+  .follow .follow-cta{
+    font-weight:700;font-size:34px;line-height:1.3;letter-spacing:6px;
+    color:var(--theme);-webkit-text-stroke:.4px var(--theme);
+    white-space:nowrap;width:max-content;max-width:none}
+  .follow .follow-name{
+    font-weight:700;font-size:138px;line-height:1.04;letter-spacing:2px;
+    color:var(--theme-dark);-webkit-text-stroke:2.6px var(--theme-dark);
+    white-space:nowrap;width:max-content;max-width:none;
+    text-shadow:0 6px 0 rgba(168,208,90,.35)}
+  .follow .follow-rule{
+    width:320px;height:6px;flex:0 0 6px;border-radius:6px;
+    background:linear-gradient(90deg,rgba(95,138,34,0),#5f8a22,rgba(95,138,34,0))}
+  .follow .follow-handle{
+    font-weight:700;font-size:52px;line-height:1.2;letter-spacing:2px;
+    color:var(--theme-dark);-webkit-text-stroke:.6px var(--theme-dark);
+    border:4px solid var(--theme);border-radius:14px;
+    padding:14px 46px;background:rgba(255,255,255,.72);
+    white-space:nowrap;width:max-content;max-width:none}
+
+  /* ---------- PROMO PAGE (Assamese, fresh style) ---------- */
+  .page.promo{padding:0;background:#fcfbf3}
+  .promo .promo-inner{
+    position:absolute;inset:0;padding:46px 50px 40px;
+    display:flex;flex-direction:column;color:#241a2b}
+  .promo .p-top{display:flex;align-items:center;justify-content:space-between}
+  .promo .p-brand{font-size:36px;font-weight:700;letter-spacing:.5px;color:#2b1136;
+                  -webkit-text-stroke:.8px #2b1136;white-space:nowrap}
+  .promo .p-brand span{color:#9a93a3;-webkit-text-stroke:.8px #9a93a3}
+  .promo .p-badge{
+    background:#5f8a22;color:#ffffff;font-size:27px;font-weight:700;line-height:1.2;
+    padding:14px 28px;border-radius:60px;letter-spacing:1px;
+    white-space:nowrap;-webkit-text-stroke:.3px #fff}
+  .promo .p-head{margin-top:34px;text-align:center}
+  .promo .p-head .l{
+    font-size:64px;font-weight:700;line-height:1.3;white-space:nowrap;width:max-content;
+    margin:0 auto;color:#2b1136;-webkit-text-stroke:1.4px #2b1136}
+  .promo .p-head .l .pr{color:#5a2a6b;-webkit-text-stroke:1.4px #5a2a6b}
+  .promo .p-cards{margin-top:34px;display:flex;flex-direction:column;gap:22px}
+  .promo .p-card{
+    position:relative;background:#ffffff;border:2px solid #e6e4d2;border-radius:16px;
+    padding:24px 26px 24px 34px;display:flex;align-items:center;gap:20px;overflow:hidden}
+  .promo .p-card::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:12px;
+    background:linear-gradient(180deg,#a8d05a,#5f8a22)}
+  .promo .p-left{min-width:0;flex:1}
+  .promo .p-title{font-size:44px;font-weight:700;line-height:1.2;color:#2b1136;
+                  -webkit-text-stroke:1px #2b1136;white-space:nowrap}
+  .promo .p-sub{margin-top:10px;font-size:28px;line-height:1.25;color:#6d6377;
+                -webkit-text-stroke:.4px #6d6377;white-space:nowrap}
+  .promo .p-tags{flex:none;display:flex;gap:10px}
+  .promo .p-tag{font-size:23px;font-weight:700;line-height:1;padding:12px 15px;border-radius:8px;
+                color:#fff;white-space:nowrap}
+  .promo .p-tag.pdf{background:#2b1136;-webkit-text-stroke:.3px #fff}
+  .promo .p-tag.sol{background:#5f8a22;-webkit-text-stroke:.3px #fff}
+  .promo .p-together{margin-top:28px;text-align:center;font-size:32px;color:#6d6377;
+                     -webkit-text-stroke:.4px #6d6377}
+  .promo .p-price-row{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:14px}
+  .promo .p-price{
+    font-size:98px;line-height:1;font-weight:700;color:#5a2a6b;
+    -webkit-text-stroke:2px #5a2a6b;
+    background:rgba(168,208,90,.28);border-radius:22px;padding:8px 44px}
+  .promo .p-matra{font-size:31px;font-weight:700;color:#5f8a22;-webkit-text-stroke:.6px #5f8a22}
+  .promo .p-contact{margin-top:auto;display:flex;align-items:baseline;justify-content:center;gap:16px}
+  .promo .p-wa{font-size:33px;font-weight:700;color:#5a2a6b;-webkit-text-stroke:.5px #5a2a6b}
+  .promo .p-num{font-size:82px;line-height:1;font-weight:700;color:#2b1136;
+                -webkit-text-stroke:2px #2b1136;letter-spacing:1px}
 </style>
-<script>
-window.MathJax = {tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 </head>
 <body>
-<div class="toolbar">
-  <div class="toolbar-brand"><div class="brand-mark">PK</div><div><div>PREPAREKORA.IN</div><div class="toolbar-note">SLRC ২০২২ প্ৰশ্নকাকত ৪ · সমাধানসহ ইংৰাজী সংস্কৰণ</div></div></div>
-  <div class="toolbar-actions">
-    <button class="ui-button secondary" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">Top</button>
-    <button class="ui-button" type="button" onclick="window.print()">Print / Save as PDF</button>
-  </div>
-</div>
-<div class="status-line" id="statusLine">Preparing A4 pages…</div>
-<main class="pages" id="pages"></main>
-<div class="measure-root" id="measureRoot"></div>
-<script type="application/json" id="paperData">
-[
-  {
-    "title": "প্ৰশ্ন ১–৩০",
-    "subtitle": "সাধাৰণ জ্ঞান · ভাৰত আৰু বিশ্ব",
-    "questions": [
-      {
-        "n": 1,
-        "q": "“তীৰ্থংকৰ” শব্দটো কোন ধৰ্মৰ সৈতে জড়িত?",
-        "o": ["জৈন ধৰ্ম", "বৌদ্ধ ধৰ্ম", "শিখ ধৰ্ম", "হিন্দু ধৰ্ম"],
-        "a": "A",
-        "e": "তীৰ্থংকৰসকল জৈন ধৰ্মৰ ২৪ গৰাকী আধ্যাত্মিক গুৰু। তেওঁলোকে মুক্তি লাভ কৰি আনকো মুক্তিৰ পথ দেখুৱাইছিল বুলি বিশ্বাস কৰা হয়।"
-      },
-      {
-        "n": 2,
-        "q": "উত্তৰ-পূব ভাৰতৰ কোনখন ৰাজ্যৰ সৈতে বাংলাদেশৰ সীমান্ত নাই?",
-        "o": ["মণিপুৰ", "ত্ৰিপুৰা", "মেঘালয়", "মিজোৰাম"],
-        "a": "A",
-        "e": "মণিপুৰৰ সৈতে বাংলাদেশৰ কোনো আন্তঃৰাষ্ট্ৰীয় সীমান্ত নাই। ত্ৰিপুৰা, মেঘালয় আৰু মিজোৰামৰ সৈতে বাংলাদেশৰ সীমান্ত আছে।"
-      },
-      {
-        "n": 3,
-        "q": "বেমিলটো বিচাৰি উলিওৱা।",
-        "o": ["গেংটক", "ইম্ফল", "আগৰতলা", "ডিমাপুৰ"],
-        "a": "D",
-        "e": "গেংটক, ইম্ফল আৰু আগৰতলা তিনিখন ৰাজ্যৰ ৰাজধানী। ডিমাপুৰ নাগালেণ্ডৰ এখন প্ৰধান চহৰ, যাৰ ৰাজধানী হৈছে ক'হিমা।"
-      },
-      {
-        "n": 4,
-        "q": "তলৰ কোনটো জনগোষ্ঠীৰ সৈতে “লাই হাৰাওবা” উৎসৱ জড়িত?",
-        "o": ["মিচিং", "কাৰ্বি", "গাৰো", "মেইতেই"],
-        "a": "D",
-        "e": "লাই হাৰাওবা মণিপুৰৰ মেইতেই জনগোষ্ঠীৰ এক পৰম্পৰাগত ধৰ্মীয় আৰু সাংস্কৃতিক উৎসৱ।"
-      },
-      {
-        "n": 5,
-        "q": "উত্তৰ-পূব ভাৰতৰ ক'ত কাংলা দুৰ্গ অৱস্থিত?",
-        "o": ["আগৰতলা", "গেংটক", "ইটানগৰ", "ইম্ফল"],
-        "a": "D",
-        "e": "কাংলা দুৰ্গ মণিপুৰৰ ইম্ফলত অৱস্থিত। ই মণিপুৰ ৰাজ্যৰ ঐতিহাসিক শাসনৰ এক গুৰুত্বপূৰ্ণ কেন্দ্ৰ আছিল।"
-      },
-      {
-        "n": 6,
-        "q": "তলৰ কোনটো উক্তি শুদ্ধ নহয়?",
-        "o": ["সুন্দৰবন বদ্বীপ বিশ্বৰ আটাইতকৈ ডাঙৰ মেংগ্ৰোভ অৰণ্যৰ বাসস্থান।", "চীন বিশ্বৰ সৰ্ববৃহৎ অভ্ৰ উৎপাদনকাৰী দেশ।", "ইষ্টাৰ দ্বীপ ভাৰতৰ বিপৰীত অৱস্থানত থকা এখন ভূখণ্ড।", "ভাৰতৰ সৰ্ববৃহৎ অন্তৰ্দেশীয় লোণীয়া পানীৰ হ্ৰদখন গুজৰাটত অৱস্থিত।"],
-        "a": "D",
-        "e": "এই উক্তিটো অশুদ্ধ, কাৰণ ভাৰতৰ সৰ্ববৃহৎ অন্তৰ্দেশীয় লোণীয়া পানীৰ হ্ৰদ সম্ভৰ হ্ৰদ ৰাজস্থানত অৱস্থিত, গুজৰাটত নহয়।"
-      },
-      {
-        "n": 7,
-        "q": "ভাৰতৰ নিৰ্বাচন আয়োগৰ মতে, এখন ৰাজনৈতিক দলক ৰাষ্ট্ৰীয় দল হিচাপে স্বীকৃতি লাভ কৰিবলৈ কমেও কেইখন ৰাজ্যত স্বীকৃতিপ্ৰাপ্ত ৰাজ্যিক ৰাজনৈতিক দল হিচাপে বিবেচিত হ'ব লাগিব?",
-        "o": ["এখন", "চাৰিখন", "পাঁচখন", "তিনিখন"],
-        "a": "B",
-        "e": "ৰাষ্ট্ৰীয় দলৰ স্বীকৃতি লাভৰ এটা চৰ্ত অনুসৰি কোনো ৰাজনৈতিক দল কমেও চাৰিখন ৰাজ্যত ৰাজ্যিক দল হিচাপে স্বীকৃতিপ্ৰাপ্ত হ'ব লাগে। নিৰ্বাচন আয়োগৰ নিয়মত ইয়াৰ বিকল্প যোগ্যতাৰ চৰ্তও আছে।"
-      },
-      {
-        "n": 8,
-        "q": "তলৰ কোনগৰাকীয়ে কৈছিল, “স্বৰাজ মোৰ জন্মগত অধিকাৰ আৰু মই ইয়াক লাভ কৰিম”?",
-        "o": ["চন্দ্ৰশেখৰ আজাদ", "বাল গংগাধৰ তিলক", "গোপাল কৃষ্ণ গোখলে", "ভগত সিং"],
-        "a": "B",
-        "e": "ভাৰতৰ স্বাধীনতা আন্দোলনৰ সময়ত বাল গংগাধৰ তিলকে “স্বৰাজ মোৰ জন্মগত অধিকাৰ আৰু মই ইয়াক লাভ কৰিম” শীৰ্ষক ঘোষণাটো জনপ্ৰিয় কৰি তুলিছিল।"
-      },
-      {
-        "n": 9,
-        "q": "আকবৰ আৰু হেমুৰ মাজত সংঘটিত পানীপথৰ দ্বিতীয় যুদ্ধ কোন চনত হৈছিল?",
-        "o": ["১৫২৬", "১৫৩৬", "১৫৫৬", "১৫৭৬"],
-        "a": "C",
-        "e": "পানীপথৰ দ্বিতীয় যুদ্ধ ১৫৫৬ চনত আকবৰৰ সৈতে জড়িত মোগল বাহিনী আৰু হেমুৰ মাজত সংঘটিত হৈছিল।"
-      },
-      {
-        "n": 10,
-        "q": "ভাৰতৰ বিধানসভা নিৰ্বাচনত নিৰ্বাচন আয়োগে প্ৰথমবাৰৰ বাবে “ওপৰৰ কোনোটোৱেই নহয় (NOTA)” ভোটদানৰ বিকল্প কেতিয়া কাৰ্যকৰী কৰিছিল?",
-        "o": ["আগষ্ট, ২০১২", "নৱেম্বৰ, ২০১৩", "জানুৱাৰী, ২০১৫", "অক্টোবৰ, ২০১৪"],
-        "a": "B",
-        "e": "উচ্চতম ন্যায়ালয়ৰ নিৰ্দেশ আৰু নিৰ্বাচন আয়োগৰ ব্যৱস্থা অনুসৰি ২০১৩ চনৰ নৱেম্বৰ মাহত ভাৰতৰ বিধানসভা নিৰ্বাচনত প্ৰথমবাৰৰ বাবে NOTA ব্যৱহাৰ কৰা হৈছিল।"
-      },
-      {
-        "n": 11,
-        "q": "আন্তঃৰাষ্ট্ৰীয় ন্যায়ালয়ৰ মুখ্য কাৰ্যালয় ক'ত অৱস্থিত?",
-        "o": ["পেৰিছ", "দ্য হেগ", "ৱাশ্বিংটন ডি.চি.", "নিউয়ৰ্ক"],
-        "a": "B",
-        "e": "আন্তঃৰাষ্ট্ৰীয় ন্যায়ালয় নেদাৰলেণ্ডছৰ দ্য হেগত অৱস্থিত শান্তি প্ৰাসাদত কাৰ্যনিৰ্বাহ কৰে।"
-      },
-      {
-        "n": 12,
-        "q": "তলৰ কোনটো ব্যৱস্থা ৰাওলাট আইনৰ অন্তৰ্ভুক্ত আছিল?",
-        "o": ["বিদেশী সামগ্ৰী ক্ৰয় কৰিবলৈ বাধ্য কৰা", "খাদী পৰিধান কৰাত বাধা আৰোপ কৰা", "বিচাৰ অবিহনে কাৰাবন্দী কৰা", "বিদেশ ভ্ৰমণত বাধা আৰোপ কৰা"],
-        "a": "C",
-        "e": "১৯১৯ চনৰ ৰাওলাট আইনে নিৰ্দিষ্ট পৰিস্থিতিত বিচাৰ অবিহনে আটক আৰু কাৰাবন্দী কৰাৰ অনুমতি দিছিল। ইয়াৰ ফলত দেশজুৰি ব্যাপক প্ৰতিবাদৰ সৃষ্টি হৈছিল।"
-      },
-      {
-        "n": 13,
-        "q": "ভাৰতৰ উচ্চতম ন্যায়ালয়ে কোন চনত প্ৰথমগৰাকী মহিলা ন্যায়াধীশ নিযুক্তি দিছিল আৰু তেওঁ কোন আছিল?",
-        "o": ["১৯৮৫, আৰ. ভানুমতী", "১৯৮৭, ইন্দু মালহোত্ৰা", "১৯৮৯, ফাতিমা বিবি", "১৯৯২, ইন্দিৰা বেনাৰ্জী"],
-        "a": "C",
-        "e": "ন্যায়াধীশ এম. ফাতিমা বিবি ১৯৮৯ চনত ভাৰতৰ উচ্চতম ন্যায়ালয়ৰ প্ৰথমগৰাকী মহিলা ন্যায়াধীশ হৈছিল।"
-      },
-      {
-        "n": 14,
-        "q": "ভাৰতত ভোটাধিকাৰ লাভৰ ন্যূনতম বয়স ২১ বছৰৰ পৰা ১৮ বছৰলৈ কোন চনত হ্ৰাস কৰা হৈছিল?",
-        "o": ["১৯৮৬", "১৯৮৮", "১৯৯০", "১৯৯২"],
-        "a": "B",
-        "e": "৬১ সংখ্যক সংবিধান সংশোধনীৰ জৰিয়তে ভোটাধিকাৰৰ বয়স ২১ বছৰৰ পৰা ১৮ বছৰলৈ হ্ৰাস কৰা হৈছিল। এই সংশোধনী ১৯৮৮ চনত কাৰ্যকৰী কৰা হৈছিল।"
-      },
-      {
-        "n": 15,
-        "q": "ব্ৰিটিছে কোন চনত ভাৰতৰ ৰাজধানী কলিকতাৰ পৰা দিল্লীলৈ স্থানান্তৰ কৰিছিল?",
-        "o": ["১৯১১", "১৯১৩", "১৯০৭", "১৯১০"],
-        "a": "A",
-        "e": "১৯১১ চনত দিল্লী দৰবাৰত কলিকতাৰ পৰা দিল্লীলৈ ৰাজধানী স্থানান্তৰৰ কথা ঘোষণা কৰা হৈছিল। প্ৰশাসনিক স্থানান্তৰ ১৯১২ চনত সম্পন্ন হৈছিল।"
-      },
-      {
-        "n": 16,
-        "q": "চুহুংমুংৰ ৰাজত্বকালত আহোম সামৰিক বাহিনীৰ প্ৰধান আৰু মূলা গাভৰুৰ স্বামী কোন আছিল?",
-        "o": ["পূৰ্ণানন্দ বুঢ়াগোহাঁই", "ফ্ৰাছেনমুং বৰগোহাঁই", "খামছেন বৰগোহাঁই", "কনছেং বৰপাত্ৰগোহাঁই"],
-        "a": "D",
-        "e": "ঐতিহাসিক আহোম যুগৰ বিৱৰণ অনুসৰি কনছেং বৰপাত্ৰগোহাঁই (Kon-Seng Borpatra Gohain) মূলা গাভৰুৰ স্বামী আছিল।"
-      },
-      {
-        "n": 17,
-        "q": "কোন চনত ভাৰতৰ গৱৰ্ণৰ জেনেৰেলক “ভাইচৰয়” উপাধি দিয়া হৈছিল?",
-        "o": ["১৮৬৭", "১৮৫৮", "১৮৭৬", "১৯০৫"],
-        "a": "B",
-        "e": "১৮৫৮ চনৰ ভাৰত চৰকাৰ আইন প্ৰণয়নৰ পিছত ব্ৰিটিছ ৰাজমুকুটে পোনপটীয়াকৈ শাসনভাৰ গ্ৰহণ কৰে আৰু গৱৰ্ণৰ জেনেৰেলক ভাইচৰয় বুলিও কোৱা হ'ল।"
-      },
-      {
-        "n": 18,
-        "q": "বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল সংবিধানৰ তলৰ কোনটো ব্যৱস্থাৰ ফল?",
-        "o": ["দ্বিতীয় অনুসূচী", "সপ্তম অনুসূচী", "ষষ্ঠ অনুসূচী", "পঞ্চম অনুসূচী"],
-        "a": "C",
-        "e": "বড়োলেণ্ড টেৰিটৰিয়েল কাউন্সিল ভাৰতীয় সংবিধানৰ ষষ্ঠ অনুসূচীৰ অধীনত গঠিত এখন স্বায়ত্তশাসিত পৰিষদ।"
-      },
-      {
-        "n": 19,
-        "q": "পাকিয়ং বিমানবন্দৰ ক'ত অৱস্থিত?",
-        "o": ["অৰুণাচল প্ৰদেশ", "ছিকিম", "মণিপুৰ", "মিজোৰাম"],
-        "a": "B",
-        "e": "পাকিয়ং বিমানবন্দৰ গেংটকৰ ওচৰত হিমালয়ৰ ৰাজ্য ছিকিমত অৱস্থিত।"
-      },
-      {
-        "n": 20,
-        "q": "হৰপ্পা সভ্যতাৰ সকলো স্থানতে পোৱা আটাইতকৈ সাধাৰণ প্ৰাণীৰ চিত্ৰ কোনটো?",
-        "o": ["একশৃংগী ষাঁড়", "গৰু", "হাতী", "বাঘ"],
-        "a": "A",
-        "e": "হৰপ্পা সভ্যতাৰ ছীলসমূহত একশৃংগী বা “ইউনিকৰ্ণ” প্ৰাণীৰ চিত্ৰ আটাইতকৈ বেছিকৈ দেখা যায়।"
-      },
-      {
-        "n": 21,
-        "q": "অলিম্পিক পতাকাত কেইটা আঙঠি আছে?",
-        "o": ["৪", "৫", "৬", "৭"],
-        "a": "B",
-        "e": "অলিম্পিকৰ পতাকাত পাঁচটা পৰস্পৰ সংযুক্ত আঙঠি আছে। এই প্ৰতীকে অলিম্পিকত অংশগ্ৰহণ কৰা পাঁচখন বসতিপূৰ্ণ মহাদেশৰ ঐক্যক প্ৰতিনিধিত্ব কৰে।"
-      },
-      {
-        "n": 22,
-        "q": "আৰ্জেণ্টিনাৰ ৰাজধানী চহৰখনৰ নাম কি?",
-        "o": ["বুয়েনছ আয়াৰ্ছ", "ছাণ্টিয়াগো", "বগোটা", "লিমা"],
-        "a": "A",
-        "e": "বুয়েনছ আয়াৰ্ছ আৰ্জেণ্টিনাৰ ৰাজধানী চহৰ।"
-      },
-      {
-        "n": 23,
-        "q": "এয়াৰ এছিয়াৰ মুখ্য কাৰ্যালয় ক'ত অৱস্থিত?",
-        "o": ["মুম্বাই", "কুৱালালামপুৰ", "জাকাৰ্টা", "বেংকক"],
-        "a": "B",
-        "e": "এয়াৰ এছিয়া এটা মালয়েছিয়ান বিমান পৰিবহণ গোট, যাৰ মুখ্য কাৰ্যালয় কুৱালালামপুৰ অঞ্চলত অৱস্থিত।"
-      },
-      {
-        "n": 24,
-        "q": "তলৰ কোনটো কম্পিউটাৰৰ অপাৰেটিং চিষ্টেম নহয়?",
-        "o": ["Windows 11", "Linux", "Microsoft Office", "Ubuntu"],
-        "a": "C",
-        "e": "Microsoft Office এটা কাৰ্যালয়ভিত্তিক উৎপাদনশীলতা ছফ্টৱেৰ, অপাৰেটিং চিষ্টেম নহয়। Windows আৰু Linux/Ubuntu হৈছে অপাৰেটিং চিষ্টেম।"
-      },
-      {
-        "n": 25,
-        "q": "তলৰ কোনটোক বৰ্তমান ভাৰতৰ সৰ্বোচ্চ হিমালয় পৰ্বতশৃংগ হিচাপে গণ্য কৰা হয়?",
-        "o": ["কাঞ্চনজংঘা", "নন্দাদেৱী", "কামেট", "মানা"],
-        "a": "A",
-        "e": "প্ৰায় ৮,৫৮৬ মিটাৰ উচ্চতাৰ কাঞ্চনজংঘা ভাৰতৰ সৈতে সম্পৰ্কিত সৰ্বোচ্চ পৰ্বত আৰু বিশ্বৰ তৃতীয় সৰ্বোচ্চ পৰ্বত।"
-      },
-      {
-        "n": 26,
-        "q": "প্ৰয়াগৰাজৰ ত্ৰিবেণী সংগমত গংগা আৰু যমুনাৰ সৈতে মিলিত হোৱা বুলি বিশ্বাস কৰা পৌৰাণিক ভূগৰ্ভস্থ নদীখনৰ নাম কি?",
-        "o": ["ভাগীৰথী", "অলকানন্দা", "সৰস্বতী", "শতদ্ৰু"],
-        "a": "C",
-        "e": "প্ৰয়াগৰাজৰ ত্ৰিবেণী সংগমৰ পৰম্পৰাগত বিশ্বাস অনুসৰি অদৃশ্য বা পৌৰাণিক সৰস্বতী নদী গংগা আৰু যমুনাৰ সৈতে মিলিত হৈছে।"
-      },
-      {
-        "n": 27,
-        "q": "তলৰ কোনটো কেৰেটত জোখা হয়?",
-        "o": ["তীখাৰ দণ্ড", "গাখীৰৰ চৰ্বি", "কেশৰ", "সোণ"],
-        "a": "D",
-        "e": "ইয়াত উদ্দেশ্য কৰা উত্তৰ হৈছে সোণ। সোণৰ বিশুদ্ধতা সাধাৰণতে কেৰেটত প্ৰকাশ কৰা হয়, যেনে ২৪ কেৰেট সোণ। অৱশ্যে “ক্যারেট” শব্দটো ৰত্নৰ ওজন জোখাৰ বাবেও ব্যৱহাৰ কৰা হয়।"
-      },
-      {
-        "n": 28,
-        "q": "জীৱাশ্মৰ আধাৰত পৃথিৱীৰ জীৱনৰ ইতিহাস অধ্যয়ন কৰা বিষয়টোক কি বুলি কোৱা হয়?",
-        "o": ["জীৱাশ্মবিজ্ঞান", "প্ৰত্নতত্ত্ব", "ভূতত্ত্ব", "ভূ-আকৃতিবিজ্ঞান"],
-        "a": "A",
-        "e": "জীৱাশ্মবিজ্ঞানে জীৱাশ্ম আৰু জীৱৰ সংৰক্ষিত অৱশেষৰ জৰিয়তে প্ৰাচীন জীৱনৰ বিষয়ে অধ্যয়ন কৰে।"
-      },
-      {
-        "n": 29,
-        "q": "বায়ুমণ্ডলীয় চাপ জুখিবলৈ কোনটো যন্ত্ৰ ব্যৱহাৰ কৰা হয়?",
-        "o": ["নেনোমিটাৰ", "বাৰোমিটাৰ", "অল্টিমিটাৰ", "হাইড্ৰ'মিটাৰ"],
-        "a": "B",
-        "e": "বাৰোমিটাৰে বায়ুমণ্ডলীয় চাপ জোখে।"
-      },
-      {
-        "n": 30,
-        "q": "খো-খো খেলত খেদা দলৰ কিমানজন খেলুৱৈয়ে খেলপথাৰত বহি আঁঠু কাঢ়ি থাকে?",
-        "o": ["আঠজন", "দহজন", "নজন", "সাতজন"],
-        "a": "A",
-        "e": "প্ৰচলিত খো-খো খেলত আঠজন খেদোঁতা খেলুৱৈয়ে মাজৰ পথটোৰ কাষত পাল পাতি বিপৰীত দিশত বহি থাকে আৰু নৱম খেলুৱৈজনে সক্ৰিয় খেদোঁতা হিচাপে খেল আৰম্ভ কৰে।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৩১–৫০",
-    "subtitle": "ভাৰত · অসম · সংস্কৃতি আৰু সাধাৰণ জ্ঞান",
-    "questions": [
-      {
-        "n": 31,
-        "q": "তলৰ কোনটো প্ৰাণী ভাৰতৰ স্থানীয় নহয়?",
-        "o": ["চিম্পাঞ্জী", "এশিঙীয়া গঁড়", "পিগমি হগ", "নাহৰফুটুকী বাঘ"],
-        "a": "A",
-        "e": "চিম্পাঞ্জী আফ্ৰিকাৰ ক্ৰান্তীয় অঞ্চলৰ স্থানীয় প্ৰাণী। এশিঙীয়া গঁড়, পিগমি হগ আৰু নাহৰফুটুকী বাঘ ভাৰতীয় উপমহাদেশৰ বিভিন্ন অঞ্চলত পোৱা যায়।"
-      },
-      {
-        "n": 32,
-        "q": "ভাৰতৰ ৰাষ্ট্ৰীয় গছ হিচাপে আনুষ্ঠানিকভাৱে কোনটো গছ স্বীকৃত?",
-        "o": ["দেৱদাৰু", "বটগছ", "আহতগছ", "নিমগছ"],
-        "a": "B",
-        "e": "বটগছ (Ficus benghalensis) ভাৰতৰ আনুষ্ঠানিকভাৱে স্বীকৃত ৰাষ্ট্ৰীয় গছ।"
-      },
-      {
-        "n": 33,
-        "q": "এগনেছ গঞ্জা বেজাক্সিউক অধিক জনপ্ৰিয়ভাৱে কি নামেৰে জনা যায়?",
-        "o": ["মীৰাবেন", "অৰুন্ধতী ৰয়", "মাডাৰ টেৰেছা", "ছিষ্টাৰ নিবেদিতা"],
-        "a": "C",
-        "e": "এগনেছ গঞ্জা বোজাক্সিউ অধিক পৰিচিত মাডাৰ টেৰেছা নামেৰে। প্ৰশ্নটোত তেওঁৰ উপাধিৰ বানান ভুলকৈ দিয়া হৈছে।"
-      },
-      {
-        "n": 34,
-        "q": "টেলিগ্ৰাফৰ সংকেত পদ্ধতি কোনে উদ্ভাৱন কৰিছিল?",
-        "o": ["বেঞ্জামিন ফ্ৰেংকলিন", "ছেমুৱেল মৰ্ছ", "এলবাৰ্ট আইনষ্টাইন", "জন বেয়াৰ্ড"],
-        "a": "B",
-        "e": "ছেমুৱেল মৰ্ছে টেলিগ্ৰাফত ব্যৱহাৰৰ বাবে বিন্দু আৰু ডেছৰ সমষ্টিৰে গঠিত মৰ্ছ সংকেত পদ্ধতি বিকশিত কৰিছিল।"
-      },
-      {
-        "n": 35,
-        "q": "NEFA-ৰ সম্পূৰ্ণ ৰূপ কি, যি নামেৰে অৰুণাচল প্ৰদেশ পূৰ্বতে পৰিচিত আছিল?",
-        "o": ["North-East Frontier Area", "North-East Frontier Assembly", "North-East Frontier Activity", "North-East Frontier Agency"],
-        "a": "D",
-        "e": "NEFA-ৰ সম্পূৰ্ণ ৰূপ হৈছে North-East Frontier Agency। অৰুণাচল প্ৰদেশৰ পূৰ্বৰ প্ৰশাসনিক নাম আছিল NEFA।"
-      },
-      {
-        "n": 36,
-        "q": "তলৰ কোনটো উৎসৱ প্ৰধানকৈ কেৰালাত পালন কৰা হয়?",
-        "o": ["দীপাৱলী", "ওনাম", "পংগল", "লোহৰি"],
-        "a": "B",
-        "e": "ওনাম কেৰালাৰ প্ৰধান শস্য চপোৱা উৎসৱ। এই উৎসৱ পৰম্পৰাগতভাৱে কিংবদন্তিৰ ৰজা মহাবলিৰ সৈতে জড়িত।"
-      },
-      {
-        "n": 37,
-        "q": "জুবিন গাৰ্গে কোনখন চলচ্চিত্ৰত মুখ্য পুৰুষ চৰিত্ৰত অভিনয় কৰিছিল?",
-        "o": ["মিছন চাইনা", "মিছন কাশ্মীৰ", "মিছন চেন্নাই", "মিছন কাবুল"],
-        "a": "A",
-        "e": "জুবিন গাৰ্গে ২০১৭ চনৰ অসমীয়া একচন চলচ্চিত্ৰ মিছন চাইনা-ত কৰ্ণেল গোস্বামীৰ মুখ্য চৰিত্ৰত অভিনয় কৰিছিল।"
-      },
-      {
-        "n": 38,
-        "q": "‘মালগুডি ডেজ’ গ্ৰন্থখন কোনে লিখিছিল?",
-        "o": ["আৰ. কে. লক্ষ্মণ", "কে. আৰ. নাৰায়ণন", "আৰ. কে. নাৰায়ণ", "আৰ. কে. পণ্ডিত"],
-        "a": "C",
-        "e": "মালগুডি ডেজ আৰ. কে. নাৰায়ণৰ এখন চুটিগল্প সংকলন, যাৰ কাহিনীবোৰ মালগুডি নামৰ কাল্পনিক দক্ষিণ ভাৰতীয় চহৰখনত সংঘটিত হৈছে।"
-      },
-      {
-        "n": 39,
-        "q": "ড্ৰোন হৈছে—",
-        "o": ["আন্তঃনক্ষত্ৰীয় লেজাৰ অস্ত্ৰ", "নিশাদৰ্শন দূৰবীণ", "মাটিত চলা ভূমি-বিস্ফোৰক অনুসন্ধানকাৰী যন্ত্ৰ", "মানৱবিহীন আকাশী যান"],
-        "a": "D",
-        "e": "ড্ৰোন হৈছে মানৱবিহীন আকাশী যান (UAV), যাক দূৰৱৰ্তীভাৱে নিয়ন্ত্ৰণ কৰা হয় অথবা স্বয়ংক্ৰিয়ভাৱে উৰুৱাব পাৰি।"
-      },
-      {
-        "n": 40,
-        "q": "তলৰ তালিকাত কোনজন ফুটবল খেলুৱৈ আছিল?",
-        "o": ["গিলবাৰ্টছন চাংমা", "কাৰফিউ ৰয়", "তায়েবুন্নেছা", "মিথু বৰুৱা"],
-        "a": "A",
-        "e": "গিলবাৰ্টছন চাংমা অসমৰ এগৰাকী প্ৰখ্যাত ফুটবল খেলুৱৈ আছিল। তেওঁ অসম আৰু ভাৰতক প্ৰতিনিধিত্ব কৰিছিল।"
-      },
-      {
-        "n": 41,
-        "q": "তলৰ কোনখন ৰাজ্যৰ সৈতে অসমৰ সীমান্ত নাই?",
-        "o": ["নাগালেণ্ড", "ছিকিম", "মিজোৰাম", "পশ্চিম বংগ"],
-        "a": "B",
-        "e": "ছিকিমৰ সৈতে অসমৰ কোনো সীমান্ত নাই। নাগালেণ্ড, মিজোৰাম আৰু পশ্চিম বংগৰ সৈতে অসমৰ সীমান্ত আছে।"
-      },
-      {
-        "n": 42,
-        "q": "২০২২ চনৰ জানুৱাৰী মাহত অসমৰ কোনখন জিলা সৃষ্টি কৰা হৈছিল?",
-        "o": ["বজালী", "বাক্সা", "তামুলপুৰ", "হোজাই"],
-        "a": "C",
-        "e": "২০২২ চনৰ ২৩ জানুৱাৰীত তামুলপুৰক আনুষ্ঠানিকভাৱে অসমৰ এখন জিলা হিচাপে ঘোষণা কৰা হৈছিল। সেই সময়ত ই অসমৰ ৩৫ সংখ্যক জিলা হৈছিল।"
-      },
-      {
-        "n": 43,
-        "q": "অসমত ২০২১–২২ বৰ্ষৰ বাজেট কোনে দাখিল কৰিছিল?",
-        "o": ["হিমন্ত বিশ্ব শৰ্মা", "অজন্তা নেওগ", "অতুল বৰা", "ৰণোজ পেগু"],
-        "a": "B",
-        "e": "অসমৰ বিত্তমন্ত্ৰী অজন্তা নেওগে ২০২১ চনৰ ১৬ জুলাইত ২০২১–২২ বৰ্ষৰ ৰাজ্যিক বাজেট দাখিল কৰিছিল।"
-      },
-      {
-        "n": 44,
-        "q": "তলৰ কোনখন নদী ব্ৰহ্মপুত্ৰ নদীৰ দক্ষিণ পাৰৰ উপনদী?",
-        "o": ["মানাহ", "সোৱণশিৰি", "দিখৌ", "ৰঙানদী"],
-        "a": "C",
-        "e": "দিখৌ ব্ৰহ্মপুত্ৰৰ দক্ষিণ পাৰৰ এখন উপনদী। মানাহ, সোৱণশিৰি আৰু ৰঙানদী উত্তৰ পাৰৰ উপনদী।"
-      },
-      {
-        "n": 45,
-        "q": "তলৰ কোনটো উৎপাদন উদ্যোগ আটাইতকৈ পুৰণি?",
-        "o": ["ডিগবৈ শোধনাগাৰ", "নুমলীগড় শোধনাগাৰ", "বঙাইগাঁও শোধনাগাৰ", "গুৱাহাটী শোধনাগাৰ"],
-        "a": "A",
-        "e": "১৯০১ চনত কাৰ্য আৰম্ভ কৰা ডিগবৈ শোধনাগাৰক বিশ্বৰ আটাইতকৈ পুৰণি চলি থকা তেল শোধনাগাৰসমূহৰ ভিতৰত এখন আৰু ভাৰতৰ আটাইতকৈ পুৰণি শোধনাগাৰ হিচাপে স্বীকৃতি দিয়া হয়।"
-      },
-      {
-        "n": 46,
-        "q": "তলৰ কোনটো ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰ?",
-        "o": ["মাজুলী নদীদ্বীপ", "শুৱালকুছি", "কামাখ্যা মন্দিৰ", "মানাহ ৰাষ্ট্ৰীয় উদ্যান"],
-        "a": "D",
-        "e": "মানাহ ৰাষ্ট্ৰীয় উদ্যান ১৯৮৫ চনত ইউনেস্কোৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে স্বীকৃত হৈছিল।"
-      },
-      {
-        "n": 47,
-        "q": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান তলৰ কোনখন জিলাৰ সীমাত স্পৰ্শ নকৰে?",
-        "o": ["গোলাঘাট", "কাৰ্বি আংলং", "নগাঁও", "মৰিগাঁও"],
-        "a": "D",
-        "e": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান গোলাঘাট, নগাঁও আৰু কাৰ্বি আংলং জিলাৰ সৈতে সম্পৰ্কিত অঞ্চলত বিস্তৃত। মৰিগাঁও এই তালিকাৰ অন্তৰ্ভুক্ত জিলাসমূহৰ এখন নহয়।"
-      },
-      {
-        "n": 48,
-        "q": "শিৱসাগৰৰ ওচৰৰ দিখৌমুখৰ সৰাগুৰি চাপৰিত কাৰ সমাধিস্থল অৱস্থিত?",
-        "o": ["বিষ্ণুপ্ৰসাদ ৰাভা", "স্বৰ্গদেউ চুকাফা", "আজান পীৰ", "শ্ৰীমন্ত শংকৰদেৱ"],
-        "a": "C",
-        "e": "সৰাগুৰি চাপৰিৰ আজান পীৰ দৰগাহে অসমৰ সৈতে জড়িত সপ্তদশ শতিকাৰ সুফী সাধক আজান ফকীৰক স্মৰণ কৰে।"
-      },
-      {
-        "n": 49,
-        "q": "ধুবুৰীত গুৰুদ্বাৰ কোনে প্ৰতিষ্ঠা কৰিছিল?",
-        "o": ["গুৰু নানক", "গুৰু তেগ বাহাদুৰ", "গুৰু অংগদ", "গুৰু অৰ্জন"],
-        "a": "B",
-        "e": "অসম চৰকাৰৰ ধুবুৰী জিলা সম্পৰ্কীয় বিৱৰণ অনুসৰি শিখ ধৰ্মৰ নৱম গুৰু গুৰু তেগ বাহাদুৰে সপ্তদশ শতিকাত তাত গুৰুদ্বাৰ প্ৰতিষ্ঠা কৰিছিল।"
-      },
-      {
-        "n": 50,
-        "q": "অসমীয়া চিনেমাৰ প্ৰথমগৰাকী মহিলা অভিনেত্ৰী কোন আছিল?",
-        "o": ["আইদেউ সন্দিকৈ", "এভা আশাও", "অৱন্তী সন্দিকৈ", "বিদ্যা ৰাও"],
-        "a": "A",
-        "e": "জ্যোতিপ্ৰসাদ আগৰৱালাৰ ‘জয়মতী’ (১৯৩৫) চলচ্চিত্ৰত জয়মতীৰ চৰিত্ৰত অভিনয় কৰা আইদেউ সন্দিকৈক অসমীয়া চিনেমাৰ প্ৰথমগৰাকী অভিনেত্ৰী হিচাপে স্বীকৃতি দিয়া হয়।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৫১–৬৬",
-    "subtitle": "যুক্তি · গণিত · প্ৰাথমিক অংক",
-    "questions": [
-      {
-        "n": 51,
-        "q": "Q হৈছে A-ৰ একমাত্ৰ ভগ্নী। A হৈছে B-ৰ একমাত্ৰ পুত্ৰ। B-ৰ পত্নী P-ৰ কন্যা আৰু P-ৰ মাত্ৰ এজন পুত্ৰ R আছে। Q-ৰ সৈতে R-ৰ সম্পৰ্ক কি?",
-        "o": ["শহুৰ", "খুৰাক বা মামা", "পুত্ৰ", "পিতৃ"],
-        "a": "B",
-        "e": "R হৈছে Q-ৰ মাতৃৰ পিতৃ-মাতৃৰ একমাত্ৰ পুত্ৰ। সেয়েহে R হৈছে Q-ৰ মাতৃৰ ভাতৃ অৰ্থাৎ Q-ৰ মামা।"
-      },
-      {
-        "n": 52,
-        "q": "এটা শাৰীত ল'ৰাসকলৰ মাজত শ্ৰীনাথ বাওঁফালৰ পৰা ৭ম আৰু প্ৰবীণ সোঁফালৰ পৰা ১২তম স্থানত আছে। তেওঁলোকে নিজৰ স্থান সলনি কৰাৰ পিছত শ্ৰীনাথ বাওঁফালৰ পৰা ২২তম স্থানত হয়। শাৰীটোত মুঠ কিমানজন ল'ৰা আছে?",
-        "o": ["১৯", "৩১", "৩৩", "৩৪"],
-        "a": "C",
-        "e": "স্থান সলনি কৰাৰ পিছত শ্ৰীনাথে প্ৰবীণৰ আগৰ স্থান লাভ কৰে, অৰ্থাৎ বাওঁফালৰ পৰা ২২তম আৰু সোঁফালৰ পৰা ১২তম। মুঠ = ২২ + ১২ − ১ = ৩৩।"
-      },
-      {
-        "n": 53,
-        "q": "যদি 72 96 = 6927, 58 87 = 7885 হয়, তেন্তে 79 86 = কিমান?",
-        "o": ["7689", "8976", "6897", "6978"],
-        "a": "C",
-        "e": "সংখ্যাৰ দুটা গোটৰ ক্ৰম ওলোটা কৰা হৈছে আৰু প্ৰতিটো দুটা অংকৰ গোটো ওলোটা কৰা হৈছে। সেয়েহে 79 86 হ'ব 68 97, অৰ্থাৎ 6897।"
-      },
-      {
-        "n": 54,
-        "q": "যদি ‘÷’ ৰ অৰ্থ ‘যোগ’, ‘+’ ৰ অৰ্থ ‘বিয়োগ’, ‘−’ ৰ অৰ্থ ‘পূৰণ’ আৰু ‘×’ ৰ অৰ্থ ‘হৰণ’ হয়, তেন্তে 18 ÷ 12 × 4 − 5-ৰ মান কিমান?",
-        "o": ["25", "35", "40", "33"],
-        "a": "D",
-        "e": "চিহ্নসমূহৰ অৰ্থ সলনি কৰিলে ÷ ৰ ঠাইত +, × ৰ ঠাইত ÷ আৰু − ৰ ঠাইত × হ'ব। ফলত প্ৰকাশটো হ'ব 18 + 12 ÷ 4 × 5 = 18 + 15 = 33। ইয়াত স্বাভাৱিক গাণিতিক ক্ৰম ব্যৱহাৰ কৰা হৈছে।"
-      },
-      {
-        "n": 55,
-        "q": "ধাৰাটোত হেৰোৱা পদটো বিচাৰি উলিওৱা: 7, 11, 19, 31, ______, 67",
-        "o": ["43", "47", "51", "45"],
-        "a": "B",
-        "e": "পদসমূহৰ পাৰ্থক্য হৈছে +৪, +৮, +১২, +১৬ আৰু +২০। সেয়েহে হেৰোৱা পদটো হৈছে ৩১ + ১৬ = ৪৭। তাৰ পিছৰ পদটো ৬৭।"
-      },
-      {
-        "n": 56,
-        "q": "সাক্ষাৎকাৰ অনুষ্ঠিত কৰিবলৈ অধ্যক্ষজন ১২:৩০ বজাতকৈ ১০ মিনিট আগতে বিধানসভা ভৱনত প্ৰৱেশ কৰে। অধ্যক্ষজন এম.ডি.-তকৈ ২০ মিনিট আগতে আহিছিল। সাক্ষাৎকাৰৰ নিৰ্ধাৰিত সময়ত এম.ডি. ৩০ মিনিট পলমকৈ আহিছিল। সাক্ষাৎকাৰৰ নিৰ্ধাৰিত সময় কিমান আছিল?",
-        "o": ["১২:৫০ ঘণ্টা", "১২:৪০ ঘণ্টা", "১২:০০ ঘণ্টা", "১২:১০ ঘণ্টা"],
-        "a": "D",
-        "e": "অধ্যক্ষজন ১২:২০ বজাত আহিছিল। এম.ডি. ২০ মিনিট পিছত অৰ্থাৎ ১২:৪০ বজাত আহিছিল। এম.ডি. ৩০ মিনিট পলমকৈ অহাৰ বাবে নিৰ্ধাৰিত সময় আছিল ১২:১০ বজা।"
-      },
-      {
-        "n": 57,
-        "q": "2, 6, 18, 54, …… ধাৰাটোৰ ৮ম পদটো কিমান?",
-        "o": ["4370", "4374", "7443", "7434"],
-        "a": "B",
-        "e": "এইটো এটা জ্যামিতিক ধাৰা, যাৰ সাধাৰণ অনুপাত ৩। অষ্টম পদ = ২ × ৩⁷ = ৪,৩৭৪।"
-      },
-      {
-        "n": 58,
-        "q": "দুটা সংখ্যা তৃতীয় এটা সংখ্যাতকৈ ক্ৰমে ২০% আৰু ৫০% বেছি। সংখ্যা দুটাৰ অনুপাত কিমান?",
-        "o": ["2 : 5", "3 : 5", "4 : 5", "7 : 5"],
-        "a": "C",
-        "e": "তৃতীয় সংখ্যাটো ১০০ বুলি ধৰিলে, আন দুটা সংখ্যা হ'ব ১২০ আৰু ১৫০। গতিকে অনুপাত ১২০:১৫০ = ৪:৫।"
-      },
-      {
-        "n": 59,
-        "q": "বাৰ্ষিক ১২% সৰল সুদৰ হাৰত ১৮ মাহৰ বাবে ₹৪,০০০ টকাৰ ওপৰত লাভ কৰা সৰল সুদ কিমান?",
-        "o": ["₹216", "₹720", "₹360", "₹960"],
-        "a": "B",
-        "e": "সৰল সুদ = P × R × T / 100 = ৪,০০০ × ১২ × ১.৫ / ১০০ = ₹৭২০।"
-      },
-      {
-        "n": 60,
-        "q": "এটা সংখ্যাক ৮৯৩-ৰে হৰণ কৰিলে ভাগশেষ ১৯৩ থাকে। একেটা সংখ্যাক ৪৭-ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?",
-        "o": ["3", "25", "5", "33"],
-        "a": "C",
-        "e": "৮৯৩ সংখ্যাটো ৪৭-ৰে সম্পূৰ্ণৰূপে বিভাজ্য (৮৯৩ = ৪৭ × ১৯)। সেয়েহে কেৱল দিয়া ভাগশেষ ১৯৩-ক ৪৭-ৰে হৰণ কৰিব লাগিব। ভাগশেষ ৫।"
-      },
-      {
-        "n": 61,
-        "q": "এখন ছাত্ৰাবাসত ১২০ জন ছাত্ৰৰ বাবে ৪৫ দিনৰ খাদ্যৰ যোগান আছে। যদি আৰু ৩০ জন ছাত্ৰ আহি যোগ দিয়ে, তেন্তে থকা খাদ্যৰে ছাত্ৰাবাসখন কিমান দিন চলিব?",
-        "o": ["৪০ দিন", "৩৮ দিন", "৩৬ দিন", "৩২ দিন"],
-        "a": "C",
-        "e": "মুঠ খাদ্যৰ পৰিমাণ = ১২০ × ৪৫ = ৫,৪০০ ছাত্ৰ-দিন। ১৫০ জন ছাত্ৰৰ বাবে খাদ্য থাকিব ৫,৪০০ ÷ ১৫০ = ৩৬ দিন।"
-      },
-      {
-        "n": 62,
-        "q": "২০ মিটাৰ দীঘল এডাল জখলা এটা উলম্ব বেৰত ভেঁজা দি ৰখা হৈছে। জখলাডালে মাটিৰ সৈতে ৩০° কোণ উৎপন্ন কৰিছে। জখলাডালে বেৰখনত স্পৰ্শ কৰা বিন্দুটোৰ উচ্চতা কিমান?",
-        "o": ["১০ মিটাৰ", "১৭.৩২ মিটাৰ", "৮.১৬ মিটাৰ", "১৩ মিটাৰ"],
-        "diagram": "ladder",
-        "a": "A",
-        "e": "জখলাডাল হৈছে অতিভুজ। উচ্চতা = ২০ × sin ৩০° = ২০ × ১/২ = ১০ মিটাৰ।"
-      },
-      {
-        "n": 63,
-        "q": "এটা চকাই ১,০০০ পাক ঘূৰি ২২ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰে। চকাটোৰ ব্যাসাৰ্ধ কিমান?",
-        "o": ["৪.৫ মিটাৰ", "২.১ মিটাৰ", "২.৮ মিটাৰ", "৩.৫ মিটাৰ"],
-        "a": "D",
-        "e": "এটা পাকত অতিক্ৰম কৰা দূৰত্ব = ২২,০০০ মিটাৰ ÷ ১,০০০ = ২২ মিটাৰ। সেয়েহে ২πr = ২২, গতিকে r = ২২ ÷ (২ × ২২/৭) = ৩.৫ মিটাৰ।"
-      },
-      {
-        "n": 64,
-        "q": "১০ জন শিক্ষকৰ এখন বিদ্যালয়ত এজন শিক্ষক অৱসৰ গ্ৰহণ কৰে আৰু লগে লগে ২৫ বছৰ বয়সৰ এজন নতুন শিক্ষক যোগদান কৰে। ফলত শিক্ষকৰ গড় বয়স ৩ বছৰ হ্ৰাস পায়। অৱসৰ গ্ৰহণ কৰা শিক্ষকৰ বয়স কিমান?",
-        "o": ["৫৫ বছৰ", "৬৫ বছৰ", "৫৮ বছৰ", "৬০ বছৰ"],
-        "a": "A",
-        "e": "মুঠ বয়স ১০ × ৩ = ৩০ বছৰ হ্ৰাস পাইছে। নতুন শিক্ষকৰ বয়স ২৫ বছৰ। সেয়েহে অৱসৰ গ্ৰহণ কৰা শিক্ষকৰ বয়স আছিল ২৫ + ৩০ = ৫৫ বছৰ।"
-      },
-      {
-        "n": 65,
-        "q": "৭২০ গৰাকী শিক্ষাৰ্থী থকা এখন বিদ্যালয়ত ল'ৰা আৰু ছোৱালীৰ অনুপাত ৭ : ৫। অনুপাতটো ১ : ১ কৰিবলৈ আৰু কিমান গৰাকী ছোৱালী নামভৰ্তি কৰিব লাগিব?",
-        "o": ["৬০", "১২০", "১৮০", "২৪০"],
-        "a": "B",
-        "e": "ল'ৰা আৰু ছোৱালীৰ অনুপাত ৭:৫ আৰু মুঠ অংশ ১২। প্ৰতিটো অংশ = ৭২০/১২ = ৬০। ল'ৰা = ৪২০ আৰু ছোৱালী = ৩০০। দুয়োৰে সংখ্যা সমান কৰিবলৈ আৰু ১২০ গৰাকী ছোৱালী লাগিব।"
-      },
-      {
-        "n": 66,
-        "q": "শ‍্যামে ₹৩৫ টকা ১ টকীয়া আৰু ৫০ পইচীয়া মুদ্ৰাৰ ৰূপত ২ : ৩ অনুপাতত জমা কৰিলে। ৫০ পইচীয়া মুদ্ৰাৰ সংখ্যা কিমান?",
-        "o": ["২০", "২৫", "৩০", "৩৫"],
-        "a": "C",
-        "e": "১ টকীয়া মুদ্ৰাৰ সংখ্যা ২x আৰু ৫০ পইচীয়া মুদ্ৰাৰ সংখ্যা ৩x বুলি ধৰোঁ। মুঠ মূল্য = ২x + ১.৫x = ৩৫। গতিকে x = ১০ আৰু ৫০ পইচীয়া মুদ্ৰাৰ সংখ্যা = ৩০।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৬৭–৭০",
-    "subtitle": "তথ্য বিশ্লেষণ · অবাচনিক যুক্তি",
-    "questions": [
-      {
-        "n": 67,
-        "q": "এটা পাই-চাৰ্টত এটা নিৰ্দিষ্ট বছৰৰ বাবে এখন কোম্পানীৰ ব্যয়ৰ বিভাজন দেখুওৱা হৈছে। কৰ (Tax) অংশটোৱে উৎপন্ন কৰা কেন্দ্ৰীয় কোণটো কিমান?",
-        "o": ["৯০°", "৪৫°", "৭২°", "৮১°"],
-        "diagram": "pie",
-        "a": "D",
-        "e": "মুঠ ব্যয় = ৪৫০ + ৫০০ + ১৫০ + ২৫০ + ৪০০ + ৫০ + ২০০ = ২,০০০ লাখ টকা। কৰৰ কোণ = (৪৫০/২,০০০) × ৩৬০° = ৮১°।"
-      },
-      {
-        "n": 68,
-        "q": "চিত্ৰৰ শ্ৰেণীটো আগবঢ়াবলৈ উপযুক্ত চিত্ৰটো বাছনি কৰা।",
-        "o": ["তলত দিয়া চিত্ৰৰ বিকল্পসমূহ চোৱা।"],
-        "diagram": "series",
-        "a": "A",
-        "e": "এই শ্ৰেণীত কাঁড়ৰ মূৰৰ আকৃতিসমূহ এটা পুনৰাবৃত্ত চক্ৰ অনুসৰি স্থান সলনি কৰিছে। বিকল্প (A)-ত পৰৱৰ্তী উপযুক্ত বিন্যাসটো দেখুওৱা হৈছে।"
-      },
-      {
-        "n": 69,
-        "q": "প্ৰশ্নবোধক চিহ্ন (?)ৰ ঠাইত কোনটো সংখ্যা বহিব?",
-        "o": ["১৪", "৫৫", "১৫", "৪৫"],
-        "diagram": "numbergrid",
-        "a": "B",
-        "e": "সংখ্যাবোৰে শাৰীৰ আৰু স্তম্ভৰ স্থান বুজাইছে। ১৪ হৈছে প্ৰথম শাৰী, চতুৰ্থ স্তম্ভ; ২২ হৈছে দ্বিতীয় শাৰী, দ্বিতীয় স্তম্ভ। সেই অনুসৰি পঞ্চম শাৰী আৰু পঞ্চম স্তম্ভৰ সংখ্যাটো হ'ব ৫৫।"
-      },
-      {
-        "n": 70,
-        "q": "তলত দিয়া শ্ৰেণীসমূহৰ মাজৰ সম্পৰ্ক সৰ্বোত্তমভাৱে প্ৰকাশ কৰা চিত্ৰটো চিনাক্ত কৰা: BROTHER, HUSBAND, MEN (ভাই, স্বামী, পুৰুষ)।",
-        "o": ["ভেন চিত্ৰৰ বিকল্পসমূহ চোৱা।"],
-        "diagram": "venn",
-        "a": "B",
-        "e": "ভাই আৰু স্বামী দুয়োটা শ্ৰেণী পুৰুষৰ অন্তৰ্ভুক্ত আৰু ইহঁতৰ মাজত আংশিক মিল আছে, কাৰণ এজন পুৰুষ একে সময়তে ভাই আৰু স্বামী দুয়োটা হ'ব পাৰে। সেয়েহে পুৰুষৰ ডাঙৰ বৃত্তটোৰ ভিতৰত দুটা পৰস্পৰক ছেদ কৰা সৰু বৃত্ত থাকিব লাগে।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "পাঠ বোধগম্যতা · প্ৰশ্ন ৭১–৮০",
-    "subtitle": "তলৰ অনুচ্ছেদটো মনোযোগেৰে পঢ়া আৰু প্ৰশ্নসমূহৰ উত্তৰ দিয়া",
-    "questions": [
-      {
-        "n": 71,
-        "q": "জিৰ' হিল ক'ত অৱস্থিত আছিল?",
-        "o": ["আলমোগ'ৰ্ডোৰ মৰুভূমি অঞ্চলত", "লছ আলামছৰ মৰুভূমি অঞ্চলত", "আলমোগ'ৰ্ডোৰ উত্তৰৰ মৰুভূমি অঞ্চলত", "আলমোগ'ৰ্ডোৰ দক্ষিণৰ মৰুভূমি অঞ্চলত"],
-        "a": "C",
-        "e": "অনুচ্ছেদটোত পোনপটীয়াকৈ উল্লেখ কৰা হৈছে যে পৰীক্ষামূলক বিস্ফোৰণৰ স্থান আলমোগ'ৰ্ডোৰ উত্তৰৰ মৰুভূমি অঞ্চলত আছিল।"
-      },
-      {
-        "n": 72,
-        "q": "Hover শব্দটোৰ অৰ্থ কি?",
-        "o": ["এটা ঠাইতে বায়ুত স্থিৰ হৈ থকা", "ইফালে-সিফালে অহা-যোৱা কৰা", "চাৰিওফালে ঘূৰি থকা", "ওপৰলৈ আৰু তললৈ গতি কৰা"],
-        "a": "A",
-        "e": "Hover শব্দৰ অৰ্থ হৈছে বায়ুত কোনো এটা স্থানৰ ওপৰত বা কাষত স্থিৰ হৈ থকা। B-29 বিমানসমূহে তেনেদৰেই বায়ুত অৱস্থান কৰিছিল।"
-      },
-      {
-        "n": 73,
-        "q": "বোমাটোৰ বিস্ফোৰণৰ ফলত—",
-        "o": ["তাপ, শব্দ আৰু প্ৰবল চাপৰ ঢৌৰ সৃষ্টি হৈছিল", "ডাৱৰ আৰু ডাৱৰ বিস্ফোৰণৰ সৃষ্টি হৈছিল", "বিশেষ কোনো শাৰীৰিক ব্যাঘাতৰ সৃষ্টি হোৱা নাছিল", "বহুতো শাৰীৰিক আৰু মানসিক ব্যাঘাতৰ সৃষ্টি হৈছিল"],
-        "a": "A",
-        "e": "অনুচ্ছেদটোত অসহ্যকৰ তাপ, প্ৰচণ্ড শব্দ আৰু শক্তিশালী চাপৰ ঢৌৰ কথা উল্লেখ কৰা হৈছে। এইবোৰ তাপ, শব্দ আৰু চাপৰ প্ৰভাৱ।"
-      },
-      {
-        "n": 74,
-        "q": "ইলেক্ট্ৰনিক সংকেতসমূহে—",
-        "o": ["কাম কৰা নাছিল", "বাৰ্তা প্ৰেৰণ কৰিছিল", "দৰ্শকসকলক সতৰ্ক কৰিছিল", "দৰ্শকসকলক সম্ভাষণ জনাইছিল"],
-        "a": "B",
-        "e": "অনুচ্ছেদটোত স্পষ্টকৈ কোৱা হৈছে যে ইলেক্ট্ৰনিক সংকেতসমূহ সক্ৰিয় কৰা হৈছিল আৰু সেইবোৰে বাৰ্তা প্ৰেৰণ কৰিছিল।"
-      },
-      {
-        "n": 75,
-        "q": "দৰ্শকসকলৰ ভিতৰত কোনসকল আছিল?",
-        "o": ["বিজ্ঞানী, চৰকাৰী বিষয়া আৰু এটা শক্তিশালী নিৰাপত্তা বাহিনী।", "বিজ্ঞানী, শিল্পী আৰু এটা শক্তিশালী নিৰাপত্তা বাহিনী।", "বিজ্ঞানী, এটা শক্তিশালী নিৰাপত্তা বাহিনী আৰু ফুটবল খেলুৱৈ।", "বিজ্ঞানী, কাৰিকৰী কৰ্মচাৰী আৰু এটা শক্তিশালী নিৰাপত্তা বাহিনী।"],
-        "a": "A",
-        "e": "অনুচ্ছেদটোত দৰ্শকসকলৰ ভিতৰত বিজ্ঞানী, চৰকাৰী বিষয়া আৰু এটা শক্তিশালী নিৰাপত্তা বাহিনী থকাৰ কথা উল্লেখ কৰা হৈছে।"
-      },
-      {
-        "n": 76,
-        "q": "নিয়ন্ত্ৰণ কেন্দ্ৰত কোন আছিল?",
-        "o": ["অপেনহাইমাৰ", "মেককিবন", "অপেনহাইমাৰ আৰু মেককিবন দুয়োজনেই", "চৰকাৰী বিষয়াসকল"],
-        "a": "A",
-        "e": "অপেনহাইমাৰ জিৰ' হিলৰ পৰা প্ৰায় ৯ মাইল দূৰৰ নিয়ন্ত্ৰণ কেন্দ্ৰত আছিল বুলি স্পষ্টকৈ উল্লেখ কৰা হৈছে। মেককিবনক মূল যন্ত্ৰটো সক্ৰিয় কৰা ব্যক্তি হিচাপে বৰ্ণনা কৰা হৈছে, নিয়ন্ত্ৰণ কেন্দ্ৰত থকা ব্যক্তি হিচাপে নহয়।"
-      },
-      {
-        "n": 77,
-        "q": "অনুচ্ছেদটোৰ পৰা বুজিব পাৰি যে দৰ্শকসকলক কি কৰিবলৈ কোৱা হৈছিল?",
-        "o": ["মাটিত সমানকৈ শুই মুখ আৰু চকু মাটিৰ ফালে ৰাখি মূৰটো বিস্ফোৰণৰ স্থানৰ বিপৰীত দিশত ৰাখিবলৈ।", "চকুত ৰঙীন ফিল্ম লগাই মূৰটো আঁতৰাই ৰাখিবলৈ।", "মাটিত সমানকৈ শুই মুখ আৰু চকু মাটিৰ ফালে ৰাখি মূৰটো বিস্ফোৰণৰ স্থানৰ ফালে ৰাখিবলৈ।", "মূৰত ৰঙীন ফিল্ম লগাই চকু বন্ধ কৰিবলৈ।"],
-        "a": "A",
-        "e": "অনুচ্ছেদটোত কোৱা হৈছে যে কৰ্তব্যত নথকাসকলক মাটিত সমানকৈ শুবলৈ, মুখ আৰু চকু মাটিৰ ফালে ৰাখিবলৈ আৰু মূৰটো বিস্ফোৰণৰ স্থানৰ বিপৰীত দিশত ৰাখিবলৈ নিৰ্দেশ দিয়া হৈছিল।"
-      },
-      {
-        "n": 78,
-        "q": "B-29 ছুপাৰফৰ্ট্ৰেছ বিমান আৰু শ্বাৰমেন টেংকসমূহ ব্যৱহাৰ কৰা হৈছিল—",
-        "o": ["ক্ৰমে মাটি আৰু বায়ুত বোমাৰ প্ৰভাৱ পৰীক্ষা কৰিবলৈ।", "ক্ৰমে মাটি আৰু বায়ুত বিকিৰণৰ প্ৰভাৱ পৰীক্ষা কৰিবলৈ।", "ক্ৰমে বায়ু আৰু মাটিত বিকিৰণৰ প্ৰভাৱ পৰীক্ষা কৰিবলৈ।", "মহান ইস্পাতৰ স্তম্ভটোৰ ওপৰত বোমাৰ প্ৰভাৱ পৰীক্ষা কৰিবলৈ।"],
-        "a": "C",
-        "e": "B-29 বিমানত বায়ুমণ্ডলীয় প্ৰতিক্ৰিয়া পৰীক্ষাৰ যন্ত্ৰ আছিল। আনহাতে, বিকিৰণৰ প্ৰভাৱ পৰীক্ষা কৰিবলৈ বিজ্ঞানীসকলক শ্বাৰমেন টেংকেৰে মাটিৰ গহ্বৰটোৰ ওচৰলৈ লৈ যোৱা হৈছিল।"
-      },
-      {
-        "n": 79,
-        "q": "ভেঁকুৰ-আকৃতিৰ ডাৱৰটোৰ সৌন্দৰ্য ব্যংগাত্মক বুলি কোৱাৰ কাৰণ কি?",
-        "o": ["ই নিয়ন্ত্ৰণ কেন্দ্ৰৰ বাহিৰত থকা দুজন লোকক বগৰাই দিছিল।", "বোমাটোৰ ধ্বংসাত্মক স্বভাৱৰ বাবে।", "বোমাটোৱে ইস্পাতৰ স্তম্ভটো ধ্বংস কৰিছিল।", "ডাৱৰ ধ্বংসাত্মক নহয়।"],
-        "a": "B",
-        "e": "ডাৱৰটোৰ সৌন্দৰ্যক ব্যংগাত্মক বুলি কোৱা হৈছে, কাৰণ এই সৌন্দৰ্যৰ সৃষ্টি হৈছিল এক অতি ধ্বংসাত্মক পাৰমাণৱিক বিস্ফোৰণৰ ফলত।"
-      },
-      {
-        "n": 80,
-        "q": "Scorching শব্দটোৰ সমাৰ্থক আৰু বিপৰীত অৰ্থৰ শব্দ কোনটো?",
-        "o": ["তীব্ৰ তাপদায়ক, প্ৰশান্তিদায়ক", "তীব্ৰ তাপদায়ক, দহনকাৰী", "প্ৰশান্তিদায়ক, শীতলকাৰী", "প্ৰশান্তিদায়ক, উত্তাপ প্ৰদানকাৰী"],
-        "a": "A",
-        "e": "Scorching শব্দৰ অৰ্থ হৈছে অতি গৰম বা দহনকাৰী। দিয়া বিকল্পসমূহৰ ভিতৰত soothing শব্দটো ইয়াৰ উপযুক্ত বিপৰীত অৰ্থ প্ৰকাশ কৰে।"
-      }
-    ],
-    "preface": "অৱশেষত বোমাটো নিৰ্মাণ কৰা হ'ল। পৰীক্ষামূলক বিস্ফোৰণৰ বাবে নিৰ্বাচিত স্থান আছিল লছ আলামছৰ পৰা দুশ মাইল দূৰত, আলমোগ'ৰ্ডোৰ উত্তৰ দিশৰ মৰুভূমি অঞ্চল। বোমাটো পথেৰে কঢ়িয়াই নি এশ ফুট ওখ আৰু বত্ৰিশ টন ওজনৰ এটা ওখ স্তম্ভৰ ওপৰত স্থাপন কৰা হৈছিল। স্তম্ভটো এটা পাহাৰৰ শিখৰত স্থাপন কৰা হৈছিল। ইয়াৰ সাংকেতিক নাম আছিল জিৰ' হিল। বিস্ফোৰণৰ নিৰ্ধাৰিত সময় আছিল ১৯৪৫ চনৰ ১৬ জুলাই, সোমবাৰে পুৱা ৫:৩০ বজা।\n\nঅপেনহাইমাৰ নিজে জিৰ' হিলৰ পৰা প্ৰায় ৯ মাইল দূৰৰ নিয়ন্ত্ৰণ কেন্দ্ৰত আছিল। তাত প্ৰায় এহেজাৰজন দৰ্শক উপস্থিত আছিল। তেওঁলোকৰ ভিতৰত বিজ্ঞানী, চৰকাৰী বিষয়া আৰু এটা শক্তিশালী নিৰাপত্তা বাহিনী আছিল। কৰ্তব্যত নথকা সকলোকে মাটিত সমানকৈ শুবলৈ, মুখ আৰু চকু মাটিৰ ফালে ৰাখিবলৈ আৰু মূৰটো বিস্ফোৰণৰ স্থানৰ বিপৰীত দিশত ৰাখিবলৈ কোৱা হৈছিল।\n\nবিস্ফোৰণৰ নিৰ্ধাৰিত সময়ৰ ৪৫ ছেকেণ্ড আগতে কেলিফৰ্ণিয়া বিশ্ববিদ্যালয়ৰ ড° জোছেফ এল. মেককিবনে এটা অদ্ভুত মূল ৰবট সক্ৰিয় কৰিছিল। এই ৰবটটোৱে আন ৰবটসমূহকো সক্ৰিয় কৰিছিল। বোমাটো বিস্ফোৰণ কৰিবলৈ পাঁচশ মাইলতকৈও অধিক দীঘল তাঁৰ ব্যৱহাৰ কৰা হৈছিল। ইলেক্ট্ৰনিক সংকেতসমূহ সক্ৰিয় কৰি বাৰ্তা প্ৰেৰণ কৰা হৈছিল আৰু ইলেক্ট্ৰনসমূহ নিৰ্দিষ্ট স্থানত স্থাপন কৰা হৈছিল। পৰ্যবেক্ষকসকলে চকুত ৰঙীন ফিল্ম লগাই মূৰ আনফালে ঘূৰাই থিয় হৈ আছিল।\n\nমূৰৰ ওপৰত দুটা B-29 ছুপাৰফৰ্ট্ৰেছ বিমান উৰি আছিল। সেইবোৰত বায়ুমণ্ডলৰ প্ৰতিক্ৰিয়া পৰীক্ষা কৰিবলৈ ৰেকৰ্ডিং যন্ত্ৰ সংযুক্ত কৰা হৈছিল। বিস্ফোৰণৰ নিৰ্ধাৰিত সময়ৰ দহ ছেকেণ্ড আগতে এটা সেউজীয়া সংকেতে দৰ্শকসকলক তললৈ বহি থাকিবলৈ সতৰ্ক কৰিছিল। তাৰ পিছতেই এক অন্ধকাৰ কৰি পেলোৱা উজ্জ্বল পোহৰৰ বিস্ফোৰণ ঘটিছিল।\n\nগোটেই অঞ্চলটো হঠাতে আটাইতকৈ উজ্জ্বল দিনৰ পোহৰতকৈও অধিক উজ্জ্বল হৈ পৰিছিল আৰু বোমাটো এটা অগ্নিগোলকলৈ পৰিণত হৈছিল। ৯ মাইল দূৰত থাকিও তাপ অসহ্যকৰ আছিল। তাৰ পিছত প্ৰচণ্ড শব্দ আৰু শক্তিশালী চাপৰ ঢৌৰ সৃষ্টি হৈছিল। এই ঢৌৱে নিয়ন্ত্ৰণ কেন্দ্ৰৰ বাহিৰত থকা দুজন লোকক বগৰাই পেলাইছিল। তাৰ পিছতেই সৃষ্টি হৈছিল ডাৱৰটো—ভেঁকুৰৰ আকৃতিৰ সেই ডাৱৰ, য'ত ৰামধেনুৰ সকলো ৰং দেখা গৈছিল। ই ব্যংগাত্মকভাৱে সুন্দৰ আছিল আৰু ৪০,০০০ ফুটতকৈও অধিক উচ্চতালৈ উঠিছিল, যিটো এভাৰেষ্টতকৈও ১০,০০০ ফুটতকৈ অধিক ওখ। বিশাল ইস্পাতৰ স্তম্ভটো সম্পূৰ্ণৰূপে নোহোৱা হৈ গৈছিল। সীহৰ আৱৰণ থকা শ্বাৰমেন টেংকসমূহে বিজ্ঞানীসকলক সেই ঠাইত সৃষ্টি হোৱা বিশাল ঢালযুক্ত গহ্বৰটোৰ ওচৰলৈ লৈ গৈছিল, যাতে তেওঁলোকে পৃথিৱীৰ পৃষ্ঠত বিকিৰণৰ প্ৰভাৱ পৰীক্ষা কৰিব পাৰে।",
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৮১–৯০ · গণিত",
-    "subtitle": "গণিত · বীজগণিত · সংখ্যা পদ্ধতি · জ্যামিতি",
-    "questions": [
-      {
-        "n": 81,
-        "q": "তলৰ গাণিতিক প্ৰকাশটোৰ মান কিমান?<br><span class=\"math-line\">\\(\\sqrt{20\\times45}+\\sqrt{0.04}+\\sqrt{0.64}\\)</span>",
-        "o": ["২৬", "৩১", "৩৬", "৪১"],
-        "a": "B",
-        "e": "√(২০ × ৪৫) = √৯০০ = ৩০; √০.০৪ = ০.২ আৰু √০.৬৪ = ০.৮। মুঠ = ৩০ + ০.২ + ০.৮ = ৩১।"
-      },
-      {
-        "n": 82,
-        "q": "যদি <span class=\"math-line\">\\(\\dfrac{x}{y}=\\dfrac{2}{3}\\)</span> হয়, তেন্তে <span class=\"math-line\">\\(\\dfrac{3x+5y}{3x-5y}+\\dfrac{6x+4y}{6x-y}\\)</span>ৰ মান কিমান?",
-        "o": ["\\(\\dfrac{1}{3}\\)", "\\(\\dfrac{2}{3}\\)", "\\(-\\dfrac{1}{3}\\)", "\\(-\\dfrac{2}{3}\\)"],
-        "a": "A",
-        "e": "x = 2k আৰু y = 3k বুলি ধৰোঁ। প্ৰথম ভগ্নাংশটো = ২১/−৯ = −৭/৩; দ্বিতীয় ভগ্নাংশটো = ২৪/৯ = ৮/৩। দুয়োটাৰ যোগফল = ১/৩।"
-      },
-      {
-        "n": 83,
-        "q": "যদি পাঁচটা ক্ৰমাগত সংখ্যাৰ যোগফল ১৯০ হয়, তেন্তে সেই সংখ্যাকেইটাৰ ভিতৰত আটাইতকৈ সৰু সংখ্যাটো কিমান?",
-        "o": ["৪০", "১৯", "৩৮", "৩৬"],
-        "a": "D",
-        "e": "পাঁচটা ক্ৰমাগত পূৰ্ণসংখ্যাৰ গড় হৈছে মাজৰ সংখ্যাটো। মাজৰ সংখ্যা = ১৯০/৫ = ৩৮। সেয়েহে সংখ্যাকেইটা হৈছে ৩৬, ৩৭, ৩৮, ৩৯ আৰু ৪০।"
-      },
-      {
-        "n": 84,
-        "q": "২৪৫০ সংখ্যাটোক এটা পূৰ্ণবৰ্গ সংখ্যা কৰিবলৈ ইয়াক সৰ্বনিম্ন কিমান সংখ্যাৰে পূৰণ কৰিব লাগিব?",
-        "o": ["২", "৩", "৪", "৫"],
-        "a": "A",
-        "e": "২৪৫০ = ২ × ৫² × ৭²। প্ৰতিটো মৌলিক উৎপাদকৰ ঘাত যুগ্ম কৰিবলৈ ২-ৰে পূৰণ কৰিব লাগিব। ২৪৫০ × ২ = ৪,৯০০ = ৭০²।"
-      },
-      {
-        "n": 85,
-        "q": "যদি চেনিৰ দাম ২০% বৃদ্ধি পায়, তেন্তে বাজেট একে ৰাখিবলৈ এটা পৰিয়ালে চেনিৰ ব্যৱহাৰ কিমান শতাংশ হ্ৰাস কৰিব লাগিব?",
-        "o": ["\\(13\\frac{2}{3}\\%\\)", "\\(14\\frac{2}{3}\\%\\)", "\\(15\\frac{2}{3}\\%\\)", "\\(16\\frac{2}{3}\\%\\)"],
-        "a": "D",
-        "e": "দাম ২০% বৃদ্ধিৰ পিছত নতুন দাম পূৰ্বৰ ১.২ গুণ হয়। সেয়েহে ব্যৱহাৰৰ পৰিমাণ পূৰ্বৰ ১/১.২ = ৫/৬ অংশ হ'ব লাগিব। হ্ৰাসৰ পৰিমাণ = ১/৬ = ১৬⅔%।"
-      },
-      {
-        "n": 86,
-        "q": "p, q, r তিনিটা সংখ্যা এনেদৰে দিয়া আছে যে p আৰু q-ৰ লঘিষ্ঠ সাধাৰণ গুণিতক (LCM) q আৰু q আৰু r-ৰ LCM হৈছে r। তেন্তে p, q আৰু r-ৰ LCM কিমান হ'ব?",
-        "o": ["q", "r", "qr", "pqr"],
-        "a": "B",
-        "e": "LCM(p,q) = q হোৱাৰ অৰ্থ হৈছে p-ৰে q বিভাজ্য। LCM(q,r) = r হোৱাৰ অৰ্থ হৈছে q-ৰে r বিভাজ্য। সেয়েহে r তিনিওটা সংখ্যাৰ এটা সাধাৰণ গুণিতক আৰু ইহঁতৰ LCM।"
-      },
-      {
-        "n": 87,
-        "q": "১০০ মিটাৰ দীঘল এখন ৰে'লগাড়ীয়ে ২০ মিটাৰ/ছেকেণ্ড একে গতিৰে গৈ ১ কিলোমিটাৰ দীঘল এখন দলং পাৰ হয়। দলংখন সম্পূৰ্ণৰূপে পাৰ হ'বলৈ ৰে'লগাড়ীখনৰ কিমান সময় লাগিব?",
-        "o": ["৪৫ ছেকেণ্ড", "৫০ ছেকেণ্ড", "৫৫ ছেকেণ্ড", "৬০ ছেকেণ্ড"],
-        "a": "C",
-        "e": "দলংখন সম্পূৰ্ণৰূপে পাৰ হ'বলৈ ৰে'লগাড়ীখনে নিজৰ দৈৰ্ঘ্য আৰু দলঙৰ দৈৰ্ঘ্যৰ যোগফল অতিক্ৰম কৰিব লাগিব: ১০০ + ১,০০০ = ১,১০০ মিটাৰ। সময় = ১,১০০/২০ = ৫৫ ছেকেণ্ড।"
-      },
-      {
-        "n": 88,
-        "q": "<span class=\"math-line\">\\(0.0\\overline{37}\\)</span> সংখ্যাটোৰ ভগ্নাংশ ৰূপ কি?",
-        "o": ["\\(\\dfrac{37}{990}\\)", "\\(\\dfrac{37}{999}\\)", "\\(\\dfrac{37}{100}\\)", "\\(\\dfrac{37}{1000}\\)"],
-        "a": "A",
-        "e": "দশমিক সংখ্যাটো হৈছে ০.০৩৭৩৭৩৭…। ইয়াত এটা অপুনৰাবৃত্ত অংক আৰু ৩৭-ৰ পুনৰাবৃত্তি আছে। ইয়াৰ ভগ্নাংশ ৰূপ হৈছে ৩৭/(১০ × ৯৯) = ৩৭/৯৯০।"
-      },
-      {
-        "n": 89,
-        "q": "−৭৬ ক ৩-ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?",
-        "o": ["−১", "১", "২", "−২"],
-        "a": "C",
-        "e": "ঋণাত্মক সংখ্যাৰ বাবে অঋণাত্মক ভাগশেষৰ নিয়ম ব্যৱহাৰ কৰিলে, −৭৬ = (−২৬ × ৩) + ২। সেয়েহে ভাগশেষ ২।"
-      },
-      {
-        "n": 90,
-        "q": "এটা চতুৰ্ভুজৰ কোণসমূহৰ অনুপাত ১ : ৩ : ৪ : ৭। আটাইতকৈ ডাঙৰ আৰু আটাইতকৈ সৰু কোণটোৰ পাৰ্থক্য কিমান?",
-        "o": ["১২০°", "১৪০°", "১৪৪°", "১৪৫°"],
-        "a": "C",
-        "e": "অনুপাতৰ মুঠ অংশ = ১ + ৩ + ৪ + ৭ = ১৫। প্ৰতিটো অংশ = ৩৬০°/১৫ = ২৪°। পাৰ্থক্য = (৭ − ১) × ২৪° = ১৪৪°।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৯১–৯৪ · ব্যাকৰণ",
-    "subtitle": "বাক্য সম্পূৰ্ণ কৰিবলৈ শুদ্ধ বিকল্পটো বাছনি কৰা",
-    "questions": [
-      {
-        "n": 91,
-        "q": "ভাড়াতীয়াসকলক পুনঃব্যৱহাৰযোগ্য আৱৰ্জনাসমূহ _____ পেলাবলৈ কোৱা হৈছিল।",
-        "o": ["সেউজীয়া ডাঙৰ প্লাষ্টিকৰ বেগটোত", "ডাঙৰ প্লাষ্টিকৰ সেউজীয়া বেগটোত", "ডাঙৰ সেউজীয়া প্লাষ্টিকৰ বেগটোত", "সেউজীয়া প্লাষ্টিকৰ ডাঙৰ বেগটোত"],
-        "a": "C",
-        "e": "ইংৰাজী ভাষাত বিশেষণৰ সাধাৰণ ক্ৰম হৈছে আকাৰ, ৰং আৰু সামগ্ৰী। সেয়েহে “ডাঙৰ সেউজীয়া প্লাষ্টিকৰ বেগ” হৈছে শুদ্ধ ক্ৰম।"
-      },
-      {
-        "n": 92,
-        "q": "এই প্ৰক্ৰিয়াটোত এখন ছবিত থকা ৰঙৰ সংখ্যাৰ সমান সংখ্যক ৰঙেৰে সামগ্ৰীসমূহত ছাপ দিবলৈ এটা উদ্ভাৱনীমূলক ডিজিটেল প্ৰযুক্তি ______ ব্যৱহাৰ কৰা হয়।",
-        "o": ["যিয়ে ইয়াক ছাপ দিয়ে", "যিয়ে ছাপ দিয়ে", "যে ই ছাপ দিয়ে", "যিয়ে ছাপ দিয়ে ওপৰত"],
-        "a": "B",
-        "e": "“That imprints” এটা নিৰ্দিষ্ট সম্পৰ্কবাচক উপবাক্য আৰম্ভ কৰিবলৈ শুদ্ধ। “The products” হৈছে ইয়াৰ কৰ্ম। আন বিকল্পসমূহত অতিৰিক্ত সৰ্বনাম অথবা অশুদ্ধ অনুসৰ্গ আছে।"
-      },
-      {
-        "n": 93,
-        "q": "মই ইয়াক _____ৰ পৰা উদ্ধৃত কৰিছিলোঁ।",
-        "o": ["মনৰ পৰা", "হৃদয়ৰ পৰা", "আত্মাৰ পৰা", "কল্পনাৰ পৰা"],
-        "a": "B",
-        "e": "বিকল্পসমূহৰ ভিতৰত “হৃদয়ৰ পৰা” হৈছে উদ্দেশ্য কৰা অভিব্যক্তি। ইয়াৰ অৰ্থ হৈছে আন্তৰিকতাৰে বা নিজৰ অনুভূতিৰ পৰা কোৱা। ইংৰাজী মূল বাক্যটোত “the” নথকাৰ বাবে বাক্যটো কিছু অস্বাভাৱিক।"
-      },
-      {
-        "n": 94,
-        "q": "দীৰ্ঘদিনীয়া ধৰ্মঘট আৰু তলা বন্ধৰ ফলত কোম্পানীটো ______।",
-        "o": ["লাভৰ অৱস্থাত পৰিছিল", "সেউজীয়া অৱস্থাত পৰিছিল", "হালধীয়া অৱস্থাত পৰিছিল", "লোকচানৰ অৱস্থাত পৰিছিল"],
-        "a": "D",
-        "e": "“Go into the red” এটা ইংৰাজী জতুৱা ঠাঁচ। ইয়াৰ অৰ্থ হৈছে লোকচানৰ সন্মুখীন হোৱা অথবা আৰ্থিকভাৱে ঋণাত্মক অৱস্থালৈ যোৱা।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৯৫–৯৬ · সমাৰ্থক শব্দ",
-    "subtitle": "তলৰ কোনটো শব্দযুগল পৰস্পৰৰ সমাৰ্থক, শুদ্ধ বিকল্পটো বাছনি কৰা",
-    "questions": [
-      {
-        "n": 95,
-        "q": "",
-        "o": ["ৰিজেণ্ট – প্ৰতিনিধি", "একঘেয়ামি – বৈচিত্ৰ্য", "পূৰ্বপুৰুষ – উত্তৰপুৰুষ", "নীতিবাক্য – উদাহৰণ"],
-        "a": "A",
-        "e": "ৰিজেণ্ট হৈছে এনে এজন ব্যক্তি যিয়ে কোনো ৰজাই শাসন কৰিব নোৱাৰিলে তেওঁৰ হৈ শাসন কৰে। দিয়া বিকল্পসমূহৰ ভিতৰত “প্ৰতিনিধি” হৈছে আটাইতকৈ ওচৰৰ অৰ্থ, যদিও সকলো পৰিস্থিতিতে এই শব্দ দুটা সম্পূৰ্ণ সমাৰ্থক নহয়।"
-      },
-      {
-        "n": 96,
-        "q": "",
-        "o": ["দ্বিধাগ্ৰস্ত হোৱা – দোমোজাত পৰা", "দোলন কৰা – স্থিৰ হৈ থকা", "ঢৌ খেলোৱা – প্ৰবাহিত হোৱা", "সৰ্পিলভাৱে ঘূৰা – টোপাল টোপালকৈ পৰা"],
-        "a": "A",
-        "e": "Vacillate আৰু Waver দুয়োটা শব্দৰ অৰ্থ হৈছে দ্বিধাগ্ৰস্ত হোৱা অথবা নিজৰ মত সলনি কৰি থকা।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  },
-  {
-    "title": "প্ৰশ্ন ৯৭–১০০ · শব্দভাণ্ডাৰ আৰু ইংৰাজী ভাষাৰ ব্যৱহাৰ",
-    "subtitle": "বিপৰীত অৰ্থৰ শব্দ · বাক্য সংশোধন · জতুৱা ঠাঁচ · যোগাযোগ",
-    "questions": [
-      {
-        "n": 97,
-        "q": "তলৰ কোনটো শব্দযুগল পৰস্পৰৰ বিপৰীত অৰ্থ প্ৰকাশ কৰে?",
-        "o": ["এলেহুৱা – কৰ্মবিমুখ", "গ্লাইড – ড্ৰিফ্ট", "সম্পূৰ্ণ – পূৰ্ণ", "বাধ্যতামূলক – স্বেচ্ছামূলক"],
-        "a": "D",
-        "e": "Obligatory শব্দৰ অৰ্থ হৈছে বাধ্যতামূলক বা কৰিবলগীয়া। Voluntary শব্দৰ অৰ্থ হৈছে স্বেচ্ছাই কৰা। এই দুটা শব্দ পৰস্পৰৰ বিপৰীত অৰ্থ প্ৰকাশ কৰে।"
-      },
-      {
-        "n": 98,
-        "q": "বাক্যটো শুদ্ধ কৰিবলৈ তলত দিয়া আণ্ডাৰলাইন কৰা শব্দসমূহৰ ঠাইত কোনটো বিকল্প ব্যৱহাৰ কৰা উচিত?<br><span class=\"quoted-sentence\">“তাই কামটো ইমান খৰখেদাকৈ কৰিলে যে ই দেখাত অসমান আৰু অপৰিপাটি হৈ পৰিল।”</span>",
-        "o": ["done it too quickly", "did it too quick", "did it too quickly", "did it to quickly"],
-        "a": "C",
-        "e": "“Did” হৈছে অতীত কালৰ শুদ্ধ ক্ৰিয়া। “Too” শব্দটোৱে অত্যধিক বুজায় আৰু “quickly” হৈছে “did it” ক্ৰিয়াটোক বিশেষিত কৰা ক্ৰিয়া বিশেষণ।"
-      },
-      {
-        "n": 99,
-        "q": "“To give up the ghost” জতুৱা ঠাঁচটোৰ অৰ্থ সৰ্বোত্তমভাৱে প্ৰকাশ কৰা শুদ্ধ বিকল্পটো বাছনি কৰা।",
-        "o": ["ভূত খেদোৱা", "মৃত্যু হোৱা", "চয়তানে আৱৰি ধৰা", "চয়তানক পূজা কৰা"],
-        "a": "B",
-        "e": "“Give up the ghost” জতুৱা ঠাঁচটোৰ অৰ্থ হৈছে মৃত্যু হোৱা। কোনো যন্ত্ৰ বা বস্তুৰ ক্ষেত্ৰতো ইয়াৰ অৰ্থ কাম কৰা বন্ধ কৰা বুজায়।"
-      },
-      {
-        "n": 100,
-        "q": "আবেদন পত্ৰ আৰু জীৱন-বৃত্তান্তই সম্পাদন কৰে:",
-        "o": ["একে কাম", "দুটা বিপৰীত কাম", "পৰস্পৰক আংশিকভাৱে আৱৰি থকা কাম", "দুটা পৃথক কাম"],
-        "a": "D",
-        "e": "আবেদন পত্ৰই আবেদনকাৰীক পৰিচয় কৰাই দিয়ে আৰু আবেদন কৰাৰ উদ্দেশ্য ব্যাখ্যা কৰে। আনহাতে, জীৱন-বৃত্তান্তত যোগ্যতা, দক্ষতা আৰু অভিজ্ঞতাৰ তালিকা থাকে। দুয়োটাই পৃথক কিন্তু পৰস্পৰ পৰিপূৰক কাম সম্পাদন কৰে।"
-      }
-    ],
-    "preface": null,
-    "intro": null
-  }
-]
-</script>
-  <script>
-const GROUPS = JSON.parse(document.getElementById('paperData').textContent);
-const QR_SRC = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcgAAAHICAIAAABFw+29AAALzklEQVR4nO3dQY4jSZJFwY5G3f/KORcYX1jhWatapMiyUHBnkowHX3wYf/78+fMfADr/nX4BAL+NsALEhBUgJqwAMWEFiAkrQExYAWLCChATVoCYsALEhBUgJqwAMWEFiAkrQExYAWLCChATVoCYsALEhBUgJqwAMWEFiAkrQExYAWLCChATVoCYsALEhBUgJqwAMWEFiAkrQExYAWL/3L7Bz8/P7Vsk/vz58//+96nXv+31nLr9+r+uv83Xv/f09Z9eZ9t9t7n9/fHEChATVoCYsALEhBUgJqwAMWEFiAkrQOz6jvXL1A7xlZ3d7d3itn3i7X3l7et82bb33LbLvm3q3+uJFSAmrAAxYQWICStATFgBYsIKEBNWgNjYjvXLK+d1VnvJU6/sW6d2r6+8z19u72e/vL6r3XY+rydWgJiwAsSEFSAmrAAxYQWICStATFgBYut2rNvc3gNW17+9B7x9/umUqf3jK+febtuHvsITK0BMWAFiwgoQE1aAmLACxIQVICasADE71n+pOq+zuv5tt++7bb95+/q3vz+n7FVbnlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWIrduxbtvTbfvd86n947Zzaav7Vm6fV1udk/u37aOneGIFiAkrQExYAWLCChATVoCYsALEhBUgNrZj3fb78qemdoW3d6m3z43ddi7ttt3otr+L2/vc38oTK0BMWAFiwgoQE1aAmLACxIQVICasALHrO9bfet7iK3vG2+//K9fftv89vf6pqdfzW//eT3liBYgJK0BMWAFiwgoQE1aAmLACxIQVIDZ2HuuXqb1htde7fe7k1Dmkp9c5NfW+fd33lV3q7XNvb5v6vt3e23piBYgJK0BMWAFiwgoQE1aAmLACxIQVIPZze891+9zS2/f9MnXu5NTrfGU/ePv9qb6fv9XU3/s2nlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWIje1YT23bY3555XzJqb1ndf3T+1Y7yqn//8srn8tt2/5dnlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWI/TN146nfQ992/mb1eqrXOfXvqlTfq9Prn7q9p65s2/l+uf25n/LEChATVoCYsALEhBUgJqwAMWEFiAkrQGxsxzr1e+Kn9729e31lz3iq+nyn9rnb9pun++UvUzvfv+3vwhMrQExYAWLCChATVoCYsALEhBUgJqwAsWfOY506V3Tq98pv/178qdu71C/bzv28fV7wNrd3plOf422eWAFiwgoQE1aAmLACxIQVICasADFhBYj9bNt//da95Ol9v9w+N3PbfbeZ+n6emjp39cu2+97+HnpiBYgJK0BMWAFiwgoQE1aAmLACxIQVIHZ9x3p7R7bt9+u3/X76tt+Rr64ztWs+NXXfU9t2pqfX33ZOqydWgJiwAsSEFSAmrAAxYQWICStATFgBYmM71lOvnHf5xfmw/87U/vfLb92Zbtubb9unn/LEChATVoCYsALEhBUgJqwAMWEFiAkrQOz6jvXzxkO7tlO396en13nF67vLyuufu3Ns/x1PrAAxYQWICStATFgBYsIKEBNWgJiwAsT+mX4B/2un+8fTHeXt81Ir2867rN7P27btK7ftrG+/P6/sxD2xAsSEFSAmrAAxYQWICStATFgBYsIKELu+Y72905zar93et365fc7p6X1vv/5t53tO7ZGrffS2nfXtnfLU3tkTK0BMWAFiwgoQE1aAmLACxIQVICasALGx81hfP0/z9v5u6nzMyiv75dO9Z3X90+t8qd7nqe/J7X/v1Hm+nlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWI/UztSSvbdoKv/G777d3iKzvlL9vOmZ06x/bLttezjSdWgJiwAsSEFSAmrAAxYQWICStATFgBYmPnsU6dkzi1czy9zrbff/8ydX5o5W87/3Tqe/W37Xw9sQLEhBUgJqwAMWEFiAkrQExYAWLCChAb27He3s1VO7Xqd+enbHs/b19/aqe57bzRV87bfeV1nvLEChATVoCYsALEhBUgJqwAMWEFiAkrQOz6jnXbOYzVObCv7CJvn/c6dX7utnNgq+/57e/P1Puw7dxb57ECPEZYAWLCChATVoCYsALEhBUgJqwAses71m17w23nim77PfRttu15T03tuKf2m69/XhVPrAAxYQWICStATFgBYsIKEBNWgJiwAsR+tu2/vtzet57atletzletTN238srr37YTr2z7+zrliRUgJqwAMWEFiAkrQExYAWLCChATVoDY9R3r7d9b/62vf9u5tK+/nqm9dvW5b3v9X37rubenPLECxIQVICasADFhBYgJK0BMWAFiwgoQ++f2DaZ2mtX1p85FfWW3+OX25356/alzSKv34ZXPZdvf9dTfkSdWgJiwAsSEFSAmrAAxYQWICStATFgBYtd3rNv2d7d3qdV1bp/f+nWdbfvT29ef+j5sOw/3y7a/u+r6t3liBYgJK0BMWAFiwgoQE1aAmLACxIQVIPazbf/15fYO8dTtfd/UbvG2qZ1pZdvu+Msr38NX3s9TnlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWIXT+P9dTt3ze/vaOc8vo5p19Or3/7vtt2nVNu/13cPt/2Nk+sADFhBYgJK0BMWAFiwgoQE1aAmLACxMbOY922B5w6F/LLtnNIv2zbz55e59Ttc2O3fe6/9ZxW57ECPEZYAWLCChATVoCYsALEhBUgJqwAses71qnfT5/6HfbT69/eaW7be96+76ltu9TT65+a+p68sgeveGIFiAkrQExYAWLCChATVoCYsALEhBUgNrZjfX2vOrVb3LYfnHo9r+xDq/u+ci7qK/d1HivAY4QVICasADFhBYgJK0BMWAFiwgoQW7dj3bYrfGXHt21H+co5v7c/xy+vf75T1/my7fxfT6wAMWEFiAkrQExYAWLCChATVoCYsALEru9YP2/8yG70y2/db247F3Xq+/nllf3stvt+eeV81VOeWAFiwgoQE1aAmLACxIQVICasADFhBYiNncda2fb78l+mzp+9fb7n7Z3sl1f217f9be/bK/9eT6wAMWEFiAkrQExYAWLCChATVoCYsALEnjmPtbr+bb/1HMxtO9zT63zZts+tbHs9X175eznliRUgJqwAMWEFiAkrQExYAWLCChATVoDYuh3rqand6+t728rU78i/7vZud9u5pVPnsX6xYwV4jLACxIQVICasADFhBYgJK0BMWAFi13es23Zn23aCr+z7Xt+f/m3ntP5tn+O23a4nVoCYsALEhBUgJqwAMWEFiAkrQExYAWJj57G+Ymr3eur2TvbL7b3nK69n6jpT++Wpz+v2dSqeWAFiwgoQE1aAmLACxIQVICasADFhBYj9c/sGr5z/+LV3mzr/cdt+cOpzvP0+vLJXPTW139z2/kztWz2xAsSEFSAmrAAxYQWICStATFgBYsIKELu+Y/2ybWd3amrvOfX76dvOmT1VvW/VjrKybXc8tcPddq60J1aAmLACxIQVICasADFhBYgJK0BMWAFiYzvWL7d3pqeq8xy3vZ7b9z39HF/fe06dnztl2/m8p5zHCvAYYQWICStATFgBYsIKEBNWgJiwAsTW7VhfV+0lT88Dra5vt9uaej9f3ztXr39qb+uJFSAmrAAxYQWICStATFgBYsIKEBNWgJgd67Dbv8M+tROc2pluO1/19vt5+9zb2/etvrfbeGIFiAkrQExYAWLCChATVoCYsALEhBUg9rPtfMbbps55vH3+6Zfbu79q53h6/cor7//U9/PUts99qj+eWAFiwgoQE1aAmLACxIQVICasADFhBYiN7Vi3eX3Ht20/OGXbbnfb9+rUtu/DK99zT6wAMWEFiAkrQExYAWLCChATVoCYsALEru9YAf42nlgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWI/R8vr37Kf85DhgAAAABJRU5ErkJggg==';
-const QR_URL = 'https://yadavwebtechnologies-softwares.github.io/preparekora/index.html';
+<div class="toolbar"><button id="allBtn">সকলো PNG ডাউনলোড কৰক</button></div>
+<div id="pages"></div>
 
-function el(tag, cls, html){const n=document.createElement(tag);if(cls)n.className=cls;if(html!==undefined)n.innerHTML=html;return n;}
-function pageShell(kind='content'){
-  const p=el('section',`page ${kind}-page`);
-  p.innerHTML=`<div class="page-frame"></div><div class="running-head"><div class="running-brand"><span class="running-dot"></span> PREPAREKORA.IN</div><div class="running-meta">SLRC 2022 · PAPER 4 · ENGLISH</div></div><div class="page-body"></div><div class="running-foot"><span>SLRC 2022 PAPER 4 · ENGLISH VERSION</span><span class="page-label"></span></div>`;
-  return p;
-}
-function coverPage(){
-  const p=el('section','page cover-page');
-  p.innerHTML=`<div class="page-frame"></div>
-  <div class="page-body" style="top:14mm;bottom:35mm;gap:0">
-    <div class="cover-topline"><span>PREPAREKORA.IN · পৰীক্ষাৰ অনুশীলনী শৃংখলা</span><span class="cover-edition">প্ৰশ্নকাকত ০৪ / অসমীয়া সংস্কৰণ</span></div>
-    <div class="cover-kicker">পূৰ্ববৰ্ষৰ সমাধানসহ প্ৰশ্নকাকত</div>
-    <h1 class="cover-title">SLRC ২০২২ <span>প্ৰশ্নকাকত ৪</span></h1>
-    <div class="cover-subtitle">অসমীয়া সংস্কৰণ · শুদ্ধ উত্তৰ আৰু ব্যাখ্যাসহ</div>
-    <p class="cover-description">মূল ১০০টা বহুবিকল্পী প্ৰশ্ন, শুদ্ধ উত্তৰ আৰু স্পষ্ট ব্যাখ্যাসহ এখন সম্পূৰ্ণ সমাধানযুক্ত প্ৰশ্নকাকত। পৰীক্ষাৰ প্ৰস্তুতি, ধাৰণাসমূহৰ অনুশীলন আৰু A4 কাগজত সহজে প্ৰিণ্ট কৰাৰ বাবে প্ৰস্তুত কৰা হৈছে।</p>
-    <div class="cover-stats"><div class="stat-card"><strong>১০০</strong><span>টা প্ৰশ্ন</span></div><div class="stat-card"><strong>১০০</strong><span>টা উত্তৰৰ ব্যাখ্যা</span></div><div class="stat-card"><strong>A4</strong><span>প্ৰিণ্টৰ আকাৰ</span></div></div>
-    <div class="cover-art-wrap" id="coverArtWrap">
-      <img class="cover-art" id="coverArt" alt="ঐচ্ছিক কভাৰ চিত্ৰ">
-      <div class="cover-art-placeholder" id="coverArtPlaceholder"><div class="cover-art-copy"><strong>প্ৰস্তুতি লওক। অনুশীলন কৰক। আগবাঢ়ি যাওক।</strong><span>প্ৰিণ্ট কৰাৰ আগতে ইয়াত ইচ্ছা অনুসৰি কভাৰৰ ছবি সংযোজন কৰিব পাৰিব। ছবি অবিহনেও এই প্ৰশ্নকাকতখন সম্পূৰ্ণৰূপে ব্যৱহাৰ কৰিব পাৰিব।</span></div><div class="cover-art-symbol"><svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 27c18-7 31-4 42 5v66c-11-9-24-12-42-5V27Z" fill="#fff" stroke="#3159b7" stroke-width="4" stroke-linejoin="round"/><path d="M102 27c-18-7-31-4-42 5v66c11-9 24-12 42-5V27Z" fill="#fff" stroke="#1b9993" stroke-width="4" stroke-linejoin="round"/><path d="M60 32v66" stroke="#94a9c5" stroke-width="3"/><path d="M28 43c9-2 17 0 24 4M28 55c9-2 17 0 24 4M92 43c-9-2-17 0-24 4M92 55c-9-2-17 0-24 4" stroke="#9aacc5" stroke-width="3" stroke-linecap="round"/></svg></div></div>
-      <label class="file-control cover-upload">＋ কভাৰৰ ছবি সংযোজন কৰক<input id="coverUpload" type="file" accept="image/*"></label>
-    </div>
-  </div>
-  <div class="cover-bottom"><div class="copyright">© PrepareKora.in। কেৱল ব্যক্তিগত শৈক্ষিক ব্যৱহাৰৰ বাবে। উত্তৰ আৰু ব্যাখ্যাসমূহ অধ্যয়নৰ সহায়ক সামগ্ৰীহে। সন্দেহজনক বা সংশোধিত তথ্যসমূহ কৰ্তৃত্বশীল উৎসৰ সৈতে মিলাই লওক। অনুমতি অবিহনে বাণিজ্যিকভাৱে পুনৰ প্ৰকাশ কৰা নিষিদ্ধ।</div><div class="site">PrepareKora.in</div></div>`;
-  return p;
-}
-function sectionStart(group){
-  const wrap=el('div','section-start');
-  wrap.innerHTML=`<div class="section-title-row"><h2 class="section-title">${group.title}</h2><div class="section-subtitle">${group.subtitle||''}</div></div>`;
-  if(group.intro) wrap.insertAdjacentHTML('beforeend',`<div class="section-intro">${group.intro}</div>`);
-  if(group.preface){
-    const passage=el('div','reading-passage');
-    passage.innerHTML=group.preface.split(/\n\n/).map(s=>`<p>${s}</p>`).join('');
-    wrap.appendChild(passage);
-  }
-  return wrap;
-}
-function optionList(options,answer){
-  if(options.length===1 && options[0].startsWith('See the')) return `<div class="section-intro">${options[0]}</div>`;
-  return `<div class="options">${options.map((o,i)=>{const letter=String.fromCharCode(65+i);const correct=letter===answer;return `<div class="option ${correct?'correct-option':''}"><span class="option-label">(${letter})</span><span>${o}</span>${correct?'<span class="correct-tick">✓</span>':''}</div>`;}).join('')}</div>`;
-}
-function ladderDiagram(){return `<div class="diagram-box diagram-small diagram-ladder"><svg viewBox="0 0 330 155" role="img" aria-label="Right angled triangle showing a 20 metre ladder at 30 degrees"><path d="M42 127H287V18" fill="none" stroke="#171717" stroke-width="3"/><path d="M42 127L287 18" fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/><path d="M272 127V120H279" fill="none" stroke="#171717" stroke-width="2"/><path d="M86 127A44 44 0 0 0 80.1 105" fill="none" stroke="#171717" stroke-width="2"/><text x="91" y="116" font-size="16" fill="#111">30°</text><text x="156" y="61" font-size="17" font-weight="700" fill="#111" transform="rotate(-24 156 61)">20 m</text><text x="295" y="77" font-size="18" font-weight="700" fill="#111">h</text><text x="149" y="148" font-size="12" fill="#555">Ground</text><text x="294" y="18" font-size="12" fill="#555">Wall</text></svg></div>`;}
-function pieDiagram(){
- const vals=[['HR',500],['Training',150],['Electricity',250],['Travel',400],['Outsourcing',50],['Infrastructure',200],['Tax',450]];
- const total=2000,cx=182,cy=112,r=78;let a=-90;let paths='';
- for(const [name,v] of vals){const sweep=v/total*360;const a1=a*Math.PI/180,a2=(a+sweep)*Math.PI/180;const x1=cx+r*Math.cos(a1),y1=cy+r*Math.sin(a1),x2=cx+r*Math.cos(a2),y2=cy+r*Math.sin(a2);const large=sweep>180?1:0;paths+=`<path d="M ${cx} ${cy} L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z" fill="#fff" stroke="#111" stroke-width="1.6"/>`;a+=sweep;}
- const labels=`<g font-size="10.5" fill="#111" font-weight="700"><text x="265" y="57">HR 500</text><text x="271" y="94">Training 150</text><text x="260" y="155">Electricity 250</text><text x="146" y="205">Travel 400</text><text x="4" y="183">Outsourcing 50</text><text x="3" y="126">Infrastructure 200</text><text x="46" y="43">Tax 450</text></g>`;
- return `<div class="diagram-box diagram-medium diagram-pie"><svg viewBox="0 0 365 220" role="img" aria-label="Company expenditure pie chart with seven labelled sectors">${paths}${labels}<text x="182" y="216" text-anchor="middle" font-size="10" fill="#555">Expenditure (in Lakhs)</text></svg></div>`;
-}
-function markerDefs(id){return `<defs><marker id="${id}-solidR" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#111"/></marker><marker id="${id}-solidL" markerWidth="7" markerHeight="7" refX="1" refY="3.5" orient="auto"><path d="M7 0L0 3.5L7 7Z" fill="#111"/></marker><marker id="${id}-openR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#111" stroke-width="1.1"/></marker><marker id="${id}-openL" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M7 1L1 4L7 7" fill="none" stroke="#111" stroke-width="1.1"/></marker></defs>`;}
-function symbolOption(letter,types){const id='arr'+letter;return `<div class="series-option"><strong>(${letter})</strong><svg viewBox="0 0 240 90" role="img" aria-label="Option ${letter} arrow symbols">${markerDefs(id)}${types.map((t,i)=>{const y=17+i*28;let marker='';if(t==='R')marker=`marker-end="url(#${id}-solidR)"`;if(t==='L')marker=`marker-start="url(#${id}-solidL)"`;if(t==='OR')marker=`marker-end="url(#${id}-openR)"`;if(t==='OL')marker=`marker-start="url(#${id}-openL)"`;if(t==='chev')return `<path d="M31 ${y-6}L42 ${y}L31 ${y+6}M42 ${y}H211" fill="none" stroke="#111" stroke-width="1.6"/>`;if(t==='curve')return `<path d="M42 ${y+8}Q25 ${y} 42 ${y-8}H211" fill="none" stroke="#111" stroke-width="1.6"/>`;if(t==='triR')return `<path d="M204 ${y-7}L216 ${y}L204 ${y+7}" fill="none" stroke="#111" stroke-width="1.6"/><path d="M31 ${y}H204" stroke="#111" stroke-width="1.6"/>`;if(t==='triL')return `<path d="M42 ${y-7}L30 ${y}L42 ${y+7}Z" fill="none" stroke="#111" stroke-width="1.6"/><path d="M42 ${y}H211" stroke="#111" stroke-width="1.6"/>`;return `<path d="M31 ${y}H211" stroke="#111" stroke-width="1.6" ${marker}/>`;}).join('')}</svg></div>`;}
-function sequenceSymbol(type,y,id){
- const base=`stroke="#111" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"`;
- if(type==='R')return `<path d="M18 ${y}H124" ${base} marker-end="url(#${id}-r)"/>`;
- if(type==='triL')return `<path d="M39 ${y-7}L25 ${y}L39 ${y+7}M39 ${y}H124" ${base}/>`;
- if(type==='curve')return `<path d="M39 ${y+8}Q20 ${y} 39 ${y-8}H124" ${base}/>`;
- if(type==='chev')return `<path d="M25 ${y-7}L39 ${y}L25 ${y+7}M39 ${y}H124" ${base}/>`;
- if(type==='triR')return `<path d="M108 ${y-7}L124 ${y}L108 ${y+7}M18 ${y}H108" ${base}/>`;
- return `<path d="M18 ${y}H124" ${base}/>`;
-}
-function sequencePanel(types,index){const id='seq'+index;return `<div class="sequence-cell"><svg viewBox="0 0 142 86" role="img" aria-label="Figure ${index+1}"><defs><marker id="${id}-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#111"/></marker></defs>${types.map((t,i)=>sequenceSymbol(t,15+i*28,id)).join('')}</svg></div>`;}
-function seriesDiagram(){const panels=[['R','triL','R'],['curve','chev','triR'],['triL','curve','R'],['chev','triR','curve'],null];return `<div class="diagram-box diagram-medium"><div class="diagram-series"><div class="series-sequence">${panels.map((p,i)=>p?sequencePanel(p,i):'<div class="sequence-cell sequence-question">?</div>').join('')}</div><div class="diagram-note">Top-row figure series reconstructed as vector artwork from the supplied sequence description.</div><div class="series-options">${symbolOption('A',['R','triL','R'])}${symbolOption('B',['chev','curve','OL'])}${symbolOption('C',['OL','R','L'])}${symbolOption('D',['R','L','triR'])}</div></div></div>`;}
-function numberGrid(){let nums={3:'14',6:'22',13:'34',15:'41',22:'53',24:'?'};let cells='';for(let i=0;i<25;i++)cells+=`<rect x="${i%5*34}" y="${Math.floor(i/5)*34}" width="34" height="34" fill="#fff" stroke="#111" stroke-width="1"/>${nums[i]?`<text x="${i%5*34+17}" y="${Math.floor(i/5)*34+22}" text-anchor="middle" font-size="14" fill="#111" font-weight="700">${nums[i]}</text>`:''}`;return `<div class="diagram-box diagram-small diagram-grid"><svg viewBox="0 0 170 170" role="img" aria-label="5 by 5 number grid">${cells}</svg></div>`;}
-function vennOption(letter,type){let s='';if(type==='nested')s=`<circle cx="70" cy="50" r="39"/><circle cx="70" cy="50" r="27"/><circle cx="70" cy="50" r="14"/>`;if(type==='overlapinside')s=`<circle cx="70" cy="50" r="43"/><circle cx="53" cy="50" r="22"/><circle cx="87" cy="50" r="22"/>`;if(type==='chain')s=`<circle cx="35" cy="50" r="25"/><circle cx="70" cy="50" r="25"/><circle cx="105" cy="50" r="25"/>`;if(type==='separateinside')s=`<circle cx="70" cy="50" r="43"/><circle cx="48" cy="50" r="14"/><circle cx="91" cy="50" r="14"/>`;return `<div class="series-option"><strong>(${letter})</strong><svg viewBox="0 0 140 100" role="img" aria-label="Venn option ${letter}">${s.replace(/<circle/g,'<circle fill="none" stroke="#111" stroke-width="1.7"')}</svg></div>`;}
-function vennDiagram(){return `<div class="diagram-box diagram-medium diagram-venn"><div class="series-options">${vennOption('A','nested')}${vennOption('B','overlapinside')}${vennOption('C','chain')}${vennOption('D','separateinside')}</div></div>`;}
-function diagramFor(kind){if(kind==='ladder')return ladderDiagram();if(kind==='pie')return pieDiagram();if(kind==='series')return seriesDiagram();if(kind==='numbergrid')return numberGrid();if(kind==='venn')return vennDiagram();return '';}
-function questionCard(q){
- const card=el('article','question-card');card.dataset.question=q.n;
- const answerIndex=q.a.charCodeAt(0)-65;const answerText=q.o[answerIndex]||'';
- card.innerHTML=`<div class="q-top"><div class="q-number">${q.n}</div><div class="q-text">${q.q||''}</div></div>${q.diagram?diagramFor(q.diagram):''}${optionList(q.o,q.a)}<div class="solution-box"><div class="solution-heading"><span class="answer-tag">CORRECT ANSWER</span><strong>(${q.a}) ${answerText}</strong></div><div class="solution-explanation"><b>Explanation:</b> ${q.e}</div></div>`;
- return card;
-}
-function createPromoPage(promoNumber){
- const p=el('section','page promo-page');
-p.innerHTML=`<div class="page-frame"></div><div class="promo-left-strip"></div><div class="promo-glow"></div><div class="promo-content"><div class="promo-eyebrow">PREPAREKORA.IN · আপোনাৰ পৰীক্ষা প্ৰস্তুতিৰ সহযোগী</div><h2 class="promo-title">PREPAREKORA<br><span>মক টেষ্ট</span></h2><p class="promo-copy">স্মাৰ্টভাৱে প্ৰস্তুতি চলাওক। নিয়মীয়াকৈ অনুশীলন কৰক। চৰকাৰী চাকৰি লাভৰ লক্ষ্যৰ দিশে আৰু এখোজ আগবাঢ়ি যাওক, আমাৰ লক্ষ্যভিত্তিক অনলাইন মক টেষ্টৰ সৈতে।</p><div class="promo-exam-line">ADRE 3.0 <i></i> অসম আৰক্ষী <i></i> বন প্ৰহৰী <i></i> সকলো জিলা আৰু ৰাজ্যিক পৰীক্ষা</div><div class="promo-features"><div class="promo-feature"><strong>বিনামূলীয়া মক টেষ্ট</strong><span>ADRE 3.0, অসম আৰক্ষী, বন প্ৰহৰী আদি পৰীক্ষাৰ বিনামূলীয়া মক টেষ্টৰ জৰিয়তে অনুশীলন আৰম্ভ কৰক।</span></div><div class="promo-feature"><strong>প্ৰিমিয়াম পৰিকল্পনা উপলব্ধ</strong><span>অতিৰিক্ত অনুশীলন, পৰিকল্পিত প্ৰস্তুতি আৰু পুনৰাবৃত্তিৰ বাবে প্ৰিমিয়াম পৰিকল্পনাসমূহৰ বিষয়ে জানক।</span></div><div class="promo-feature"><strong>পৰীক্ষাকেন্দ্ৰিক অনুশীলন</strong><span>নিজৰ শুদ্ধতা বৃদ্ধি কৰক, উত্তৰ দিয়াৰ গতি উন্নত কৰক আৰু প্ৰতিযোগিতামূলক পৰীক্ষাৰ প্ৰশ্নৰ আৰ্হিৰ সৈতে পৰিচিত হওক।</span></div><div class="promo-feature"><strong>প্ৰস্তুতিৰ একমাত্ৰ ঠিকনা</strong><span>জিলা পৰ্যায়ৰ আৰু ৰাজ্যিক পৰ্যায়ৰ পৰীক্ষাৰ বাবে প্ৰয়োজনীয় অনুশীলনৰ সুবিধা লাভ কৰক।</span></div></div><div class="promo-lower"><div class="promo-cta"><strong>ভৰ্তিৰ বাবে QR CODE<br>স্কেন কৰক</strong><span>PrepareKora খুলক, বিনামূলীয়া মক টেষ্ট আৰু উপলব্ধ প্ৰিমিয়াম পৰিকল্পনাসমূহ চাওক আৰু অনুশীলন আৰম্ভ কৰক।</span><div class="promo-url-short">preparekora.in</div></div><div class="qr-card"><img src="${QR_SRC}" alt="PrepareKora.in লৈ পোনপটীয়াকৈ সংযোগ কৰা স্কেন কৰিব পৰা QR কোড"><strong>ভৰ্তিৰ বাবে স্কেন কৰক</strong></div></div></div><div class="promo-footer"><span>PREPAREKORA.IN · বিনামূলীয়া আৰু প্ৰিমিয়াম মক টেষ্ট</span><span>প্ৰচাৰমূলক সংযোজন ${String(promoNumber).padStart(2,'0')}</span></div>`;
-  return p;
+<script>
+/* ---------- WATERMARK (language based) ---------- */
+const WATERMARK = "Preparekora.in";   /* Assamese project */
+
+/* ---------- DATA (edit here) ---------- */
+const MAX_ROWS = 10;
+const TITLE = "উত্তৰ-পূৰ্বাঞ্চল ভাৰতৰ প্ৰধান উৎসৱসমূহ";
+const COVER1 = "অতি গৰুত্বপূৰ্ণ";
+const COVER2 = "প্ৰধান উৎসৱসমূহ";
+const SUB = "উত্তৰ-পূৰ্বাঞ্চল ভাৰতৰ উৎসৱ";
+const NEW_YEAR_MAIN = "শুভ নৱবৰ্ষ";
+const NEW_YEAR_SUB  = "HAPPY NEW YEAR";
+const HEADS = ["উৎসৱ", "জনজাতি", "ৰাজ্য"];
+const DATA = [
+  ["বিহু (ৰঙালী, কঙালী, ভোগালী)", "অসমীয়া (সকলো জনগোষ্ঠী)", "অসম"],
+  ["আলি-আই-লিগাং", "মিচিং", "অসম"],
+  ["বুইচাগু", "বড়ো", "অসম"],
+  ["বাইখো", "ৰাভা", "অসম"],
+  ["ৰংকেৰ আৰু চোমাংকান", "কাৰ্বি", "অসম"],
+  ["মে-দাম-মে-ফি", "টাই-আহোম", "অসম"],
+  ["জোনবিল মেলা", "টিৱা (লালুং)", "অসম"],
+  ["বিশু দিমা", "ডিমাছা", "অসম"],
+  ["কৰম পূজা", "চাহ জনগোষ্ঠী", "অসম"],
+  ["হৰ্ণবিল উৎসৱ", "সকলো নাগা জনজাতি", "নাগালেণ্ড"],
+  ["চেকৰেন্যি", "আংগামী নাগা", "নাগালেণ্ড"],
+  ["মোৱাটছু", "আও নাগা", "নাগালেণ্ড"],
+  ["আওলিয়াং", "কোনয়াক নাগা", "নাগালেণ্ড"],
+  ["তোখু এমং", "লোথা নাগা", "নাগালেণ্ড"],
+  ["তুলুনি", "চুমি নাগা", "নাগালেণ্ড"],
+  ["চাঙাই উৎসৱ", "সকলো জনগোষ্ঠী (ৰাজ্যিক উৎসৱ)", "মণিপুৰ"],
+  ["য়াওছাং", "মেইতেই", "মণিপুৰ"],
+  ["লাই হাৰাওবা", "মেইতেই", "মণিপুৰ"],
+  ["চেইৰাওবা", "মেইতেই", "মণিপুৰ"],
+  ["কুট (চাভাং কুট)", "কুকি-চিন-মিজো", "মণিপুৰ"],
+  ["লুই-ংগাই-নি", "মণিপুৰৰ নাগা জনজাতি", "মণিপুৰ"],
+  ["ৱাংগালা (১০০ ঢোল উৎসৱ)", "গাৰো", "মেঘালয়"],
+  ["নংক্ৰেম নৃত্য উৎসৱ", "খাছী", "মেঘালয়"],
+  ["শ্বাড চুক মিনচিয়েম", "খাছী", "মেঘালয়"],
+  ["বহদিয়েনখলাম", "জয়ন্তীয়া (প্নাৰ)", "মেঘালয়"],
+  ["চাপচাৰ কুট", "মিজো", "মিজোৰাম"],
+  ["মিম কুট", "মিজো", "মিজোৰাম"],
+  ["পাউল কুট", "মিজো", "মিজোৰাম"],
+  ["লোচাৰ", "মণপা / শ্বেৰদুকপেন", "অৰুণাচল প্ৰদেশ"],
+  ["চোলুং", "আদি", "অৰুণাচল প্ৰদেশ"],
+  ["নিয়োকুম", "ন্যিশি", "অৰুণাচল প্ৰদেশ"],
+  ["দ্ৰী উৎসৱ", "আপাতানি", "অৰুণাচল প্ৰদেশ"],
+  ["মোপিন", "গালো", "অৰুণাচল প্ৰদেশ"],
+  ["ৰেহ", "ইদু মিচমি", "অৰুণাচল প্ৰদেশ"],
+  ["ছি-দোন্যি", "তাগিন", "অৰুণাচল প্ৰদেশ"],
+  ["খাৰ্চী পূজা", "ত্ৰিপুৰী (সকলো জনগোষ্ঠী)", "ত্ৰিপুৰা"],
+  ["গাৰিয়া পূজা", "ত্ৰিপুৰী আৰু ৰিয়াং", "ত্ৰিপুৰা"],
+  ["হোজাগিৰি উৎসৱ", "ৰিয়াং (ব্ৰু)", "ত্ৰিপুৰা"],
+  ["সাগা দাৱা", "বৌদ্ধ জনগোষ্ঠী", "ছিক্কিম"],
+  ["লোচুং (নামচুং)", "ভুটিয়া আৰু লেপচা", "ছিক্কিম"],
+  ["পাং লহবছল", "ভুটিয়া আৰু লেপচা", "ছিক্কিম"]
+];
+
+/* ---------- FOLLOW PAGE (fixed Assamese account details) ---------- */
+const CTA = "আৰু অধিকৰ বাবে অনুসৰণ কৰক";
+const PAGE_NAME = "Preparekora";
+const HANDLE = "preparekora.in";
+
+/* ---------- PROMO PAGE (Assamese) ---------- */
+const PROMO = {
+  brand: "Preparekora",
+  brandTail: ".in",
+  badge: "সীমিত সময়ৰ অফাৰ",
+  head1: "২খন সম্পূৰ্ণ সমাধান কৰা প্ৰশ্নপত্ৰ",
+  price: "₹১৯",
+  matra: "মাত্ৰ",
+  together: "দুয়োখন প্ৰশ্নপত্ৰ একেলগে",
+  waLabel: "WhatsApp:",
+  waNumber: "7896579939",
+  cards: [
+    { title: "SLRC ADRE 2022 – প্ৰশ্নপত্ৰ 5", sub: "বিশদ ব্যাখ্যাৰ সৈতে সম্পূৰ্ণ সমাধান" },
+    { title: "অসম ফৰেষ্ট গাৰ্ড 2019", sub: "বিশদ ব্যাখ্যাৰ সৈতে সম্পূৰ্ণ সমাধান" }
+  ],
+  tagPdf: "PDF",
+  tagSol: "সমাধান"
+};
+
+/* ---------- BUILD ---------- */
+const mount = document.getElementById("pages"), items = [];
+const n = Math.ceil(DATA.length / MAX_ROWS), per = Math.ceil(DATA.length / n);
+const as = x => String(x).replace(/[0-9]/g, d => "০১২৩৪৫৬৭৮৯"[Number(d)]);
+const e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function add(html, cls, isTable){
+  const h = document.createElement("div"); h.className = "holder";
+  h.innerHTML = `<div class="stage"><div class="page ${cls}">${html}<div class="wm">${WATERMARK}</div></div></div>`;
+  const b = document.createElement("div"); b.className = "btn-row";
+  const idx = items.length;
+  b.innerHTML = `<button>PNG ৰপ্তানি ${as(idx+1)}</button>`;
+  mount.append(h,b);
+  items.push({holder:h,stage:h.querySelector(".stage"),page:h.querySelector(".page"),
+              table:isTable?h.querySelector(".table"):null});
+  b.querySelector("button").onclick = () => exportPng(idx);
 }
 
-async function waitForMath(){try{if(window.MathJax&&window.MathJax.startup){await window.MathJax.startup.promise;await window.MathJax.typesetPromise();}}catch(e){console.warn('Math rendering fallback:',e);}}
-function buildItems(){const items=[];for(const group of GROUPS){const start=sectionStart(group);const first=group.questions[0];if(group.preface){items.push(start);for(const q of group.questions)items.push(questionCard(q));}else if(first){start.appendChild(questionCard(first));items.push(start);for(const q of group.questions.slice(1))items.push(questionCard(q));}else items.push(start);}return items;}
-function makeContentPage(number){const p=pageShell('content');p.querySelector('.page-label').textContent=`CONTENT PAGE ${String(number).padStart(2,'0')}`;p.dataset.contentPage=number;return p;}
-async function paginate(){
-  const status=document.getElementById('statusLine');const output=document.getElementById('pages');const measure=document.getElementById('measureRoot');
-  output.innerHTML='';measure.innerHTML='';
-  const items=buildItems();let contentPages=[];let p=makeContentPage(1);measure.appendChild(p);let body=p.querySelector('.page-body');let pageNo=1;
-  for(const item of items){
-    body.appendChild(item);
-    try{if(window.MathJax&&window.MathJax.typesetPromise)await window.MathJax.typesetPromise([item]);}catch(e){console.warn('Math typesetting during pagination:',e);}
-    if(body.scrollHeight>body.clientHeight+2){
-      body.removeChild(item);
-      if(body.children.length===0){item.classList.add('oversize-block');body.appendChild(item);contentPages.push(p);pageNo++;p=makeContentPage(pageNo);measure.appendChild(p);body=p.querySelector('.page-body');}
-      else{contentPages.push(p);pageNo++;p=makeContentPage(pageNo);measure.appendChild(p);body=p.querySelector('.page-body');body.appendChild(item);}
+/* Cover (with Happy New Year badge) */
+add(`<div class="frame">
+      <div class="cover-badge" id="coverBadge">
+        <span class="cb-main" id="nyMain">${e(NEW_YEAR_MAIN)}</span>
+        <span class="cb-sub" id="nySub">${e(NEW_YEAR_SUB)}</span>
+      </div>
+      <div class="cover-content" id="coverContent">
+        <h1 id="coverH1">${e(COVER1)}</h1>
+        <h2 id="coverH2">${e(COVER2)}</h2>
+        <div class="line" aria-hidden="true"></div>
+        <p id="coverSubtitle">${e(SUB)}</p>
+      </div>
+    </div>`,"cover",false);
+
+/* Content pages */
+for(let p=0;p<n;p++){
+  const rows=DATA.slice(p*per,(p+1)*per);
+  add(`<div class="frame">
+    <div class="head-title"><span class="page-title-text">${e(TITLE)}</span><small>${as(p+1)} / ${as(n)}</small></div>
+    <div class="table">
+      <div class="row head">${HEADS.map(h=>`<div><span class="cell-text">${e(h)}</span></div>`).join("")}</div>
+      ${rows.map(r=>`<div class="row"><div><span class="cell-text">${e(r[0])}</span></div><div><span class="cell-text">${e(r[1])}</span></div><div><span class="cell-text">${e(r[2])}</span></div></div>`).join("")}
+    </div></div>`,"content",true);
+}
+
+/* Follow page — always after content pages (borderless) */
+add(`<div class="ring" aria-hidden="true"></div>
+    <div class="diamond" aria-hidden="true"></div>
+    <div class="frame">
+      <div class="follow-content">
+        <div class="follow-cta" id="followCta">${e(CTA)}</div>
+        <div class="follow-name" id="followName">${e(PAGE_NAME)}</div>
+        <div class="follow-rule" aria-hidden="true"></div>
+        <div class="follow-handle" id="followHandle">${e(HANDLE)}</div>
+      </div>
+    </div>`,"follow",false);
+
+/* Promo page — final page */
+add(`<div class="promo-inner">
+      <div class="p-top">
+        <div class="p-brand">${e(PROMO.brand)}<span>${e(PROMO.brandTail)}</span></div>
+        <div class="p-badge">${e(PROMO.badge)}</div>
+      </div>
+      <div class="p-head">
+        <div class="l">${e(PROMO.head1)}</div>
+        <div class="l">– এতিয়া মাত্ৰ <span class="pr">${e(PROMO.price)}!</span></div>
+      </div>
+      <div class="p-cards">
+        ${PROMO.cards.map(c=>`
+        <div class="p-card">
+          <div class="p-left">
+            <div class="p-title">${e(c.title)}</div>
+            <div class="p-sub">${e(c.sub)}</div>
+          </div>
+          <div class="p-tags">
+            <span class="p-tag pdf">${e(PROMO.tagPdf)}</span>
+            <span class="p-tag sol">${e(PROMO.tagSol)}</span>
+          </div>
+        </div>`).join("")}
+      </div>
+      <div class="p-together">${e(PROMO.together)}</div>
+      <div class="p-price-row">
+        <span class="p-price">${e(PROMO.price)}</span>
+        <span class="p-matra">${e(PROMO.matra)}</span>
+      </div>
+      <div class="p-contact">
+        <span class="p-wa">${e(PROMO.waLabel)}</span>
+        <span class="p-num">${e(PROMO.waNumber)}</span>
+      </div>
+    </div>`,"promo",false);
+
+/* ---------- DYNAMIC COVER FIT + PAGE-WISE SINGLE-LINE FIT ---------- */
+const coverContent = document.getElementById("coverContent");
+const coverH1 = document.getElementById("coverH1");
+const coverH2 = document.getElementById("coverH2");
+const coverSubtitle = document.getElementById("coverSubtitle");
+
+const measureCanvas = document.createElement('canvas');
+const measureContext = measureCanvas.getContext('2d');
+
+function measureTextWidth(element, fontSize){
+  const style = getComputedStyle(element);
+  const family = style.fontFamily || '"Times New Roman", Times, serif';
+  const weight = style.fontWeight || 'normal';
+  const fontStyle = style.fontStyle || 'normal';
+  measureContext.font = `${fontStyle} ${weight} ${fontSize}px ${family}`;
+  // Include a small allowance for text stroke and browser rasterization.
+  return measureContext.measureText(element.textContent || '').width + 6;
+}
+
+function fitTextToWidth(element, preferredSize, minimumSize, safeWidth){
+  if(!element)return preferredSize;
+  const measuredWidth = measureTextWidth(element, preferredSize);
+  const fitted = measuredWidth > safeWidth && measuredWidth > 0
+    ? Math.max(minimumSize, preferredSize * (safeWidth / measuredWidth) * 0.97)
+    : preferredSize;
+  element.style.fontSize = `${fitted}px`;
+  return fitted;
+}
+
+function justifyCoverContent(){
+  if(!coverContent)return;
+  const style = getComputedStyle(coverContent);
+  const horizontalPadding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+  const verticalPadding = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+  const safeWidth = Math.max(120, coverContent.clientWidth - horizontalPadding - 14);
+  const safeHeight = Math.max(120, coverContent.clientHeight - verticalPadding - 8);
+
+  // Preserve the approved cover sizes as the starting point, shrinking only when text needs it.
+  fitTextToWidth(coverH1, 140, 48, safeWidth);
+  fitTextToWidth(coverH2, 120, 44, safeWidth);
+  fitTextToWidth(coverSubtitle, 32, 16, safeWidth);
+
+  const children = [coverH1, coverH2, coverContent.querySelector('.line'), coverSubtitle];
+  const contentHeight = children.reduce((sum, item) => sum + item.getBoundingClientRect().height, 0);
+  const gap = Math.max(10, Math.min(30, (safeHeight - contentHeight) / (children.length * 2.4)));
+  coverContent.style.gap = `${gap}px`;
+  coverContent.style.justifyContent = 'center';
+  coverContent.style.alignItems = 'center';
+
+  /* Keep the New Year badge text fitted inside the protected cover frame */
+  const badge = document.getElementById("coverBadge");
+  if(badge){
+    const nyMain = document.getElementById("nyMain");
+    const nySub = document.getElementById("nySub");
+    const coverFrame = badge.parentElement;
+    const badgeMax = Math.max(200, coverFrame.clientWidth * 0.5);
+    if(nyMain) fitTextToWidth(nyMain, 46, 26, badgeMax - 80);
+    if(nySub)  fitTextToWidth(nySub, 19, 12, badgeMax - 80);
+  }
+}
+
+function layoutContentPages(){
+  const BODY_SIZE = 28;
+  const HEADER_SIZE = 34;
+
+  items.forEach(it=>{
+    if(!it.table)return;
+    it.table.querySelectorAll('.row').forEach(row=>{
+      row.style.gridTemplateColumns = '40% 32% 28%';
+    });
+    it.table.style.fontSize = `${BODY_SIZE}px`;
+    const heading = it.table.querySelector('.row.head');
+    if(heading) heading.style.fontSize = `${HEADER_SIZE}px`;
+
+    // Keep the page title fitted beside the page number; table text remains at fixed size.
+    const title = it.page.querySelector('.page-title-text');
+    const header = it.page.querySelector('.head-title');
+    const pageNumber = it.page.querySelector('.head-title small');
+    if(title && header && pageNumber){
+      const safeWidth = Math.max(100, header.clientWidth - pageNumber.getBoundingClientRect().width - 36);
+      fitTextToWidth(title, 64, 18, safeWidth);
     }
+  });
+}
+
+/* Fit follow-page elements inside the borderless content area */
+function layoutFollowPage(){
+  items.forEach(it=>{
+    if(!it.page.classList.contains('follow'))return;
+    const content = it.page.querySelector('.follow-content');
+    const name = it.page.querySelector('.follow-name');
+    const handle = it.page.querySelector('.follow-handle');
+    const cta = it.page.querySelector('.follow-cta');
+    if(!content || !name || !handle || !cta)return;
+    const style = getComputedStyle(content);
+    const safeWidth = Math.max(120,
+      content.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 20);
+    fitTextToWidth(name, 138, 54, safeWidth);
+    fitTextToWidth(handle, 52, 22, safeWidth - 104);
+    fitTextToWidth(cta, 34, 18, safeWidth);
+  });
+}
+
+/* Fit promo-page text lines inside the card/page */
+function layoutPromoPage(){
+  items.forEach(it=>{
+    if(!it.page.classList.contains('promo'))return;
+    const inner = it.page.querySelector('.promo-inner');
+    if(!inner)return;
+    const style = getComputedStyle(inner);
+    const safeWidth = Math.max(200,
+      inner.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight));
+
+    it.page.querySelectorAll('.p-head .l')
+      .forEach(l => fitTextToWidth(l, 64, 38, safeWidth));
+
+    it.page.querySelectorAll('.p-card').forEach(card=>{
+      const cs = getComputedStyle(card);
+      const tags = card.querySelector('.p-tags');
+      const innerW = card.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      const leftAvail = Math.max(200, innerW - tags.getBoundingClientRect().width - 22);
+      fitTextToWidth(card.querySelector('.p-title'), 44, 26, leftAvail);
+      fitTextToWidth(card.querySelector('.p-sub'), 28, 16, leftAvail);
+    });
+
+    const num = it.page.querySelector('.p-num');
+    const wa = it.page.querySelector('.p-wa');
+    if(num && wa){
+      fitTextToWidth(num, 82, 46, safeWidth - wa.getBoundingClientRect().width - 24);
+    }
+  });
+}
+
+function fitAllText(){
+  justifyCoverContent();
+  layoutContentPages();
+  layoutFollowPage();
+  layoutPromoPage();
+}
+
+function scale(){
+  const s=Math.min(1,(innerWidth-32)/1080);
+  items.forEach(it=>{
+    it.stage.style.transform=`scale(${s})`;
+    it.holder.style.width=1080*s+"px"; it.holder.style.height=1080*s+"px";
+  });
+}
+
+/* ---------- EXPORT (1:1, 2160 x 2160, rounded 8px corners) ---------- */
+async function exportPng(i){
+  const it=items[i], prev=it.stage.style.transform;
+  it.stage.style.transform="none";
+  try{
+    /* backgroundColor:null keeps the 8px rounded page corners transparent in the PNG */
+    const c=await html2canvas(it.page,{scale:2,width:1080,height:1080,
+      backgroundColor:null,scrollX:0,scrollY:-scrollY});
+    await new Promise(resolve=>c.toBlob(blob=>{
+      if(!blob){resolve();return;}
+      const a=document.createElement("a");
+      const url=URL.createObjectURL(blob);
+      a.href=url; a.download=`northeast-india-festivals-as-${i+1}.png`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      resolve();
+    },"image/png"));
+  }finally{it.stage.style.transform=prev;}
+}
+
+document.getElementById("allBtn").onclick=async()=>{
+  for(let i=0;i<items.length;i++){
+    await exportPng(i);
+    await new Promise(resolve=>setTimeout(resolve,400));
   }
-  if(body.children.length||!contentPages.length)contentPages.push(p);else p.remove();
-  // Re-number if a single oversize block forced an emergency page.
-  contentPages.forEach((pg,i)=>{pg.dataset.contentPage=i+1;pg.querySelector('.page-label').textContent=`CONTENT PAGE ${String(i+1).padStart(2,'0')}`;});
-  output.appendChild(coverPage());
-  let promoNo=0;
-  contentPages.forEach((pg,i)=>{output.appendChild(pg);if((i+1)%6===0){promoNo++;output.appendChild(createPromoPage(promoNo));}});
-  measure.innerHTML='';
-  await waitForMath();
-  status.textContent=`Ready · 100 solved questions · answers + explanations · ${contentPages.length} A4 content pages · ${promoNo} promotional insert${promoNo===1?'':'s'} · English version`;
-  document.dispatchEvent(new Event('paper-ready'));
-}
-function attachImageImports(){
-  const coverInput=document.getElementById('coverUpload');coverInput?.addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const reader=new FileReader();reader.onload=()=>{const img=document.getElementById('coverArt');img.src=reader.result;img.style.display='block';document.getElementById('coverArtPlaceholder').style.display='none';};reader.readAsDataURL(f);});
-  document.addEventListener('change',e=>{if(e.target&&e.target.id==='seriesUpload'){const f=e.target.files&&e.target.files[0];if(!f)return;const reader=new FileReader();reader.onload=()=>{const img=document.getElementById('seriesReferenceImage');img.src=reader.result;img.style.display='block';document.getElementById('seriesFallback').style.display='none';document.getElementById('seriesUploadArea').classList.add('has-image');};reader.readAsDataURL(f);}});
-}
-window.addEventListener('load',async()=>{await waitForMath();await paginate();attachImageImports();});
+};
+
+(async()=>{
+  try{await document.fonts.load('20px "Jyotirupa"');}catch(_){}
+  await document.fonts.ready;
+  fitAllText(); scale();
+})();
+addEventListener("resize",()=>{fitAllText();scale();});
 </script>
 </body>
 </html>

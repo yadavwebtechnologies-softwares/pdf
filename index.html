@@ -169,6 +169,123 @@ body * {
     .body-head h2 { font-size:20pt; }
     .body-mark { font-size:20pt; }
   }
+  
+/* =================================
+   ASSAMESE VERSION – READABLE A4
+   Medium-Large Typography
+================================= */
+
+/* Question text */
+.q-stem {
+    font-size: 11.5pt;
+    line-height: 1.55;
+    font-weight: 700;
+}
+
+/* Options */
+.options {
+    row-gap: 7px;
+}
+
+.option {
+    font-size: 10.7pt;
+    line-height: 1.5;
+}
+
+/* Answer section */
+.answer-strip {
+    font-size: 10.5pt;
+    line-height: 1.5;
+}
+
+.answer-strip strong {
+    font-size: 10.8pt;
+}
+
+/* Explanation */
+.explanation {
+    font-size: 10.3pt;
+    line-height: 1.55;
+}
+
+/* General paragraphs */
+.paragr,
+.group-instruction {
+    font-size: 10.3pt;
+    line-height: 1.55;
+}
+
+/* Editorial notes */
+.editor-note {
+    font-size: 9.8pt;
+    line-height: 1.5;
+}
+
+/* =================================
+   RESPONSIVE SCREEN VIEW
+================================= */
+
+@media screen {
+    .q-stem {
+        font-size: clamp(17px, 1.1vw + 14px, 20px);
+    }
+
+    .option {
+        font-size: clamp(16px, 0.8vw + 13px, 18px);
+    }
+
+    .answer-strip,
+    .answer-strip strong {
+        font-size: clamp(16px, 0.8vw + 13px, 18px);
+    }
+
+    .explanation,
+    .paragr,
+    .group-instruction {
+        font-size: clamp(16px, 0.8vw + 13px, 18px);
+        line-height: 1.6;
+    }
+}
+
+/* =================================
+   A4 PRINT SETTINGS
+================================= */
+
+@media print {
+    .q-stem {
+        font-size: 11.5pt;
+        line-height: 1.5;
+    }
+
+    .option {
+        font-size: 10.7pt;
+        line-height: 1.45;
+    }
+
+    .answer-strip {
+        font-size: 10.5pt;
+    }
+
+    .answer-strip strong {
+        font-size: 10.8pt;
+    }
+
+    .explanation {
+        font-size: 10.3pt;
+        line-height: 1.5;
+    }
+
+    .paragr,
+    .group-instruction {
+        font-size: 10.3pt;
+        line-height: 1.5;
+    }
+
+    .editor-note {
+        font-size: 9.8pt;
+    }
+}
+
 </style>
 </head>
 <body>

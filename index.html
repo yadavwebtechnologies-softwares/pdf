@@ -967,5 +967,69 @@ body * {
     <div class="screen-footer"><span class="brand">preparekora.in</span><span>অসম আৰক্ষী পৰীক্ষা ২০১৯ · সমাধানসহ প্ৰশ্নকাকত</span></div>
   </main>
 </div>
+
+  <script>
+(function () {
+    function addWatermark() {
+        if (document.querySelector(".print-watermark")) return;
+
+        const style = document.createElement("style");
+
+        style.textContent = `
+            .print-watermark {
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%) rotate(-45deg);
+                width: max-content;
+                white-space: nowrap;
+
+                font-family: Arial, sans-serif;
+                font-size: 48pt;
+                font-weight: 900;
+                letter-spacing: 3px;
+
+                color: rgba(17, 124, 114, 0.075);
+
+                pointer-events: none;
+                user-select: none;
+                z-index: 99999;
+            }
+
+            @media print {
+                .print-watermark {
+                    position: fixed !important;
+                    top: 50% !important;
+                    left: 50% !important;
+                    transform: translate(-50%, -50%) rotate(-45deg) !important;
+
+                    font-size: 48pt !important;
+                    color: rgba(17, 124, 114, 0.075) !important;
+
+                    z-index: 99999 !important;
+                    pointer-events: none !important;
+
+                    -webkit-print-color-adjust: exact;
+                    print-color-adjust: exact;
+                }
+            }
+        `;
+
+        const watermark = document.createElement("div");
+        watermark.className = "print-watermark";
+        watermark.setAttribute("aria-hidden", "true");
+        watermark.textContent = "preparekora.in";
+
+        document.head.appendChild(style);
+        document.body.appendChild(watermark);
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", addWatermark);
+    } else {
+        addWatermark();
+    }
+})();
+</script>
 </body>
 </html>

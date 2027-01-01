@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="as">
 <head>
@@ -8,9 +7,9 @@
 
 <style>
 
-/* =========================================
-   JYOTIRUPA ASSAMESE FONT
-========================================= */
+/* =====================================
+   JYOTIRUPA FONT
+===================================== */
 
 @font-face {
     font-family: 'Jyotirupa';
@@ -20,16 +19,6 @@
     font-display: swap;
 }
 
-/* Apply font throughout the page */
-body,
-body * {
-    font-family: 'Jyotirupa', 'Noto Sans', Arial, sans-serif !important;
-}
-
-/* =========================================
-   GLOBAL SETTINGS
-========================================= */
-
 * {
     box-sizing: border-box;
 }
@@ -38,268 +27,366 @@ html,
 body {
     margin: 0;
     padding: 0;
-    color: #000000;
-    background: #ffffff;
+    background: #f3f6f5;
+    color: #171717;
+    font-family: 'Jyotirupa', 'Noto Sans', Arial, sans-serif;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
 }
 
-/* =========================================
-   PRINT BUTTON
-========================================= */
+body,
+body * {
+    font-family: 'Jyotirupa', 'Noto Sans', Arial, sans-serif !important;
+}
+
+/* =====================================
+   COLOUR PALETTE
+===================================== */
+
+:root {
+    --black: #171717;
+    --header: #263b3a;
+    --footer: #263b3a;
+
+    --option-a: #18566b;
+    --option-b: #80501c;
+    --option-c: #45652e;
+    --option-d: #704b78;
+
+    --answer: #236342;
+    --explanation: #354c5c;
+
+    --card-border: #e1e8e5;
+}
+
+/* =====================================
+   SCREEN TOOLBAR
+===================================== */
 
 .toolbar {
-    width: min(210mm, calc(100% - 16px));
-    margin: 12px auto;
+    width: min(210mm, calc(100% - 20px));
+    margin: 14px auto;
     display: flex;
     justify-content: flex-end;
 }
 
 .print-button {
-    padding: 10px 20px;
-    background: #000000;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    background: #263b3a;
     color: #ffffff;
-    border: 1px solid #000000;
-    border-radius: 5px;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 900;
     cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
 }
 
-/* =========================================
-   PAGE LAYOUT
-========================================= */
-
-.topic-page,
-.content-page {
-    width: 210mm;
-    margin: 0 auto 14px;
-    padding: 6mm;
-    background: #ffffff;
+.print-button:hover {
+    background: #385a52;
 }
 
-/* =========================================
-   PAGE 1 - TOPIC ONLY
-========================================= */
+/* =====================================
+   DOCUMENT HEADER
+===================================== */
 
-.topic-page {
-    min-height: 297mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.topic-title {
-    width: 100%;
-    margin: 0;
-    padding: 10mm;
-
-    text-align: center;
-    font-size: 42px;
-    font-weight: 900;
-    line-height: 1.5;
-    color: #000000;
-}
-
-/* =========================================
-   PAGE 2 ONWARDS - HEADER
-========================================= */
-
-.brand-row {
-    width: 100%;
+.document-header,
+.document-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
-
-    padding-bottom: 8px;
-    margin-bottom: 10px;
-
-    border-bottom: 1px solid #000000;
+    width: min(210mm, calc(100% - 20px));
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--header);
+    font-weight: 900;
 }
 
-.brand {
+.document-header {
+    padding: 10px 0;
+    border-bottom: 2px solid var(--header);
+    margin-bottom: 15px;
+}
+
+.header-brand {
     font-size: 21px;
     font-weight: 900;
-    color: #000000;
+    color: var(--header);
 }
 
-.topic-small {
+.header-topic {
     font-size: 19px;
     font-weight: 900;
-    color: #000000;
+    color: var(--header);
     text-align: right;
 }
 
-/* =========================================
-   QUESTIONS - SINGLE COLUMN
-========================================= */
+.document-footer {
+    padding-top: 9px;
+    border-top: 2px solid var(--footer);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: var(--footer);
+}
 
-.question-grid {
+/* =====================================
+   PAGE 1 - TOPIC PAGE
+===================================== */
+
+.topic-page {
+    width: min(210mm, calc(100% - 20px));
+    min-height: 260mm;
+    margin: 0 auto 20px;
+    padding: 10mm 6mm;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e5e9e8;
+    border-radius: 12px;
+}
+
+.topic-title {
+    margin: 0;
+    padding: 10mm;
+    color: #263b3a;
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* =====================================
+   QUESTION CONTENT
+===================================== */
+
+.content-page {
+    width: min(210mm, calc(100% - 20px));
+    margin: 0 auto;
+    padding: 0 0 15px;
+}
+
+.question-list {
     display: flex;
     flex-direction: column;
     width: 100%;
     gap: 0;
 }
 
-/* =========================================
-   INDIVIDUAL QUESTION
-========================================= */
+/* =====================================
+   MODERN QUESTION CARD
+===================================== */
 
 .question-card {
-    display: block;
     width: 100%;
-
-    margin: 0;
-    padding: 10px 2px 11px;
+    padding: 17px 16px;
+    margin: 0 0 15px;
 
     background: #ffffff;
-    border: 0;
-    border-bottom: 1px solid #000000;
-    border-radius: 0;
+    border: 1px solid var(--card-border);
+    border-left: 4px solid #52746b;
+    border-radius: 11px;
+
+    box-shadow: 0 3px 10px rgba(25,45,40,0.055);
 
     break-inside: avoid;
     page-break-inside: avoid;
 }
 
-/* =========================================
-   QUESTION TEXT - 26PX
-========================================= */
-
 .question-stem {
-    margin: 0 0 6px;
+    margin: 0 0 10px;
     padding: 0;
 
+    color: var(--black);
     font-size: 26px;
     font-weight: 900;
-    line-height: 1.45;
-
-    color: #000000;
+    line-height: 1.48;
     text-align: justify;
 }
 
-/* =========================================
-   OPTIONS - 26PX
-========================================= */
+.question-number {
+    color: #263b3a;
+    font-weight: 900;
+}
+
+/* =====================================
+   MODERN COLOURED OPTIONS
+===================================== */
 
 .options {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-
-    gap: 5px 18px;
-
-    margin: 5px 0 7px;
-    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
 
     list-style: none;
+    margin: 13px 0 15px;
+    padding: 0;
 }
 
 .options li {
-    display: inline;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 
-    margin: 0;
-    padding: 0;
+    padding: 10px 13px;
+    border-radius: 9px;
 
     font-size: 26px;
     font-weight: 900;
     line-height: 1.4;
 
-    color: #000000;
+    border: 1px solid transparent;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.035);
 }
 
-/* =========================================
-   CORRECT ANSWER - 26PX
-========================================= */
+/* OPTION A */
+
+.options li:nth-child(1) {
+    color: var(--option-a);
+    background: #e8f4f6;
+    border-color: #c8e3e8;
+}
+
+/* OPTION B */
+
+.options li:nth-child(2) {
+    color: var(--option-b);
+    background: #fbf2e4;
+    border-color: #efdfc3;
+}
+
+/* OPTION C */
+
+.options li:nth-child(3) {
+    color: var(--option-c);
+    background: #edf4e7;
+    border-color: #d7e6c9;
+}
+
+/* OPTION D */
+
+.options li:nth-child(4) {
+    color: var(--option-d);
+    background: #f3edf5;
+    border-color: #e3d5e8;
+}
+
+.option-label {
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+/* =====================================
+   MODERN ANSWER BOX
+===================================== */
 
 .solution {
-    margin: 4px 0 0;
-    padding: 0;
+    margin-top: 12px;
+    padding: 11px 14px;
 
-    background: transparent;
-    border: 0;
+    background: #edf6f0;
+    border: 1px solid #d4e8d9;
+    border-left: 4px solid #39815a;
+    border-radius: 8px;
 }
 
 .answer {
-    display: block;
-
-    margin: 0 0 4px;
-    padding: 0;
-
-    font-size: 26px;
-    font-weight: 900;
-    line-height: 1.45;
-
-    color: #000000;
-}
-
-/* =========================================
-   EXPLANATION - 26PX
-========================================= */
-
-.explanation {
     margin: 0;
     padding: 0;
 
+    color: var(--answer);
     font-size: 26px;
     font-weight: 900;
     line-height: 1.45;
-
-    color: #000000;
-    text-align: justify;
-
-    background: transparent;
 }
 
-/* =========================================
-   FOOTER
-========================================= */
+.answer-label {
+    color: var(--answer);
+    font-weight: 900;
+}
 
-.page-foot {
+/* =====================================
+   MODERN EXPLANATION BOX
+===================================== */
+
+.explanation {
+    margin: 10px 0 0;
+    padding: 12px 14px;
+
+    color: var(--explanation);
+    background: #eef3f7;
+
+    border: 1px solid #d9e4ec;
+    border-left: 4px solid #68869c;
+    border-radius: 8px;
+
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1.48;
+    text-align: justify;
+}
+
+.explanation-label {
+    color: #294b63;
+    font-weight: 900;
+}
+
+/* =====================================
+   SCREEN FOOTER
+===================================== */
+
+.screen-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 10px;
 
-    padding-top: 7px;
-    margin-top: 10px;
-
-    border-top: 1px solid #000000;
+    margin-top: 15px;
+    padding: 10px 0;
+    border-top: 2px solid var(--footer);
 
     font-size: 18px;
     font-weight: 900;
-    color: #000000;
+    color: var(--footer);
 }
 
-/* =========================================
-   MOBILE SCREEN
-========================================= */
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
 
 @media screen and (max-width: 760px) {
 
     .topic-page,
     .content-page {
-        width: calc(100% - 10px);
-        min-height: 0;
-        padding: 14px 12px;
+        width: calc(100% - 16px);
     }
 
     .topic-page {
-        min-height: 85vh;
+        min-height: 80vh;
+        padding: 14px 12px;
     }
 
     .topic-title {
         font-size: 34px;
-        padding: 8px;
+        padding: 5px;
     }
 
-    .brand {
+    .header-brand {
         font-size: 18px;
     }
 
-    .topic-small {
+    .header-topic {
         font-size: 16px;
+    }
+
+    .document-header,
+    .document-footer {
+        width: calc(100% - 16px);
     }
 
     .question-stem,
@@ -310,19 +397,41 @@ body {
     }
 
     .options {
-        gap: 5px 13px;
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .options li {
+        padding: 9px 12px;
+    }
+
+    .question-card {
+        padding: 13px 11px;
+        margin-bottom: 12px;
+    }
+
+    .solution {
+        padding: 10px;
+    }
+
+    .explanation {
+        padding: 10px 11px;
+    }
+
+    .screen-footer {
+        font-size: 16px;
     }
 }
 
-/* =========================================
+/* =====================================
    A4 PRINT SETTINGS
-========================================= */
+===================================== */
 
 @media print {
 
     @page {
         size: A4;
-        margin: 6mm;
+        margin: 20mm 10mm 18mm 10mm;
     }
 
     html,
@@ -330,117 +439,226 @@ body {
         width: 100%;
         margin: 0;
         padding: 0;
-        color: #000000;
         background: #ffffff;
+        color: #171717;
     }
 
     .toolbar {
         display: none !important;
     }
 
-    /* Remove screen spacing for print */
+    /* REPEATING HEADER */
 
-    .topic-page,
-    .content-page {
+    .document-header {
+        position: fixed;
+        top: -14mm;
+        left: 0;
+        right: 0;
         width: 100%;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
         margin: 0;
-        padding: 0;
+        padding: 0 0 5px;
+
         background: #ffffff;
+        border-bottom: 1px solid var(--header);
     }
 
-    /* =====================================
-       PAGE 1: TOPIC NAME ONLY
-    ===================================== */
+    /* REPEATING FOOTER */
+
+    .document-footer {
+        position: fixed;
+        bottom: -12mm;
+        left: 0;
+        right: 0;
+        width: 100%;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        margin: 0;
+        padding: 5px 0 0;
+
+        background: #ffffff;
+        border-top: 1px solid var(--footer);
+    }
+
+    .header-brand {
+        font-size: 19px;
+        color: var(--header);
+    }
+
+    .header-topic {
+        font-size: 17px;
+        color: var(--header);
+    }
+
+    .document-footer {
+        font-size: 16px;
+    }
+
+    /* PAGE 1 - TOPIC ONLY */
 
     .topic-page {
-        height: 285mm;
-        min-height: 285mm;
+        width: 100%;
+        height: 259mm;
+        min-height: 259mm;
+
+        margin: 0;
+        padding: 0;
 
         display: flex;
         justify-content: center;
         align-items: center;
 
+        background: #ffffff;
+        border: none;
+        border-radius: 0;
+
         page-break-after: always;
         break-after: page;
-
-        overflow: hidden;
     }
 
     .topic-title {
-        width: 100%;
-        margin: 0;
-        padding: 10mm;
-
         font-size: 42px;
         font-weight: 900;
-        line-height: 1.5;
+        color: #263b3a;
         text-align: center;
-        color: #000000;
     }
 
-    /* =====================================
-       PAGE 2 ONWARDS: QUESTION CONTENT
-    ===================================== */
+    /* CONTENT STARTS ON PAGE 2 */
 
     .content-page {
-        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 0;
     }
 
-    .brand-row {
-        margin-bottom: 10px;
-        padding-bottom: 8px;
-        border-bottom: 1px solid #000000;
-    }
-
-    .brand,
-    .topic-small {
-        color: #000000;
-    }
-
-    .question-grid {
+    .question-list {
         display: flex;
         flex-direction: column;
         gap: 0;
     }
 
+    /* QUESTION CARD */
+
     .question-card {
-        display: block;
-        width: 100%;
-
-        margin: 0;
-        padding: 9px 2px 10px;
-
-        border: 0;
-        border-bottom: 1px solid #000000;
-        border-radius: 0;
+        padding: 12px 13px;
+        margin: 0 0 10px;
 
         background: #ffffff;
+        border: 1px solid #e1e6e4;
+        border-left: 4px solid #52746b;
+        border-radius: 9px;
+
+        box-shadow: none;
 
         break-inside: avoid;
         page-break-inside: avoid;
     }
 
-    /* All question content exactly 26px */
-
-    .question-stem,
-    .options li,
-    .answer,
-    .explanation {
+    .question-stem {
         font-size: 26px !important;
         font-weight: 900 !important;
-        line-height: 1.45;
-        color: #000000 !important;
+        color: #171717 !important;
+        line-height: 1.48;
     }
+
+    /* PRINT OPTIONS */
+
+    .options {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px 10px;
+        margin: 11px 0 13px;
+    }
+
+    .options li {
+        padding: 8px 10px;
+        border-radius: 7px;
+
+        font-size: 26px !important;
+        font-weight: 900 !important;
+        line-height: 1.4;
+
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .options li:nth-child(1) {
+        color: #18566b !important;
+        background: #e8f4f6 !important;
+        border: 1px solid #c8e3e8;
+    }
+
+    .options li:nth-child(2) {
+        color: #80501c !important;
+        background: #fbf2e4 !important;
+        border: 1px solid #efdfc3;
+    }
+
+    .options li:nth-child(3) {
+        color: #45652e !important;
+        background: #edf4e7 !important;
+        border: 1px solid #d7e6c9;
+    }
+
+    .options li:nth-child(4) {
+        color: #704b78 !important;
+        background: #f3edf5 !important;
+        border: 1px solid #e3d5e8;
+    }
+
+    /* ANSWER BOX */
 
     .solution {
-        margin-top: 4px;
-        padding: 0;
-        background: transparent;
-        border: 0;
+        padding: 10px 12px;
+
+        background: #edf6f0 !important;
+        border: 1px solid #d4e8d9;
+        border-left: 4px solid #39815a;
+        border-radius: 7px;
+
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 
-    .page-foot {
-        color: #000000;
+    .answer {
+        font-size: 26px !important;
+        font-weight: 900 !important;
+        color: #236342 !important;
+    }
+
+    /* EXPLANATION BOX */
+
+    .explanation {
+        padding: 10px 12px;
+
+        color: #354c5c !important;
+        background: #eef3f7 !important;
+
+        border: 1px solid #d9e4ec;
+        border-left: 4px solid #68869c;
+        border-radius: 7px;
+
+        font-size: 26px !important;
+        font-weight: 900 !important;
+        line-height: 1.48;
+
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .explanation-label {
+        color: #294b63 !important;
+    }
+
+    .screen-footer {
+        display: none !important;
     }
 
 }
@@ -450,7 +668,9 @@ body {
 
 <body>
 
-<!-- PRINT BUTTON -->
+<!-- =====================================
+     PRINT BUTTON
+===================================== -->
 
 <div class="toolbar">
     <button class="print-button" onclick="window.print()">
@@ -458,9 +678,26 @@ body {
     </button>
 </div>
 
+<!-- =====================================
+     REPEATING HEADER
+===================================== -->
+
+<header class="document-header">
+    <span class="header-brand">#preparekora</span>
+    <span class="header-topic">উত্তৰ-পূবৰ উৎসৱ</span>
+</header>
 
 <!-- =====================================
-     PAGE 1 - TOPIC NAME ONLY
+     REPEATING FOOTER
+===================================== -->
+
+<footer class="document-footer">
+    <span>#preparekora</span>
+    <span>ADRE / অসম আৰক্ষী</span>
+</footer>
+
+<!-- =====================================
+     PAGE 1 - TOPIC PAGE
 ===================================== -->
 
 <section class="topic-page">
@@ -471,252 +708,227 @@ body {
 
 </section>
 
-
 <!-- =====================================
      PAGE 2 ONWARDS - QUESTIONS
 ===================================== -->
 
 <main class="content-page">
 
-    <!-- HEADER -->
+    <div class="question-list" id="questionList"></div>
 
-    <header class="brand-row">
-
-        <span class="brand">
-            #preparekora
-        </span>
-
-        <span class="topic-small">
-            উত্তৰ-পূবৰ উৎসৱ
-        </span>
-
-    </header>
-
-
-    <!-- QUESTION CONTAINER -->
-
-    <div class="question-grid" id="questionGrid"></div>
-
-
-    <!-- FOOTER -->
-
-    <footer class="page-foot">
-
-        <strong>#preparekora</strong>
-
+    <footer class="screen-footer">
+        <span>#preparekora</span>
         <span>ADRE / অসম আৰক্ষী</span>
-
     </footer>
 
 </main>
 
-
 <script>
 
-/* =========================================
-   COMPLETE QUESTION DATA - 25 QUESTIONS
-========================================= */
+/* =====================================
+   ALL 25 QUESTIONS
+===================================== */
 
 const questions = [
 
 {
-    q: "আলি-আই-লৃগাং (Ali-Ai-Ligang) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত বসন্তকালীন কৃষি উৎসৱ?",
-    o: ["বড়ো", "মিচিং", "ৰাভা", "কাৰ্বি"],
-    a: 1,
-    e: "মিচিং জনগোষ্ঠীয়ে ফাগুন মাহৰ প্ৰথম বুধবাৰে শস্য সিঁচাৰ আৰম্ভণিতে এই উৎসৱ পালন কৰে।"
+q: "আলি-আই-লৃগাং (Ali-Ai-Ligang) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত বসন্তকালীন কৃষি উৎসৱ?",
+o: ["বড়ো", "মিচিং", "ৰাভা", "কাৰ্বি"],
+a: 1,
+e: "মিচিং জনগোষ্ঠীয়ে ফাগুন মাহৰ প্ৰথম বুধবাৰে শস্য সিঁচাৰ আৰম্ভণিতে এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "মেঘালয়ৰ কোনটো উৎসৱক জনপ্ৰিয়ভাৱে “১০০ ঢোলৰ উৎসৱ” (100 Drums Festival) বুলি জনা যায়?",
-    o: ["বেহডিয়েনখ্লাম", "নংক্ৰেম", "ৱাংগালা", "চাপচাৰ কুট"],
-    a: 2,
-    e: "গাৰো জনগোষ্ঠীয়ে শস্য চপোৱাৰ পাছত সূৰ্য দেৱতাক সন্তুষ্ট কৰিবলৈ এই উৎসৱ পালন কৰে।"
+q: "মেঘালয়ৰ কোনটো উৎসৱক জনপ্ৰিয়ভাৱে “১০০ ঢোলৰ উৎসৱ” (100 Drums Festival) বুলি জনা যায়?",
+o: ["বেহডিয়েনখ্লাম", "নংক্ৰেম", "ৱাংগালা", "চাপচাৰ কুট"],
+a: 2,
+e: "গাৰো জনগোষ্ঠীয়ে শস্য চপোৱাৰ পাছত সূৰ্য দেৱতাক সন্তুষ্ট কৰিবলৈ এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "“উৎসৱৰ উৎসৱ” (Festival of Festivals) বুলি জনাজাত হৰ্ণবিল উৎসৱ (Hornbill Festival) প্ৰতি বছৰে কোনখন ৰাজ্যত পালন কৰা হয়?",
-    o: ["মণিপুৰ", "মিজোৰাম", "নাগালেণ্ড", "মেঘালয়"],
-    a: 2,
-    e: "প্ৰতি বছৰে ১ ডিচেম্বৰৰ পৰা ১০ ডিচেম্বৰলৈ নাগালেণ্ডৰ কিছামাত এই উৎসৱ অনুষ্ঠিত হয়।"
+q: "“উৎসৱৰ উৎসৱ” (Festival of Festivals) বুলি জনাজাত হৰ্ণবিল উৎসৱ (Hornbill Festival) প্ৰতি বছৰে কোনখন ৰাজ্যত পালন কৰা হয়?",
+o: ["মণিপুৰ", "মিজোৰাম", "নাগালেণ্ড", "মেঘালয়"],
+a: 2,
+e: "প্ৰতি বছৰে ১ ডিচেম্বৰৰ পৰা ১০ ডিচেম্বৰলৈ নাগালেণ্ডৰ কিছামাত এই উৎসৱ অনুষ্ঠিত হয়।"
 },
 
 {
-    q: "বৈছাগু (Bwisagu) কোনটো জনগোষ্ঠীৰ নৱবৰ্ষ আৰু বসন্তকালীন উৎসৱ?",
-    o: ["মিচিং", "বড়ো", "ৰাভা", "ডিমাছা"],
-    a: 1,
-    e: "বড়ো জনগোষ্ঠীয়ে ব'হাগ মাহত নৱবৰ্ষক আদৰিবলৈ বৈছাগু উৎসৱ পালন কৰে।"
+q: "বৈছাগু (Bwisagu) কোনটো জনগোষ্ঠীৰ নৱবৰ্ষ আৰু বসন্তকালীন উৎসৱ?",
+o: ["মিচিং", "বড়ো", "ৰাভা", "ডিমাছা"],
+a: 1,
+e: "বড়ো জনগোষ্ঠীয়ে ব'হাগ মাহত নৱবৰ্ষক আদৰিবলৈ বৈছাগু উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "পৰম্পৰাগত বিনিময় প্ৰথাৰ (Barter System) বাবে বিখ্যাত আৰু মৰিগাঁৱত তিৱা জনগোষ্ঠীয়ে পালন কৰা উৎসৱটো কি?",
-    o: ["জোনবিল মেলা", "আম্বুবাচী মেলা", "মাজুলী উৎসৱ", "বাইখো উৎসৱ"],
-    a: 0,
-    e: "মাঘ বিহুৰ পাছত মৰিগাঁও জিলাৰ জাগীৰোডৰ ওচৰত তিৱা সম্প্ৰদায়ে এই ঐতিহাসিক মেলা অনুষ্ঠিত কৰে।"
+q: "পৰম্পৰাগত বিনিময় প্ৰথাৰ (Barter System) বাবে বিখ্যাত আৰু মৰিগাঁৱত তিৱা জনগোষ্ঠীয়ে পালন কৰা উৎসৱটো কি?",
+o: ["জোনবিল মেলা", "আম্বুবাচী মেলা", "মাজুলী উৎসৱ", "বাইখো উৎসৱ"],
+a: 0,
+e: "মাঘ বিহুৰ পাছত মৰিগাঁও জিলাৰ জাগীৰোডৰ ওচৰত তিৱা সম্প্ৰদায়ে এই ঐতিহাসিক মেলা অনুষ্ঠিত কৰে।"
 },
 
 {
-    q: "চাপচাৰ কুট (Chapchar Kut) উত্তৰ-পূব ভাৰতৰ কোনখন ৰাজ্যৰ আটাইতকৈ বিখ্যাত বসন্ত উৎসৱ?",
-    o: ["ত্ৰিপুৰা", "ছিকিম", "মিজোৰাম", "নাগালেণ্ড"],
-    a: 2,
-    e: "মিজো জনগোষ্ঠীয়ে ঝুম খেতিৰ বাবে হাবি-বন কাটি চাফা কৰাৰ পাছত এই উৎসৱ পালন কৰে।"
+q: "চাপচাৰ কুট (Chapchar Kut) উত্তৰ-পূব ভাৰতৰ কোনখন ৰাজ্যৰ আটাইতকৈ বিখ্যাত বসন্ত উৎসৱ?",
+o: ["ত্ৰিপুৰা", "ছিকিম", "মিজোৰাম", "নাগালেণ্ড"],
+a: 2,
+e: "মিজো জনগোষ্ঠীয়ে ঝুম খেতিৰ বাবে হাবি-বন কাটি চাফা কৰাৰ পাছত এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "৩১ জানুৱাৰীত পূৰ্বপুৰুষক স্মৰণ কৰি পালন কৰা মে-ডাম-মে-ফি (Me-Dam-Me-Phi) কোনটো জনগোষ্ঠীৰ উৎসৱ?",
-    o: ["টাই-আহোম", "বড়ো", "মিচিং", "কাৰ্বি"],
-    a: 0,
-    e: "আহোমসকলে উপৰিপুৰুষৰ আশীৰ্বাদ কামনা কৰি প্ৰতি বছৰে ৩১ জানুৱাৰীত এই উৎসৱ পালন কৰে।"
+q: "৩১ জানুৱাৰীত পূৰ্বপুৰুষক স্মৰণ কৰি পালন কৰা মে-ডাম-মে-ফি (Me-Dam-Me-Phi) কোনটো জনগোষ্ঠীৰ উৎসৱ?",
+o: ["টাই-আহোম", "বড়ো", "মিচিং", "কাৰ্বি"],
+a: 0,
+e: "আহোমসকলে উপৰিপুৰুষৰ আশীৰ্বাদ কামনা কৰি প্ৰতি বছৰে ৩১ জানুৱাৰীত এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "জিৰো উপত্যকাত (Ziro Valley) পালন কৰা কৃষিভিত্তিক ড্ৰী উৎসৱ (Dree Festival) অৰুণাচল প্ৰদেশৰ কোনটো জনজাতিৰ?",
-    o: ["আদি", "নিছি", "আপাতানি", "মনপা"],
-    a: 2,
-    e: "আপাতানি জনজাতিয়ে প্ৰচুৰ শস্য উৎপাদনৰ কামনাৰে জুলাই মাহত ড্ৰী উৎসৱ পালন কৰে।"
+q: "জিৰো উপত্যকাত (Ziro Valley) পালন কৰা কৃষিভিত্তিক ড্ৰী উৎসৱ (Dree Festival) অৰুণাচল প্ৰদেশৰ কোনটো জনজাতিৰ?",
+o: ["আদি", "নিছি", "আপাতানি", "মনপা"],
+a: 2,
+e: "আপাতানি জনজাতিয়ে প্ৰচুৰ শস্য উৎপাদনৰ কামনাৰে জুলাই মাহত ড্ৰী উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "বেহডিয়েনখ্লাম (Behdienkhlam) মেঘালয়ৰ কোনটো জনজাতিৰ প্ৰধান ধৰ্মীয় উৎসৱ?",
-    o: ["খাচী", "গাৰো", "জয়ন্তীয়া (Pnar)", "আংগামী"],
-    a: 2,
-    e: "মহামাৰী আৰু অপশক্তি দূৰ কৰাৰ উদ্দেশ্যে মেঘালয়ৰ জয়ন্তীয়া জনজাতিয়ে এই উৎসৱ পালন কৰে।"
+q: "বেহডিয়েনখ্লাম (Behdienkhlam) মেঘালয়ৰ কোনটো জনজাতিৰ প্ৰধান ধৰ্মীয় উৎসৱ?",
+o: ["খাচী", "গাৰো", "জয়ন্তীয়া (Pnar)", "আংগামী"],
+a: 2,
+e: "মহামাৰী আৰু অপশক্তি দূৰ কৰাৰ উদ্দেশ্যে মেঘালয়ৰ জয়ন্তীয়া জনজাতিয়ে এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "১৪ গৰাকী দেৱ-দেৱীৰ পূজা কৰা খাৰ্চি পূজা (Kharchi Puja) কোনখন ৰাজ্যৰ এক প্ৰধান উৎসৱ?",
-    o: ["ত্ৰিপুৰা", "অসম", "মেঘালয়", "মণিপুৰ"],
-    a: 0,
-    e: "ত্ৰিপুৰাৰ আগৰতলাত চতুৰ্দশ দেৱতাক পূজা কৰি এই উৎসৱ পালন কৰা হয়।"
+q: "১৪ গৰাকী দেৱ-দেৱীৰ পূজা কৰা খাৰ্চি পূজা (Kharchi Puja) কোনখন ৰাজ্যৰ এক প্ৰধান উৎসৱ?",
+o: ["ত্ৰিপুৰা", "অসম", "মেঘালয়", "মণিপুৰ"],
+a: 0,
+e: "ত্ৰিপুৰাৰ আগৰতলাত চতুৰ্দশ দেৱতাক পূজা কৰি এই উৎসৱ পালন কৰা হয়।"
 },
 
 {
-    q: "অসমৰ কোনটো জনগোষ্ঠীয়ে বাইখো (Baikho) উৎসৱ পালন কৰে?",
-    o: ["তিৱা", "ৰাভা", "কাৰ্বি", "ডিমাছা"],
-    a: 1,
-    e: "ৰাভা জনগোষ্ঠীয়ে ভাল শস্য আৰু সমৃদ্ধিৰ কামনাৰে বসন্ত কালত বাইখো উৎসৱ পালন কৰে।"
+q: "অসমৰ কোনটো জনগোষ্ঠীয়ে বাইখো (Baikho) উৎসৱ পালন কৰে?",
+o: ["তিৱা", "ৰাভা", "কাৰ্বি", "ডিমাছা"],
+a: 1,
+e: "ৰাভা জনগোষ্ঠীয়ে ভাল শস্য আৰু সমৃদ্ধিৰ কামনাৰে বসন্ত কালত বাইখো উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "মণিপুৰত ফাকুৱাৰ দৰে পাঁচদিনীয়াকৈ পালন কৰা বসন্ত উৎসৱ য়াওছাং (Yaoshang) মূলতঃ কোনটো সম্প্ৰদায়ে পালন কৰে?",
-    o: ["নাগা", "মেইটেই (Meitei)", "কুকি", "মিজো"],
-    a: 1,
-    e: "এই উৎসৱত থাবাল চোংবা (Thabal Chongba) নামৰ পৰম্পৰাগত নৃত্য অনুষ্ঠিত হয়।"
+q: "মণিপুৰত ফাকুৱাৰ দৰে পাঁচদিনীয়াকৈ পালন কৰা বসন্ত উৎসৱ য়াওছাং (Yaoshang) মূলতঃ কোনটো সম্প্ৰদায়ে পালন কৰে?",
+o: ["নাগা", "মেইটেই (Meitei)", "কুকি", "মিজো"],
+a: 1,
+e: "এই উৎসৱত থাবাল চোংবা (Thabal Chongba) নামৰ পৰম্পৰাগত নৃত্য অনুষ্ঠিত হয়।"
 },
 
 {
-    q: "ছলুং (Solung) অৰুণাচল প্ৰদেশৰ কোনটো জনজাতিৰ প্ৰধান কৃষি উৎসৱ?",
-    o: ["আদি (Adi)", "মনপা", "আপাতানি", "নিছি"],
-    a: 0,
-    e: "আদি জনজাতিয়ে ভাল শস্য আৰু পশুধনৰ মংগল কামনাৰে এই উৎসৱ পালন কৰে।"
+q: "ছলুং (Solung) অৰুণাচল প্ৰদেশৰ কোনটো জনজাতিৰ প্ৰধান কৃষি উৎসৱ?",
+o: ["আদি (Adi)", "মনপা", "আপাতানি", "নিছি"],
+a: 0,
+e: "আদি জনজাতিয়ে ভাল শস্য আৰু পশুধনৰ মংগল কামনাৰে এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "ছেক্ৰেনয়ি (Sekrenyi) কোনটো নগা জনজাতিৰ পৰম্পৰাগত শুদ্ধিকৰণ উৎসৱ?",
-    o: ["আও", "কন্যাক", "আংগামী", "চুমি"],
-    a: 2,
-    e: "ফেব্ৰুৱাৰী মাহত আংগামী নগাসকলে শৰীৰ আৰু আত্মাৰ শুদ্ধিকৰণৰ বাবে এই উৎসৱ পালন কৰে।"
+q: "ছেক্ৰেনয়ি (Sekrenyi) কোনটো নগা জনজাতিৰ পৰম্পৰাগত শুদ্ধিকৰণ উৎসৱ?",
+o: ["আও", "কন্যাক", "আংগামী", "চুমি"],
+a: 2,
+e: "ফেব্ৰুৱাৰী মাহত আংগামী নগাসকলে শৰীৰ আৰু আত্মাৰ শুদ্ধিকৰণৰ বাবে এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "ছিকিমৰ নৱবৰ্ষ হিচাপে পৰিচিত লুছুং (Losoong / Namsoong) কোন জনজাতিয়ে পালন কৰে?",
-    o: ["ভূটীয়া আৰু লেপচা", "লেপচা আৰু লিম্বু", "নেপালী আৰু তামাং", "মনপা আৰু চেৰদুকপেন"],
-    a: 0,
-    e: "শস্য চপোৱাৰ বতৰ শেষ হোৱাৰ পাছত ছিকিমত এই নৱবৰ্ষ উৎসৱ পালন কৰা হয়।"
+q: "ছিকিমৰ নৱবৰ্ষ হিচাপে পৰিচিত লুছুং (Losoong / Namsoong) কোন জনজাতিয়ে পালন কৰে?",
+o: ["ভূটীয়া আৰু লেপচা", "লেপচা আৰু লিম্বু", "নেপালী আৰু তামাং", "মনপা আৰু চেৰদুকপেন"],
+a: 0,
+e: "শস্য চপোৱাৰ বতৰ শেষ হোৱাৰ পাছত ছিকিমত এই নৱবৰ্ষ উৎসৱ পালন কৰা হয়।"
 },
 
 {
-    q: "ৰংকেৰ (Rongker) আৰু চোমাংকান (Chomangkan) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত উৎসৱ?",
-    o: ["বড়ো", "কাৰ্বি", "ডিমাছা", "মিচিং"],
-    a: 1,
-    e: "ৰংকেৰ হৈছে গাঁৱৰ মংগলৰ বাবে কৰা পূজা আৰু চোমাংকান হৈছে মৃতকৰ আত্মাৰ শান্তিৰ বাবে পালন কৰা অনুষ্ঠান।"
+q: "ৰংকেৰ (Rongker) আৰু চোমাংকান (Chomangkan) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত উৎসৱ?",
+o: ["বড়ো", "কাৰ্বি", "ডিমাছা", "মিচিং"],
+a: 1,
+e: "ৰংকেৰ হৈছে গাঁৱৰ মংগলৰ বাবে কৰা পূজা আৰু চোমাংকান হৈছে মৃতকৰ আত্মাৰ শান্তিৰ বাবে পালন কৰা অনুষ্ঠান।"
 },
 
 {
-    q: "ৰাজ্যিক প্ৰাণী ছাংগাই হৰিণৰ নামেৰে নামাকৰণ কৰা ছাংগাই উৎসৱ (Sangai Festival) ক'ত পালন কৰা হয়?",
-    o: ["নাগালেণ্ড", "মিজোৰাম", "মণিপুৰ", "ত্ৰিপুৰা"],
-    a: 2,
-    e: "মণিপুৰৰ পৰ্যটন আৰু সংস্কৃতিৰ প্ৰচাৰৰ বাবে প্ৰতি বছৰে নৱেম্বৰ মাহত এই উৎসৱ অনুষ্ঠিত হয়।"
+q: "ৰাজ্যিক প্ৰাণী ছাংগাই হৰিণৰ নামেৰে নামাকৰণ কৰা ছাংগাই উৎসৱ (Sangai Festival) ক'ত পালন কৰা হয়?",
+o: ["নাগালেণ্ড", "মিজোৰাম", "মণিপুৰ", "ত্ৰিপুৰা"],
+a: 2,
+e: "মণিপুৰৰ পৰ্যটন আৰু সংস্কৃতিৰ প্ৰচাৰৰ বাবে প্ৰতি বছৰে নৱেম্বৰ মাহত এই উৎসৱ অনুষ্ঠিত হয়।"
 },
 
 {
-    q: "ন্যোকুম (Nyokum) কোনটো জনজাতিয়ে পালন কৰা এক প্ৰধান কৃষি আৰু সম্প্ৰীতিৰ উৎসৱ?",
-    o: ["নিছি (Nyishi)", "আপাতানি", "আদি", "গালো"],
-    a: 0,
-    e: "অৰুণাচল প্ৰদেশৰ নিছি জনজাতিয়ে প্ৰকৃতিৰ সৈতে সম্প্ৰীতি আৰু সমৃদ্ধিৰ বাবে এই উৎসৱ পালন কৰে।"
+q: "ন্যোকুম (Nyokum) কোনটো জনজাতিয়ে পালন কৰা এক প্ৰধান কৃষি আৰু সম্প্ৰীতিৰ উৎসৱ?",
+o: ["নিছি (Nyishi)", "আপাতানি", "আদি", "গালো"],
+a: 0,
+e: "অৰুণাচল প্ৰদেশৰ নিছি জনজাতিয়ে প্ৰকৃতিৰ সৈতে সম্প্ৰীতি আৰু সমৃদ্ধিৰ বাবে এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "মোৱাটছু (Moatsu) নাগালেণ্ডৰ কোনটো জনজাতিৰ শস্য সিঁচাৰ পাছত পালন কৰা উৎসৱ?",
-    o: ["আংগামী", "আও", "কন্যাক", "লোথা"],
-    a: 1,
-    e: "আও নগাসকলে মে' মাহত খেতিপথাৰত শস্য সিঁচাৰ পাছত এই উৎসৱ পালন কৰে।"
+q: "মোৱাটছু (Moatsu) নাগালেণ্ডৰ কোনটো জনজাতিৰ শস্য সিঁচাৰ পাছত পালন কৰা উৎসৱ?",
+o: ["আংগামী", "আও", "কন্যাক", "লোথা"],
+a: 1,
+e: "আও নগাসকলে মে' মাহত খেতিপথাৰত শস্য সিঁচাৰ পাছত এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "ছিকিমৰ কোনটো উৎসৱ কাঞ্চনজংঘা পৰ্বতৰ (Mount Khangchendzonga) পূজাৰ বাবে উৎসৰ্গিত?",
-    o: ["লুছুং", "পাং লাবছোল", "ছাগা দাৱা", "ড্ৰুকপা টেছী"],
-    a: 1,
-    e: "ছিকিমৰ ৰক্ষক দেৱতা হিচাপে কাঞ্চনজংঘা পৰ্বতক এই উৎসৱত পূজা কৰা হয়।"
+q: "ছিকিমৰ কোনটো উৎসৱ কাঞ্চনজংঘা পৰ্বতৰ (Mount Khangchendzonga) পূজাৰ বাবে উৎসৰ্গিত?",
+o: ["লুছুং", "পাং লাবছোল", "ছাগা দাৱা", "ড্ৰুকপা টেছী"],
+a: 1,
+e: "ছিকিমৰ ৰক্ষক দেৱতা হিচাপে কাঞ্চনজংঘা পৰ্বতক এই উৎসৱত পূজা কৰা হয়।"
 },
 
 {
-    q: "বিচু ডিমা (Bishu Dima) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত শস্য চপোৱা উৎসৱ?",
-    o: ["ডিমাছা", "কাৰ্বি", "বড়ো", "ৰাভা"],
-    a: 0,
-    e: "ডিমাছা জনগোষ্ঠীয়ে শস্য চপোৱাৰ পাছত দেৱতা শিব্ৰাইক ধন্যবাদ জনাই এই উৎসৱ পালন কৰে।"
+q: "বিচু ডিমা (Bishu Dima) অসমৰ কোনটো জনগোষ্ঠীৰ পৰম্পৰাগত শস্য চপোৱা উৎসৱ?",
+o: ["ডিমাছা", "কাৰ্বি", "বড়ো", "ৰাভা"],
+a: 0,
+e: "ডিমাছা জনগোষ্ঠীয়ে শস্য চপোৱাৰ পাছত দেৱতা শিব্ৰাইক ধন্যবাদ জনাই এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "নংক্ৰেম নৃত্য উৎসৱ (Nongkrem Dance Festival) মেঘালয়ৰ কোনটো জনজাতিয়ে পালন কৰে?",
-    o: ["গাৰো", "জয়ন্তীয়া", "খাচী", "আদি"],
-    a: 2,
-    e: "খাচী জনজাতিয়ে ভাল শস্য আৰু শান্তিৰ বাবে ধন্যবাদ জনাই স্মিটত (Smit) এই উৎসৱ পালন কৰে।"
+q: "নংক্ৰেম নৃত্য উৎসৱ (Nongkrem Dance Festival) মেঘালয়ৰ কোনটো জনজাতিয়ে পালন কৰে?",
+o: ["গাৰো", "জয়ন্তীয়া", "খাচী", "আদি"],
+a: 2,
+e: "খাচী জনজাতিয়ে ভাল শস্য আৰু শান্তিৰ বাবে ধন্যবাদ জনাই স্মিটত (Smit) এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "গৰীয়া পূজা (Garia Puja) কোনখন ৰাজ্যৰ এক প্ৰধান পৰম্পৰাগত উৎসৱ?",
-    o: ["মিজোৰাম", "ত্ৰিপুৰা", "মণিপুৰ", "অসম"],
-    a: 1,
-    e: "ত্ৰিপুৰী আৰু ৰিয়াং জনজাতিয়ে পশুধন আৰু শস্যৰ সমৃদ্ধিৰ বাবে ব'হাগ মাহত এই পূজা কৰে।"
+q: "গৰীয়া পূজা (Garia Puja) কোনখন ৰাজ্যৰ এক প্ৰধান পৰম্পৰাগত উৎসৱ?",
+o: ["মিজোৰাম", "ত্ৰিপুৰা", "মণিপুৰ", "অসম"],
+a: 1,
+e: "ত্ৰিপুৰী আৰু ৰিয়াং জনজাতিয়ে পশুধন আৰু শস্যৰ সমৃদ্ধিৰ বাবে ব'হাগ মাহত এই পূজা কৰে।"
 },
 
 {
-    q: "আওলিয়াং (Aoleang) কোনটো নগা জনজাতিৰ বসন্ত উৎসৱ?",
-    o: ["কন্যাক", "আও", "আংগামী", "চুমি"],
-    a: 0,
-    e: "নাগালেণ্ডৰ মন জিলাত কন্যাক নগাসকলে নৱবৰ্ষক আদৰিবলৈ এই উৎসৱ পালন কৰে।"
+q: "আওলিয়াং (Aoleang) কোনটো নগা জনজাতিৰ বসন্ত উৎসৱ?",
+o: ["কন্যাক", "আও", "আংগামী", "চুমি"],
+a: 0,
+e: "নাগালেণ্ডৰ মন জিলাত কন্যাক নগাসকলে নৱবৰ্ষক আদৰিবলৈ এই উৎসৱ পালন কৰে।"
 },
 
 {
-    q: "তিব্বতীয়/বৌদ্ধ নৱবৰ্ষ লোচাৰ (Losar) মনপা জনজাতিয়ে প্ৰধানকৈ কোনখন ৰাজ্যত পালন কৰে?",
-    o: ["ছিকিম", "অসম", "অৰুণাচল প্ৰদেশ", "মেঘালয়"],
-    a: 2,
-    e: "অৰুণাচল প্ৰদেশৰ টাৱাং আৰু পশ্চিম কামেং জিলাত মনপা জনজাতিয়ে এই উৎসৱ পালন কৰে।"
+q: "তিব্বতীয়/বৌদ্ধ নৱবৰ্ষ লোচাৰ (Losar) মনপা জনজাতিয়ে প্ৰধানকৈ কোনখন ৰাজ্যত পালন কৰে?",
+o: ["ছিকিম", "অসম", "অৰুণাচল প্ৰদেশ", "মেঘালয়"],
+a: 2,
+e: "অৰুণাচল প্ৰদেশৰ টাৱাং আৰু পশ্চিম কামেং জিলাত মনপা জনজাতিয়ে এই উৎসৱ পালন কৰে।"
 }
 
 ];
 
+/* =====================================
+   GENERATE QUESTION CARDS
+===================================== */
 
-/* =========================================
-   GENERATE ALL QUESTIONS
-========================================= */
+const questionList = document.getElementById("questionList");
 
-const grid = document.getElementById("questionGrid");
-
-const optionLabels = ["ক", "খ", "গ", "ঘ"];
+const optionLabels = ["A)", "B)", "C)", "D)"];
 
 questions.forEach((item, index) => {
 
     const card = document.createElement("article");
     card.className = "question-card";
 
-    const questionNumber = index + 1;
-
     const optionsHTML = item.o.map((option, optionIndex) => {
 
         return `
             <li>
-                ${optionLabels[optionIndex]}. ${option}
+                <span class="option-label">
+                    ${optionLabels[optionIndex]}
+                </span>
+                <span>${option}</span>
             </li>
         `;
 
@@ -725,7 +937,8 @@ questions.forEach((item, index) => {
     card.innerHTML = `
 
         <p class="question-stem">
-            Q${questionNumber}. ${item.q}
+            <span class="question-number">Q${index + 1}.</span>
+            ${item.q}
         </p>
 
         <ul class="options">
@@ -736,27 +949,27 @@ questions.forEach((item, index) => {
 
             <p class="answer">
                 শুদ্ধ উত্তৰ:
-                (${optionLabels[item.a]}) ${item.o[item.a]}
+                ${optionLabels[item.a]} ${item.o[item.a]}
             </p>
 
             <p class="explanation">
-                ব্যাখ্যা: ${item.e}
+                <span class="explanation-label">ব্যাখ্যা:</span>
+                ${item.e}
             </p>
 
         </div>
 
     `;
 
-    grid.appendChild(card);
+    questionList.appendChild(card);
 
 });
 
+/* =====================================
+   QUESTION COUNT
+===================================== */
 
-/* =========================================
-   CHECK QUESTION COUNT
-========================================= */
-
-console.log("Total questions:", questions.length);
+console.log("Total questions generated:", questions.length);
 
 </script>
 
